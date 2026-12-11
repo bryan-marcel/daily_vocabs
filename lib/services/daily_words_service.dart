@@ -1,0 +1,147 @@
+import 'dart:math';
+
+import 'package:daily_vocab/data/word_repository.dart';
+import 'package:daily_vocab/models/word.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+class DailyWords {
+  final DateTime date;
+  final List<Word> morning;
+  final List<Word> afternoon;
+  final Word? morningIdiom;
+  final Word? afternoonIdiom;
+
+  const DailyWords({
+    required this.date,
+    required this.morning,
+    required this.afternoon,
+    this.morningIdiom,
+    this.afternoonIdiom,
+  });
+
+  DateTime get morningUnlockAt =>
+      DateTime(date.year, date.month, date.day, DailyWordsService.morningHour);
+  DateTime get afternoonUnlockAt =>
+      DateTime(date.year, date.month, DailyWordsService.afternoonHour);
+
+  bool isMorningUnlocked(DateTime now) => !now.isBefore(morningUnlockAt);
+  bool isAfternoonUnlocked(DateTime now) => !now.isBefore(afternoonUnlockAt);
+}
+
+class DailyWordsService {
+  static const int morningHour = 6;
+  static const int afternoonHour = 13;
+  static const int wordsPerBatch = 3;
+  static const int idiomsPerDay = 2;
+
+  static const String _seenWordsKey = 'seen_word_ids';
+  static const String _seenIdiomsKey = 'seen_idiom_ids';
+  static const String _dailyPrefix = 'daily_';
+
+  final WordRepository _repo;
+  DailyWordsService(this._repo);
+
+  static bool isSameDay(DateTime a, DateTime b) =>
+      a.year == b.year && a.month == b.month && a.day == b.day;
+
+  static String _dateKey(DateTime d) =>
+      '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+  /// [now] est paramétrable pour tester (ex: simuler 15h).
+  Future<DailyWords> getToday({DateTime? now}) async {
+    now ??= DateTime.now();
+    final day = DateTime(now.year, now.month, now.day);
+
+    final prefs = await SharedPreferences.getInstance();
+    final all = await _repo.getAll();
+    final byId = {for (final e in all) e.id: e};
+    final words = all.where((e) => e.type == EntryType.word).toList();
+    final idioms = all.where((e) => e.type == EntryType.idiom).toList();
+
+    final wordsNeeded = wordsPerBatch * 2;
+    final idiomsNeeded = idioms.isEmpty ? 0 : idiomsPerDay;
+    final key = '$_dailyPrefix${_dateKey(day)}';
+
+    // Ordre enregistré : 6 mots, puis idiom du matin, puis idiom de l'apres-midi.
+    final stored = prefs.getStringList(key);
+    final List<String> ids;
+    if (stored != null &&
+        stored.length == wordsNeeded + idiomsNeeded &&
+        stored.every(byId.containsKey)) {
+      ids = stored;
+    } else {
+      final seed = day.year * 10000 + day.month * 100 + day.day;
+      final pickedWords = await _pick(
+        prefs,
+        words,
+        wordsNeeded,
+        seed,
+        _seenWordsKey,
+      );
+      final pickedIdioms = idiomsNeeded == 0
+          ? <String>[]
+          : await _pick(
+              prefs,
+              idioms,
+              idiomsNeeded,
+              seed + 7919,
+              _seenIdiomsKey,
+            );
+      ids = [...pickedWords, ...pickedIdioms];
+      await prefs.setStringList(key, ids);
+      await _cleanupOldSets(prefs, keep: key);
+    }
+
+    final entries = ids.map((id) => byId[id]!).toList();
+    final idiomEntries = entries.sublist(wordsNeeded);
+    return DailyWords(
+      date: day,
+      morning: entries.sublist(0, wordsPerBatch),
+      afternoon: entries.sublist(wordsPerBatch, wordsNeeded),
+      morningIdiom: idiomEntries.isNotEmpty ? idiomEntries[0] : null,
+      afternoonIdiom: idiomEntries.length > 1 ? idiomEntries[1] : null,
+    );
+  }
+
+  /// Tire [needed] entrées non vues ; recommence un cycle quand tout a été vu.
+  Future<List<String>> _pick(
+    SharedPreferences prefs,
+    List<Word> source,
+    int needed,
+    int seed,
+    String seenKey,
+  ) async {
+    if (source.length < needed) {
+      throw StateError(
+        'At least $needed entries are required for $seenKey, found ${source.length}.',
+      );
+    }
+
+    var seen = (prefs.getStringList(seenKey) ?? const <String>[]).toSet();
+    var pool = source.where((e) => !seen.contains(e.id)).toList();
+
+    if (pool.length < needed) {
+      seen = <String>{};
+      pool = List.of(source);
+    }
+
+    pool.shuffle(Random(seed));
+    final picked = pool.take(needed).map((e) => e.id).toList();
+
+    await prefs.setStringList(seenKey, [...seen, ...picked]);
+    return picked;
+  }
+
+  Future<void> _cleanupOldSets(
+    SharedPreferences prefs, {
+    required String keep,
+  }) async {
+    final oldKeys = prefs
+        .getKeys()
+        .where((k) => k.startsWith(_dailyPrefix) && k != keep)
+        .toList();
+    for (final k in oldKeys) {
+      await prefs.remove(k);
+    }
+  }
+}

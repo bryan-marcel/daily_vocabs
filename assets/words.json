@@ -1,0 +1,249 @@
+[
+  {
+    "id": "w0001",
+    "type": "word",
+    "word": "resilient",
+    "partOfSpeech": "adjective",
+    "level": "B2",
+    "ipaUs": "/rɪˈzɪl.jənt/",
+    "ipaUk": "/rɪˈzɪl.i.ənt/",
+    "definition": "able to recover quickly after something difficult or painful happens",
+    "examples": [
+      "Children are often more resilient than adults think.",
+      "The town proved resilient after the cyclone."
+    ]
+  },
+  {
+    "id": "w0002",
+    "type": "word",
+    "word": "grateful",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "ipaUs": "/ˈɡreɪt.fəl/",
+    "ipaUk": "/ˈɡreɪt.fəl/",
+    "definition": "feeling or showing thanks to someone",
+    "examples": [
+      "I'm really grateful for your help.",
+      "She was grateful to have a job close to home."
+    ]
+  },
+  {
+    "id": "w0003",
+    "type": "word",
+    "word": "reluctant",
+    "partOfSpeech": "adjective",
+    "level": "B2",
+    "ipaUs": "/rɪˈlʌk.tənt/",
+    "ipaUk": "/rɪˈlʌk.tənt/",
+    "definition": "not wanting to do something, and slow to do it",
+    "examples": [
+      "He was reluctant to ask for help.",
+      "Many people are reluctant to change their habits."
+    ]
+  },
+  {
+    "id": "w0004",
+    "type": "word",
+    "word": "thrive",
+    "partOfSpeech": "verb",
+    "level": "B2",
+    "ipaUs": "/θraɪv/",
+    "ipaUk": "/θraɪv/",
+    "definition": "to grow, develop or succeed very well",
+    "examples": [
+      "These plants thrive in hot weather.",
+      "Some people thrive under pressure."
+    ]
+  },
+  {
+    "id": "w0005",
+    "type": "word",
+    "word": "accomplish",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "ipaUs": "/əˈkɑːm.plɪʃ/",
+    "ipaUk": "/əˈkʌm.plɪʃ/",
+    "definition": "to succeed in doing something, often after a lot of effort",
+    "examples": [
+      "We accomplished everything we planned this week.",
+      "What do you want to accomplish this year?"
+    ]
+  },
+  {
+    "id": "w0006",
+    "type": "word",
+    "word": "overwhelm",
+    "partOfSpeech": "verb",
+    "level": "B2",
+    "ipaUs": "/ˌoʊ.vɚˈwelm/",
+    "ipaUk": "/ˌəʊ.vəˈwelm/",
+    "definition": "to affect someone so strongly that they cannot think or act normally",
+    "examples": [
+      "The amount of work overwhelmed him.",
+      "Don't let small problems overwhelm you."
+    ]
+  },
+  {
+    "id": "w0007",
+    "type": "word",
+    "word": "curious",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "ipaUs": "/ˈkjʊr.i.əs/",
+    "ipaUk": "/ˈkjʊə.ri.əs/",
+    "definition": "wanting to know or learn about something",
+    "examples": [
+      "She was curious about how the machine worked.",
+      "Kids are naturally curious."
+    ]
+  },
+  {
+    "id": "w0008",
+    "type": "word",
+    "word": "postpone",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "ipaUs": "/poʊstˈpoʊn/",
+    "ipaUk": "/pəʊstˈpəʊn/",
+    "definition": "to move an event or action to a later time",
+    "examples": [
+      "The match was postponed because of the rain.",
+      "Can we postpone the meeting until Friday?"
+    ]
+  },
+  {
+    "id": "w0009",
+    "type": "word",
+    "word": "reliable",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "ipaUs": "/rɪˈlaɪ.ə.bəl/",
+    "ipaUk": "/rɪˈlaɪ.ə.bəl/",
+    "definition": "able to be trusted to work well or behave as expected",
+    "examples": [
+      "We need a reliable internet connection.",
+      "He's a reliable friend who always keeps his word."
+    ]
+  },
+  {
+    "id": "w0010",
+    "type": "word",
+    "word": "struggle",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "ipaUs": "/ˈstrʌɡ.əl/",
+    "ipaUk": "/ˈstrʌɡ.əl/",
+    "definition": "to try very hard to do something that is difficult",
+    "examples": [
+      "Many students struggle with grammar at first.",
+      "I struggled to understand his accent."
+    ]
+  },
+  {
+    "id": "w0011",
+    "type": "word",
+    "word": "genuine",
+    "partOfSpeech": "adjective",
+    "level": "B2",
+    "ipaUs": "/ˈdʒen.ju.ɪn/",
+    "ipaUk": "/ˈdʒen.ju.ɪn/",
+    "definition": "real and sincere, not fake or pretended",
+    "examples": [
+      "She showed a genuine interest in our project.",
+      "Is this bag made of genuine leather?"
+    ]
+  },
+  {
+    "id": "w0012",
+    "type": "word",
+    "word": "eager",
+    "partOfSpeech": "adjective",
+    "level": "B2",
+    "ipaUs": "/ˈiː.ɡɚ/",
+    "ipaUk": "/ˈiː.ɡər/",
+    "definition": "wanting very much to do or have something",
+    "examples": [
+      "The kids were eager to open their presents.",
+      "He's eager to learn new skills."
+    ]
+  },
+
+  {
+    "id": "i0001",
+    "type": "idiom",
+    "word": "break the ice",
+    "partOfSpeech": "idiom",
+    "level": "B1",
+    "definition": "to make people feel more relaxed when they meet for the first time, usually by starting a conversation",
+    "examples": [
+      "He told a funny story to break the ice.",
+      "A simple game is a good way to break the ice at a meeting."
+    ],
+    "note": "Very common in social and work situations."
+  },
+  {
+    "id": "i0002",
+    "type": "idiom",
+    "word": "a piece of cake",
+    "partOfSpeech": "idiom",
+    "level": "A2",
+    "definition": "something that is very easy to do",
+    "examples": [
+      "The test was a piece of cake.",
+      "Don't worry, setting up the app is a piece of cake."
+    ],
+    "note": "Informal."
+  },
+  {
+    "id": "i0003",
+    "type": "idiom",
+    "word": "hit the books",
+    "partOfSpeech": "idiom",
+    "level": "B1",
+    "definition": "to start studying seriously",
+    "examples": [
+      "I can't go out tonight, I have to hit the books.",
+      "Exams start next week, so it's time to hit the books."
+    ],
+    "note": "Informal, especially American English."
+  },
+  {
+    "id": "i0004",
+    "type": "idiom",
+    "word": "under the weather",
+    "partOfSpeech": "idiom",
+    "level": "B1",
+    "definition": "feeling a little sick or tired",
+    "examples": [
+      "I'm feeling a bit under the weather today.",
+      "She stayed home because she was under the weather."
+    ],
+    "note": "Used for mild illness, not serious health problems."
+  },
+  {
+    "id": "i0005",
+    "type": "idiom",
+    "word": "once in a blue moon",
+    "partOfSpeech": "idiom",
+    "level": "B2",
+    "definition": "very rarely",
+    "examples": [
+      "We only eat at restaurants once in a blue moon.",
+      "He calls me once in a blue moon."
+    ],
+    "note": "Informal."
+  },
+  {
+    "id": "i0006",
+    "type": "idiom",
+    "word": "the ball is in your court",
+    "partOfSpeech": "idiom",
+    "level": "B2",
+    "definition": "it is now your turn to decide or take action",
+    "examples": [
+      "I've made my offer. The ball is in your court now.",
+      "We sent them the contract, so the ball is in their court."
+    ],
+    "note": "You can change the pronoun: 'in my court', 'in their court'."
+  }
+]
