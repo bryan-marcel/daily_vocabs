@@ -1,13 +1,37 @@
+import 'dart:async';
+
 import 'package:daily_vocab/data/word_repository.dart';
 import 'package:daily_vocab/screen/today_screen.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
+import 'package:daily_vocab/services/notification_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
 import 'package:material_ui/material_ui.dart';
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
   final repo = WordRepository();
-  runApp(VocabApp(dailyService: DailyWordsService(repo), tts: TtsService()));
+  final dailyService = DailyWordsService(repo);
+  final notifications = NotificationService();
+  await notifications.init();
+
+  runApp(VocabApp(dailyService: dailyService, tts: TtsService()));
+
+  // Après runApp : la demande de permission a besoin de l'écran affiché.
+  unawaited(_setupNotifications(notifications, dailyService));
+}
+
+Future<void>? _setupNotifications(
+  NotificationService notifications,
+  DailyWordsService dailyService,
+) async {
+  try {
+    await notifications.requestPermission();
+    await notifications.scheduleUpcoming(dailyService);
+    // await notifications.showTestNow();
+  } catch (e, st) {
+    debugPrint('Notification setup failed: $e\n$st');
+  }
 }
 
 class VocabApp extends StatelessWidget {

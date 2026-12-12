@@ -45,7 +45,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
   Future<void> _load() async {
     try {
       final today = await widget.dailyService.getToday(
-        now: DateTime(2026, 12, 11, 17),
+        now: DateTime(2026, 12, 12, 10),
       );
       if (!mounted) return;
       setState(() {

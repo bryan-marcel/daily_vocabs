@@ -21,8 +21,12 @@ class DailyWords {
 
   DateTime get morningUnlockAt =>
       DateTime(date.year, date.month, date.day, DailyWordsService.morningHour);
-  DateTime get afternoonUnlockAt =>
-      DateTime(date.year, date.month, DailyWordsService.afternoonHour);
+  DateTime get afternoonUnlockAt => DateTime(
+    date.year,
+    date.month,
+    date.day,
+    DailyWordsService.afternoonHour,
+  );
 
   bool isMorningUnlocked(DateTime now) => !now.isBefore(morningUnlockAt);
   bool isAfternoonUnlocked(DateTime now) => !now.isBefore(afternoonUnlockAt);
@@ -41,17 +45,49 @@ class DailyWordsService {
   final WordRepository _repo;
   DailyWordsService(this._repo);
 
+  // Verrou simple : les opérations s'exécutent l'une après l'autre.
+  Future<void> _lock = Future.value();
+
+  Future<T> _synchronized<T>(Future<T> Function() action) {
+    final result = _lock.then((_) => action());
+    _lock = result.then((_) {}, onError: (_) {});
+    return result;
+  }
+
   static bool isSameDay(DateTime a, DateTime b) =>
       a.year == b.year && a.month == b.month && a.day == b.day;
+
+  static DateTime _startOfDay(DateTime d) => DateTime(d.year, d.month, d.day);
 
   static String _dateKey(DateTime d) =>
       '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
 
   /// [now] est paramétrable pour tester (ex: simuler 15h).
-  Future<DailyWords> getToday({DateTime? now}) async {
-    now ??= DateTime.now();
-    final day = DateTime(now.year, now.month, now.day);
+  Future<DailyWords> getToday({DateTime? now}) {
+    final today = _startOfDay(now ?? DateTime.now());
+    return _synchronized(() async {
+      final result = await _getOrCreate(today);
+      await _cleanupPastSets(today);
+      return result;
+    });
+  }
 
+  /// Prépare (ou relit) les tirages de [days] jours à partir d'aujourd'hui.
+  Future<List<DailyWords>> getUpcoming(int days, {DateTime? from}) {
+    final start = _startOfDay(from ?? DateTime.now());
+    return _synchronized(() async {
+      final result = <DailyWords>[];
+      for (var i = 0; i < days; i++) {
+        result.add(
+          await _getOrCreate(DateTime(start.year, start.month, start.day + i)),
+        );
+      }
+      await _cleanupPastSets(start);
+      return result;
+    });
+  }
+
+  Future<DailyWords> _getOrCreate(DateTime day) async {
     final prefs = await SharedPreferences.getInstance();
     final all = await _repo.getAll();
     final byId = {for (final e in all) e.id: e};
@@ -62,7 +98,7 @@ class DailyWordsService {
     final idiomsNeeded = idioms.isEmpty ? 0 : idiomsPerDay;
     final key = '$_dailyPrefix${_dateKey(day)}';
 
-    // Ordre enregistré : 6 mots, puis idiom du matin, puis idiom de l'apres-midi.
+    // Ordre enregistré : 6 mots, puis idiom du matin, puis idiom de l'après-midi.
     final stored = prefs.getStringList(key);
     final List<String> ids;
     if (stored != null &&
@@ -89,7 +125,6 @@ class DailyWordsService {
             );
       ids = [...pickedWords, ...pickedIdioms];
       await prefs.setStringList(key, ids);
-      await _cleanupOldSets(prefs, keep: key);
     }
 
     final entries = ids.map((id) => byId[id]!).toList();
@@ -132,15 +167,19 @@ class DailyWordsService {
     return picked;
   }
 
-  Future<void> _cleanupOldSets(
-    SharedPreferences prefs, {
-    required String keep,
-  }) async {
-    final oldKeys = prefs
+  /// Supprime uniquement les tirages des jours passés (les jours futurs servent aux notifications).
+  Future<void> _cleanupPastSets(DateTime today) async {
+    final prefs = await SharedPreferences.getInstance();
+    final todayKey = _dateKey(today);
+    final pastKeys = prefs
         .getKeys()
-        .where((k) => k.startsWith(_dailyPrefix) && k != keep)
+        .where(
+          (k) =>
+              k.startsWith(_dailyPrefix) &&
+              k.substring(_dailyPrefix.length).compareTo(todayKey) < 0,
+        )
         .toList();
-    for (final k in oldKeys) {
+    for (final k in pastKeys) {
       await prefs.remove(k);
     }
   }
