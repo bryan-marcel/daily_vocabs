@@ -38,14 +38,8 @@ class DailyWords {
   bool isMorningUnlocked(DateTime now) => !now.isBefore(morningUnlockAt);
   bool isAfternoonUnlocked(DateTime now) => !now.isBefore(afternoonUnlockAt);
 
-  List<Word> get morningEntries => [
-    ...morning,
-    if (morningIdiom != null) morningIdiom!,
-  ];
-  List<Word> get afternoonEntries => [
-    ...afternoon,
-    if (afternoonIdiom != null) afternoonIdiom!,
-  ];
+  List<Word> get morningEntries => [...morning, ?morningIdiom];
+  List<Word> get afternoonEntries => [...afternoon, ?afternoonIdiom];
 }
 
 class DailyWordsService {

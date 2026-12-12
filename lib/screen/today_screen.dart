@@ -1,17 +1,25 @@
 import 'dart:async';
 
 import 'package:daily_vocab/models/word.dart';
+import 'package:daily_vocab/screen/exercise_screen.dart';
 import 'package:daily_vocab/screen/word_detail_screen.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
+import 'package:daily_vocab/services/exercise_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
 import 'package:daily_vocab/widgets/word_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 class TodayScreen extends StatefulWidget {
   final DailyWordsService dailyService;
+  final ExerciseService exerciseService;
   final TtsService tts;
 
-  const TodayScreen({super.key, required this.dailyService, required this.tts});
+  const TodayScreen({
+    super.key,
+    required this.dailyService,
+    required this.exerciseService,
+    required this.tts,
+  });
 
   @override
   State<TodayScreen> createState() => _TodayScreenState();
@@ -44,9 +52,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
 
   Future<void> _load() async {
     try {
-      final today = await widget.dailyService.getToday(
-        now: DateTime(2026, 12, 12, 10),
-      );
+      final today = await widget.dailyService.getToday();
       if (!mounted) return;
       setState(() {
         _today = today;
@@ -61,10 +67,17 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
   void _onTick() {
     final today = _today;
     if (today == null) return;
-    if (!DailyWordsService.isSameDay(DateTime.now(), today.date)) {
-      _load();
+    final now = DateTime.now();
+    final unlockJustHappened =
+        (!today.isMorningUnlocked(now.subtract(const Duration(minutes: 1))) &&
+            today.isMorningUnlocked(now)) ||
+        (!today.isAfternoonUnlocked(now.subtract(const Duration(minutes: 1))) &&
+            today.isAfternoonUnlocked(now));
+
+    if (!DailyWordsService.isSameDay(now, today.date) || unlockJustHappened) {
+      _load(); // recharge (et enregistre les mots débloqués)
     } else {
-      setState(() {});
+      setState(() {}); // rafraîchit le compte à rebours
     }
   }
 
@@ -76,11 +89,27 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
     );
   }
 
+  void _openPractice() {
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => ExerciseScreen(
+          exerciseService: widget.exerciseService,
+          tts: widget.tts,
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text("Today's words")),
       body: _buildBody(context),
+      floatingActionButton: FloatingActionButton.extended(
+        onPressed: _openPractice,
+        icon: const Icon(Icons.quiz_outlined),
+        label: const Text('Practice'),
+      ),
     );
   }
 
@@ -93,7 +122,6 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
         ),
       );
     }
-
     final today = _today;
     if (today == null) {
       return const Center(child: CircularProgressIndicator());
@@ -104,7 +132,12 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
       onRefresh: _load,
       child: ListView(
         physics: const AlwaysScrollableScrollPhysics(),
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(
+          16,
+          16,
+          16,
+          96,
+        ), // place pour le bouton Practice
         children: [
           Text(
             _formatDate(today.date),
@@ -208,7 +241,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
     );
   }
 
-  String _formatDate(DateTime date) {
+  String _formatDate(DateTime d) {
     const days = [
       'Monday',
       'Tuesday',
@@ -232,7 +265,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
       'November',
       'December',
     ];
-    return '${days[date.weekday - 1]}, ${months[date.month - 1]} ${date.day}';
+    return '${days[d.weekday - 1]}, ${months[d.month - 1]} ${d.day}';
   }
 }
 
@@ -249,11 +282,11 @@ class _LockedCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final remaining = unlockAt.difference(now);
     final hours = remaining.inHours;
     final minutes = remaining.inMinutes.remainder(60);
-    final hoursH = unlockAt.hour.toString().padLeft(2, '0');
+    final time =
+        '${unlockAt.hour.toString().padLeft(2, '0')}:${unlockAt.minute.toString().padLeft(2, '0')}';
     final countdown = hours > 0
         ? 'Unlocks in ${hours}h ${minutes}min'
         : 'Unlocks in ${(remaining.inSeconds / 60).ceil()} min';
@@ -261,7 +294,7 @@ class _LockedCard extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: const Icon(Icons.lock_outline),
-        title: Text('$label at $hoursH:00'),
+        title: Text('$label at $time'),
         subtitle: Text(countdown),
       ),
     );
