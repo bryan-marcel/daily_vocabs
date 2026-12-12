@@ -1,18 +1,24 @@
-import 'package:material_ui/material_ui.dart';
-
-import 'package:daily_vocab/services/exercise_service.dart';
 import 'package:daily_vocab/models/exercise.dart';
 import 'package:daily_vocab/models/word.dart';
 import 'package:daily_vocab/screen/word_detail_screen.dart';
+import 'package:daily_vocab/services/exercise_service.dart';
+import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
+import 'package:material_ui/material_ui.dart';
+
+enum SessionMode { practice, review }
 
 class ExerciseScreen extends StatefulWidget {
+  final SessionMode mode;
   final ExerciseService exerciseService;
+  final ProgressService progress;
   final TtsService tts;
 
   const ExerciseScreen({
     super.key,
+    required this.mode,
     required this.exerciseService,
+    required this.progress,
     required this.tts,
   });
 
@@ -23,11 +29,13 @@ class ExerciseScreen extends StatefulWidget {
 class _ExerciseScreenState extends State<ExerciseScreen> {
   List<Exercise>? _exercises;
   int _index = 0;
-  int? _selected;
-  bool? _typedCorrect;
+  int? _selected; // QCM
+  bool? _typedCorrect; // dictée
   final List<ExerciseResult> _results = [];
   final TextEditingController _controller = TextEditingController();
 
+  bool get _isReview => widget.mode == SessionMode.review;
+  String get _title => _isReview ? 'Review' : 'Practice';
   bool get _answered => _selected != null || _typedCorrect != null;
   Exercise get _current => _exercises![_index];
 
@@ -45,7 +53,9 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   }
 
   Future<void> _load() async {
-    final exercises = await widget.exerciseService.buildSession();
+    final exercises = _isReview
+        ? await widget.exerciseService.buildReviewSession()
+        : await widget.exerciseService.buildPracticeSession();
     if (!mounted) return;
     setState(() {
       _exercises = exercises;
@@ -53,7 +63,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       _results.clear();
       _resetAnswer();
     });
-    _autoplay();
+    _autoPlay();
   }
 
   void _resetAnswer() {
@@ -62,7 +72,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     _controller.clear();
   }
 
-  void _autoplay() {
+  void _autoPlay() {
     final exercises = _exercises;
     if (exercises == null || _index >= exercises.length) return;
     final c = exercises[_index];
@@ -71,14 +81,28 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     }
   }
 
+  Future<void> _record(Exercise c, bool correct) async {
+    try {
+      await widget.progress.recordAnswer(
+        entryId: c.target.id,
+        correct: correct,
+        exerciseType: c.type.name,
+      );
+    } catch (e) {
+      debugPrint('recordAnswer failed: $e');
+    }
+  }
+
   void _choose(int i) {
     if (_answered) return;
     final c = _current;
+    final correct = i == c.correctIndex;
     setState(() {
       _selected = i;
-      _results.add(ExerciseResult(c, i == c.correctIndex));
+      _results.add(ExerciseResult(c, correct));
     });
     widget.tts.speak(c.target.word);
+    _record(c, correct);
   }
 
   void _submitTyped() {
@@ -90,6 +114,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       _results.add(ExerciseResult(c, correct));
     });
     if (!correct) widget.tts.speak(c.target.word);
+    _record(c, correct);
   }
 
   void _next() {
@@ -97,7 +122,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
       _index++;
       _resetAnswer();
     });
-    _autoplay();
+    _autoPlay();
   }
 
   void _openDetail(Word word) {
@@ -110,22 +135,23 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final exercises = _exercises;
     if (exercises == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Practice')),
+        appBar: AppBar(title: Text(_title)),
         body: const Center(child: CircularProgressIndicator()),
       );
     }
     if (exercises.isEmpty) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Practice')),
-        body: const Center(
+        appBar: AppBar(title: Text(_title)),
+        body: Center(
           child: Padding(
-            padding: EdgeInsets.all(24),
+            padding: const EdgeInsets.all(24),
             child: Text(
-              'No words unlocked yet.\nCome back when your first words are available!',
+              _isReview
+                  ? 'Nothing to review right now. 🎉\nCome back tomorrow!'
+                  : 'No words unlocked yet.\nCome back when your first words are available!',
               textAlign: TextAlign.center,
             ),
           ),
@@ -136,7 +162,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     return _buildQuestion(context, exercises);
   }
 
-  // ---------- Question -----------
+  // ---------- Question ----------
 
   Widget _buildQuestion(BuildContext context, List<Exercise> exercises) {
     final theme = Theme.of(context);
@@ -144,7 +170,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('Practice ${_index + 1}/${exercises.length}'),
+        title: Text('$_title  ${_index + 1}/${exercises.length}'),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(4),
           child: LinearProgressIndicator(value: _index / exercises.length),
@@ -188,8 +214,8 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               ),
             ),
             IconButton.filledTonal(
-              onPressed: () => widget.tts.speak(c.target.word),
               icon: const Icon(Icons.volume_up),
+              onPressed: () => widget.tts.speak(c.target.word),
             ),
           ],
         );
@@ -243,7 +269,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   Widget _buildOptions(Exercise c) {
     return ListView.separated(
       itemCount: c.options.length,
-      separatorBuilder: (_, _) => const SizedBox(height: 10),
+      separatorBuilder: (_, __) => const SizedBox(height: 10),
       itemBuilder: (context, i) {
         Color? background;
         Color? foreground;
@@ -318,7 +344,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  '${c.target.word} - ${c.target.definition}',
+                  '${c.target.word} — ${c.target.definition}',
                   style: const TextStyle(color: Colors.black87),
                 ),
               ],
@@ -334,7 +360,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     );
   }
 
-  // ---------- Résultats -----------
+  // ---------- Résultats ----------
 
   Widget _buildResults(BuildContext context) {
     final theme = Theme.of(context);
@@ -342,12 +368,13 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     final total = _results.length;
     final ratio = total == 0 ? 0.0 : score / total;
     final message = ratio == 1
-        ? 'Perfect!'
+        ? 'Perfect! 🎉'
         : ratio >= 0.7
         ? 'Great job!'
         : ratio >= 0.4
         ? 'Good effort, keep practicing!'
         : "Don't give up, review these words!";
+
     final shown = <String>{};
     final mistakes = [
       for (final r in _results)
@@ -355,7 +382,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     ];
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Results')),
+      appBar: AppBar(title: Text('$_title results')),
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
@@ -372,6 +399,14 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
             textAlign: TextAlign.center,
             style: theme.textTheme.titleMedium,
           ),
+          if (_isReview && mistakes.isNotEmpty) ...[
+            const SizedBox(height: 8),
+            Text(
+              'Missed words will come back tomorrow.',
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodyMedium,
+            ),
+          ],
           const SizedBox(height: 24),
           if (mistakes.isNotEmpty) ...[
             Text('Review these', style: theme.textTheme.titleMedium),
@@ -393,12 +428,14 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
               ),
             const SizedBox(height: 24),
           ],
-          FilledButton.icon(
-            onPressed: _load,
-            icon: const Icon(Icons.refresh),
-            label: const Text('Practice again'),
-          ),
-          const SizedBox(height: 8),
+          if (!_isReview) ...[
+            FilledButton.icon(
+              onPressed: _load,
+              icon: const Icon(Icons.refresh),
+              label: const Text('Practice again'),
+            ),
+            const SizedBox(height: 8),
+          ],
           TextButton(
             onPressed: () => Navigator.of(context).pop(),
             child: const Text("Back to today's words"),

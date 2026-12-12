@@ -5,6 +5,7 @@ import 'package:daily_vocab/screen/exercise_screen.dart';
 import 'package:daily_vocab/screen/word_detail_screen.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/exercise_service.dart';
+import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
 import 'package:daily_vocab/widgets/word_card.dart';
 import 'package:material_ui/material_ui.dart';
@@ -12,12 +13,14 @@ import 'package:material_ui/material_ui.dart';
 class TodayScreen extends StatefulWidget {
   final DailyWordsService dailyService;
   final ExerciseService exerciseService;
+  final ProgressService progress;
   final TtsService tts;
 
   const TodayScreen({
     super.key,
     required this.dailyService,
     required this.exerciseService,
+    required this.progress,
     required this.tts,
   });
 
@@ -27,6 +30,9 @@ class TodayScreen extends StatefulWidget {
 
 class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
   DailyWords? _today;
+  int _dueCount = 0;
+  int _learnedCount = 0;
+  int _masteredCount = 0;
   Object? _error;
   Timer? _ticker;
 
@@ -52,10 +58,16 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
 
   Future<void> _load() async {
     try {
-      final today = await widget.dailyService.getToday();
+      final today = await widget.dailyService
+          .getToday(); // enregistre aussi les mots débloqués
+      final due = await widget.progress.dueIds();
+      final boxes = await widget.progress.countByBox();
       if (!mounted) return;
       setState(() {
         _today = today;
+        _dueCount = due.length;
+        _learnedCount = boxes.values.fold(0, (a, b) => a + b);
+        _masteredCount = boxes[ProgressService.maxBox] ?? 0;
         _error = null;
       });
     } catch (e) {
@@ -68,14 +80,15 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
     final today = _today;
     if (today == null) return;
     final now = DateTime.now();
+    final oneMinuteAgo = now.subtract(const Duration(minutes: 1));
     final unlockJustHappened =
-        (!today.isMorningUnlocked(now.subtract(const Duration(minutes: 1))) &&
+        (!today.isMorningUnlocked(oneMinuteAgo) &&
             today.isMorningUnlocked(now)) ||
-        (!today.isAfternoonUnlocked(now.subtract(const Duration(minutes: 1))) &&
+        (!today.isAfternoonUnlocked(oneMinuteAgo) &&
             today.isAfternoonUnlocked(now));
 
     if (!DailyWordsService.isSameDay(now, today.date) || unlockJustHappened) {
-      _load(); // recharge (et enregistre les mots débloqués)
+      _load();
     } else {
       setState(() {}); // rafraîchit le compte à rebours
     }
@@ -89,15 +102,18 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
     );
   }
 
-  void _openPractice() {
-    Navigator.of(context).push(
+  Future<void> _openSession(SessionMode mode) async {
+    await Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => ExerciseScreen(
+          mode: mode,
           exerciseService: widget.exerciseService,
+          progress: widget.progress,
           tts: widget.tts,
         ),
       ),
     );
+    _load(); // met à jour le nombre de révisions et les stats
   }
 
   @override
@@ -106,7 +122,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
       appBar: AppBar(title: const Text("Today's words")),
       body: _buildBody(context),
       floatingActionButton: FloatingActionButton.extended(
-        onPressed: _openPractice,
+        onPressed: () => _openSession(SessionMode.practice),
         icon: const Icon(Icons.quiz_outlined),
         label: const Text('Practice'),
       ),
@@ -127,6 +143,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
       return const Center(child: CircularProgressIndicator());
     }
 
+    final theme = Theme.of(context);
     final now = DateTime.now();
     return RefreshIndicator(
       onRefresh: _load,
@@ -139,11 +156,22 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
           96,
         ), // place pour le bouton Practice
         children: [
+          Text(_formatDate(today.date), style: theme.textTheme.titleMedium),
+          const SizedBox(height: 4),
           Text(
-            _formatDate(today.date),
-            style: Theme.of(context).textTheme.titleMedium,
+            'Learned: $_learnedCount  ·  Mastered: $_masteredCount',
+            style: theme.textTheme.bodyMedium?.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+            ),
           ),
           const SizedBox(height: 16),
+          if (_dueCount > 0) ...[
+            _ReviewBanner(
+              dueCount: _dueCount,
+              onStart: () => _openSession(SessionMode.review),
+            ),
+            const SizedBox(height: 16),
+          ],
           _section(
             context,
             title: 'Morning',
@@ -266,6 +294,52 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
       'December',
     ];
     return '${days[d.weekday - 1]}, ${months[d.month - 1]} ${d.day}';
+  }
+}
+
+class _ReviewBanner extends StatelessWidget {
+  final int dueCount;
+  final VoidCallback onStart;
+
+  const _ReviewBanner({required this.dueCount, required this.onStart});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Card(
+      color: scheme.primaryContainer,
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Row(
+          children: [
+            Icon(Icons.replay, color: scheme.onPrimaryContainer),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '$dueCount ${dueCount == 1 ? 'word' : 'words'} to review',
+                    style: theme.textTheme.titleMedium?.copyWith(
+                      color: scheme.onPrimaryContainer,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  Text(
+                    'Keep them in your memory',
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: scheme.onPrimaryContainer,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            FilledButton(onPressed: onStart, child: const Text('Review')),
+          ],
+        ),
+      ),
+    );
   }
 }
 

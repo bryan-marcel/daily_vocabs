@@ -1,9 +1,9 @@
 import 'dart:math';
 
+import 'package:daily_vocab/data/word_repository.dart';
+import 'package:daily_vocab/models/word.dart';
+import 'package:daily_vocab/services/progress_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-
-import '../data/word_repository.dart';
-import '../models/word.dart';
 
 class DailyWords {
   final DateTime date;
@@ -52,11 +52,11 @@ class DailyWordsService {
 
   static const String _seenWordsKey = 'seen_word_ids';
   static const String _seenIdiomsKey = 'seen_idiom_ids';
-  static const String _learnedKey = 'learned_ids';
   static const String _dailyPrefix = 'daily_';
 
   final WordRepository _repo;
-  DailyWordsService(this._repo);
+  final ProgressService _progress;
+  DailyWordsService(this._repo, this._progress);
 
   // Verrou simple : les opérations s'exécutent l'une après l'autre.
   Future<void> _lock = Future.value();
@@ -102,26 +102,13 @@ class DailyWordsService {
     });
   }
 
-  /// Ids des mots et idioms déjà débloqués, du plus ancien au plus récent.
-  Future<List<String>> getLearnedIds() => _synchronized(() async {
-    final prefs = await SharedPreferences.getInstance();
-    return prefs.getStringList(_learnedKey) ?? <String>[];
-  });
-
   Future<void> _recordUnlocked(DailyWords day, DateTime now) async {
     final unlocked = <String>[
       if (day.isMorningUnlocked(now)) ...day.morningEntries.map((e) => e.id),
       if (day.isAfternoonUnlocked(now))
         ...day.afternoonEntries.map((e) => e.id),
     ];
-    if (unlocked.isEmpty) return;
-
-    final prefs = await SharedPreferences.getInstance();
-    final learned = prefs.getStringList(_learnedKey) ?? <String>[];
-    final known = learned.toSet();
-    final toAdd = unlocked.where((id) => !known.contains(id)).toList();
-    if (toAdd.isEmpty) return;
-    await prefs.setStringList(_learnedKey, [...learned, ...toAdd]);
+    await _progress.addUnlocked(unlocked, now: now);
   }
 
   Future<DailyWords> _getOrCreate(DateTime day) async {

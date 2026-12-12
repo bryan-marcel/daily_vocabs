@@ -1,19 +1,26 @@
 import 'dart:async';
 
+import 'package:daily_vocab/data/database.dart';
 import 'package:daily_vocab/data/word_repository.dart';
 import 'package:daily_vocab/screen/today_screen.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/exercise_service.dart';
 import 'package:daily_vocab/services/notification_service.dart';
+import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
 import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
+  final db = AppDatabase();
+  final progress = ProgressService(db);
+  await progress.migrateFromPrefs();
+  // await progress.debugMakeAllDue(); // ← décommente pour tester les révisions
+
   final repo = WordRepository();
-  final dailyService = DailyWordsService(repo);
-  final exerciseService = ExerciseService(repo, dailyService);
+  final dailyService = DailyWordsService(repo, progress);
+  final exerciseService = ExerciseService(repo, progress);
   final notifications = NotificationService();
   await notifications.init();
 
@@ -21,6 +28,7 @@ Future<void> main() async {
     VocabApp(
       dailyService: dailyService,
       exerciseService: exerciseService,
+      progress: progress,
       tts: TtsService(),
     ),
   );
@@ -29,14 +37,13 @@ Future<void> main() async {
   unawaited(_setupNotifications(notifications, dailyService));
 }
 
-Future<void>? _setupNotifications(
+Future<void> _setupNotifications(
   NotificationService notifications,
   DailyWordsService dailyService,
 ) async {
   try {
     await notifications.requestPermission();
     await notifications.scheduleUpcoming(dailyService);
-    // await notifications.showTestNow();
   } catch (e, st) {
     debugPrint('Notification setup failed: $e\n$st');
   }
@@ -45,18 +52,19 @@ Future<void>? _setupNotifications(
 class VocabApp extends StatelessWidget {
   final DailyWordsService dailyService;
   final ExerciseService exerciseService;
+  final ProgressService progress;
   final TtsService tts;
 
   const VocabApp({
     super.key,
     required this.dailyService,
     required this.exerciseService,
+    required this.progress,
     required this.tts,
   });
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     return MaterialApp(
       title: 'Daily Vocab',
       debugShowCheckedModeBanner: false,
@@ -69,6 +77,7 @@ class VocabApp extends StatelessWidget {
       home: TodayScreen(
         dailyService: dailyService,
         exerciseService: exerciseService,
+        progress: progress,
         tts: tts,
       ),
     );

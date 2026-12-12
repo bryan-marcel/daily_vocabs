@@ -3,28 +3,33 @@ import 'dart:math';
 import 'package:daily_vocab/data/word_repository.dart';
 import 'package:daily_vocab/models/exercise.dart';
 import 'package:daily_vocab/models/word.dart';
-import 'package:daily_vocab/services/daily_words_service.dart';
+import 'package:daily_vocab/services/progress_service.dart';
 
 class ExerciseService {
   static const int sessionLength = 10;
-  static const int _recentCount = 8;
+  static const int maxReviewItems = 20;
+  static const int _recentCount =
+      8; // en Practice, les 8 derniers débloqués passent en priorité
 
   final WordRepository _repo;
-  final DailyWordsService _daily;
+  final ProgressService _progress;
   final Random _random;
 
-  ExerciseService(this._repo, this._daily, {Random? random})
+  ExerciseService(this._repo, this._progress, {Random? random})
     : _random = random ?? Random();
 
-  Future<List<Exercise>> buildSession({int length = sessionLength}) async {
+  /// Entraînement libre : surtout les mots récents, un mot peut revenir plusieurs fois.
+  Future<List<Exercise>> buildPracticeSession({
+    int length = sessionLength,
+  }) async {
     final all = await _repo.getAll();
     final byId = {for (final e in all) e.id: e};
-    final learnedIds = await _daily.getLearnedIds();
-    final learned = learnedIds.map((id) => byId[id]).whereType<Word>().toList();
-    if (learned.isEmpty) return [];
+    final newestFirst = (await _progress.learnedIdsNewestFirst())
+        .map((id) => byId[id])
+        .whereType<Word>()
+        .toList();
+    if (newestFirst.isEmpty) return [];
 
-    //Les plus récents d'abord, puis les anciens au hasard.
-    final newestFirst = learned.reversed.toList();
     final recent = newestFirst.take(_recentCount).toList();
     final older = newestFirst.skip(_recentCount).toList()..shuffle(_random);
     final ordered = [...recent, ...older];
@@ -32,7 +37,26 @@ class ExerciseService {
     final targets = [
       for (var i = 0; i < length; i++) ordered[i % ordered.length],
     ]..shuffle(_random);
+    return _buildAll(targets, all);
+  }
 
+  /// Révision : chaque entrée due une seule fois.
+  Future<List<Exercise>> buildReviewSession({
+    int maxItems = maxReviewItems,
+  }) async {
+    final all = await _repo.getAll();
+    final byId = {for (final e in all) e.id: e};
+    final due =
+        (await _progress.dueIds())
+            .map((id) => byId[id])
+            .whereType<Word>()
+            .take(maxItems)
+            .toList()
+          ..shuffle(_random);
+    return _buildAll(due, all);
+  }
+
+  List<Exercise> _buildAll(List<Word> targets, List<Word> all) {
     final exercises = <Exercise>[];
     ExerciseType? previousType;
     for (final target in targets) {
@@ -112,8 +136,7 @@ class ExerciseService {
     );
   }
 
-  /// Remplace le mot (ou l'idiom) dans un exemple par "_____", formes conjuguées comprises
-  /// (postpone -> postponed, struggle -> struggled). Retourne null si aucun exemple ne convient.
+  /// Remplace le mot (ou l'idiom) dans un exemple par "_____", formes conjuguées comprises.
   String? _blankSentence(Word target) {
     final parts = target.word
         .trim()
@@ -126,6 +149,6 @@ class ExerciseService {
     final candidates = target.examples.where(pattern.hasMatch).toList();
     if (candidates.isEmpty) return null;
     final sentence = candidates[_random.nextInt(candidates.length)];
-    return sentence.replaceFirst(pattern, '______');
+    return sentence.replaceFirst(pattern, '_____');
   }
 }
