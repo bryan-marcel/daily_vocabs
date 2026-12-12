@@ -1,8 +1,9 @@
 import 'dart:math';
 
-import 'package:daily_vocab/data/word_repository.dart';
-import 'package:daily_vocab/models/word.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+import '../data/word_repository.dart';
+import '../models/word.dart';
 
 class DailyWords {
   final DateTime date;
@@ -19,27 +20,45 @@ class DailyWords {
     this.afternoonIdiom,
   });
 
-  DateTime get morningUnlockAt =>
-      DateTime(date.year, date.month, date.day, DailyWordsService.morningHour);
+  DateTime get morningUnlockAt => DateTime(
+    date.year,
+    date.month,
+    date.day,
+    DailyWordsService.morningHour,
+    DailyWordsService.morningMinute,
+  );
   DateTime get afternoonUnlockAt => DateTime(
     date.year,
     date.month,
     date.day,
     DailyWordsService.afternoonHour,
+    DailyWordsService.afternoonMinute,
   );
 
   bool isMorningUnlocked(DateTime now) => !now.isBefore(morningUnlockAt);
   bool isAfternoonUnlocked(DateTime now) => !now.isBefore(afternoonUnlockAt);
+
+  List<Word> get morningEntries => [
+    ...morning,
+    if (morningIdiom != null) morningIdiom!,
+  ];
+  List<Word> get afternoonEntries => [
+    ...afternoon,
+    if (afternoonIdiom != null) afternoonIdiom!,
+  ];
 }
 
 class DailyWordsService {
   static const int morningHour = 6;
+  static const int morningMinute = 0;
   static const int afternoonHour = 13;
+  static const int afternoonMinute = 0;
   static const int wordsPerBatch = 3;
   static const int idiomsPerDay = 2;
 
   static const String _seenWordsKey = 'seen_word_ids';
   static const String _seenIdiomsKey = 'seen_idiom_ids';
+  static const String _learnedKey = 'learned_ids';
   static const String _dailyPrefix = 'daily_';
 
   final WordRepository _repo;
@@ -64,10 +83,12 @@ class DailyWordsService {
 
   /// [now] est paramétrable pour tester (ex: simuler 15h).
   Future<DailyWords> getToday({DateTime? now}) {
-    final today = _startOfDay(now ?? DateTime.now());
+    final moment = now ?? DateTime.now();
+    final today = _startOfDay(moment);
     return _synchronized(() async {
       final result = await _getOrCreate(today);
       await _cleanupPastSets(today);
+      await _recordUnlocked(result, moment);
       return result;
     });
   }
@@ -85,6 +106,28 @@ class DailyWordsService {
       await _cleanupPastSets(start);
       return result;
     });
+  }
+
+  /// Ids des mots et idioms déjà débloqués, du plus ancien au plus récent.
+  Future<List<String>> getLearnedIds() => _synchronized(() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getStringList(_learnedKey) ?? <String>[];
+  });
+
+  Future<void> _recordUnlocked(DailyWords day, DateTime now) async {
+    final unlocked = <String>[
+      if (day.isMorningUnlocked(now)) ...day.morningEntries.map((e) => e.id),
+      if (day.isAfternoonUnlocked(now))
+        ...day.afternoonEntries.map((e) => e.id),
+    ];
+    if (unlocked.isEmpty) return;
+
+    final prefs = await SharedPreferences.getInstance();
+    final learned = prefs.getStringList(_learnedKey) ?? <String>[];
+    final known = learned.toSet();
+    final toAdd = unlocked.where((id) => !known.contains(id)).toList();
+    if (toAdd.isEmpty) return;
+    await prefs.setStringList(_learnedKey, [...learned, ...toAdd]);
   }
 
   Future<DailyWords> _getOrCreate(DateTime day) async {
