@@ -80,6 +80,7 @@ class DailyWordsService {
     final moment = now ?? DateTime.now();
     final today = _startOfDay(moment);
     return _synchronized(() async {
+      await (await SharedPreferences.getInstance()).reload();
       final result = await _getOrCreate(today);
       await _cleanupPastSets(today);
       await _recordUnlocked(result, moment);
@@ -91,6 +92,7 @@ class DailyWordsService {
   Future<List<DailyWords>> getUpcoming(int days, {DateTime? from}) {
     final start = _startOfDay(from ?? DateTime.now());
     return _synchronized(() async {
+      await (await SharedPreferences.getInstance()).reload();
       final result = <DailyWords>[];
       for (var i = 0; i < days; i++) {
         result.add(

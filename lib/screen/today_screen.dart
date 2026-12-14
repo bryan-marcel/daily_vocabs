@@ -7,6 +7,7 @@ import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/exercise_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
+import 'package:daily_vocab/services/widget_service.dart';
 import 'package:daily_vocab/widgets/word_card.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -14,6 +15,7 @@ class TodayScreen extends StatefulWidget {
   final DailyWordsService dailyService;
   final ExerciseService exerciseService;
   final ProgressService progress;
+  final WidgetService widgetService;
   final TtsService tts;
 
   const TodayScreen({
@@ -21,6 +23,7 @@ class TodayScreen extends StatefulWidget {
     required this.dailyService,
     required this.exerciseService,
     required this.progress,
+    required this.widgetService,
     required this.tts,
   });
 
@@ -70,6 +73,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
         _masteredCount = boxes[ProgressService.maxBox] ?? 0;
         _error = null;
       });
+      widget.widgetService.refresh();
     } catch (e) {
       if (!mounted) return;
       setState(() => _error = e);

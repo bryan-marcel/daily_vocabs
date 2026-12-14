@@ -31,7 +31,13 @@ class ReviewLogs extends Table {
 @DriftDatabase(tables: [EntryProgress, ReviewLogs])
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor])
-    : super(executor ?? driftDatabase(name: 'daily_vocab'));
+    : super(
+        executor ??
+            driftDatabase(
+              name: 'daily_vocab',
+              native: const DriftNativeOptions(shareAcrossIsolates: true),
+            ),
+      );
 
   @override
   // ignore: override_on_non_overriding_member
