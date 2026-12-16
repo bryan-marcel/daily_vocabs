@@ -12,5 +12,717 @@
             "She was curious about how the machine worked.",
             "Kids are naturally curious."
         ]
+    },
+    {
+        "id": "w0163",
+        "type": "word",
+        "word": "actually",
+        "partOfSpeech": "adverb",
+        "level": "A2",
+        "ipaUs": "/ˈæk.tʃu.ə.li/",
+        "ipaUk": "/ˈæk.tʃu.ə.li/",
+        "definition": "used to say what is really true, especially when it is surprising",
+        "examples": [
+            "I thought it would be hard, but it was actually easy.",
+            "Actually, I don't like coffee."
+        ],
+        "note": "False friend for French speakers: it does NOT mean 'currently'."
+    },
+    {
+        "id": "w0164",
+        "type": "word",
+        "word": "afraid",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/əˈfreɪd/",
+        "ipaUk": "/əˈfreɪd/",
+        "definition": "feeling fear, or worried that something bad will happen",
+        "examples": [
+            "My little sister is afraid of the dark.",
+            "Don't be afraid to ask questions."
+        ],
+        "note": "'I'm afraid…' is also a polite way to give bad news: I'm afraid we're closed."
+    },
+    {
+        "id": "w0165",
+        "type": "word",
+        "word": "agree",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/əˈɡriː/",
+        "ipaUk": "/əˈɡriː/",
+        "definition": "to have the same opinion as someone else",
+        "examples": [
+            "I agree with you.",
+            "We agreed to meet at six."
+        ]
+    },
+    {
+        "id": "w0166",
+        "type": "word",
+        "word": "allow",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/əˈlaʊ/",
+        "ipaUk": "/əˈlaʊ/",
+        "definition": "to give someone permission to do something",
+        "examples": [
+            "My parents don't allow me to stay out late.",
+            "Phones are not allowed in the exam room."
+        ]
+    },
+    {
+        "id": "w0167",
+        "type": "word",
+        "word": "angry",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈæŋ.ɡri/",
+        "ipaUk": "/ˈæŋ.ɡri/",
+        "definition": "having a strong feeling against someone who has behaved badly",
+        "examples": [
+            "She was angry with me for being late.",
+            "Don't get angry, it was an accident."
+        ]
+    },
+    {
+        "id": "w0168",
+        "type": "word",
+        "word": "arrive",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/əˈraɪv/",
+        "ipaUk": "/əˈraɪv/",
+        "definition": "to reach a place at the end of a journey",
+        "examples": [
+            "What time does the train arrive?",
+            "We arrived in Paris at midnight."
+        ],
+        "note": "Say 'arrive in' a city or country, 'arrive at' a building or place."
+    },
+    {
+        "id": "w0169",
+        "type": "word",
+        "word": "believe",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/bɪˈliːv/",
+        "ipaUk": "/bɪˈliːv/",
+        "definition": "to think that something is true",
+        "examples": [
+            "I don't believe his story.",
+            "She believes that hard work pays off."
+        ]
+    },
+    {
+        "id": "w0170",
+        "type": "word",
+        "word": "boring",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈbɔːr.ɪŋ/",
+        "ipaUk": "/ˈbɔː.rɪŋ/",
+        "definition": "not interesting or exciting",
+        "examples": [
+            "The movie was so boring that I fell asleep.",
+            "My job isn't boring at all."
+        ],
+        "note": "Boring = the thing; bored = how you feel. The film was boring, so I was bored."
+    },
+    {
+        "id": "w0171",
+        "type": "word",
+        "word": "busy",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈbɪz.i/",
+        "ipaUk": "/ˈbɪz.i/",
+        "definition": "having a lot of things to do",
+        "examples": [
+            "I'm too busy to talk right now.",
+            "The market is always busy on Saturdays."
+        ]
+    },
+    {
+        "id": "w0172",
+        "type": "word",
+        "word": "careful",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈker.fəl/",
+        "ipaUk": "/ˈkeə.fəl/",
+        "definition": "giving attention to what you are doing so that you avoid problems or danger",
+        "examples": [
+            "Be careful, the floor is wet.",
+            "She's a careful driver."
+        ]
+    },
+    {
+        "id": "w0173",
+        "type": "word",
+        "word": "celebrate",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ˈsel.ə.breɪt/",
+        "ipaUk": "/ˈsel.ɪ.breɪt/",
+        "definition": "to do something enjoyable for a special occasion",
+        "examples": [
+            "We celebrate New Year with our family.",
+            "They celebrated their anniversary in a nice restaurant."
+        ]
+    },
+    {
+        "id": "w0174",
+        "type": "word",
+        "word": "cheap",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/tʃiːp/",
+        "ipaUk": "/tʃiːp/",
+        "definition": "not costing a lot of money",
+        "examples": [
+            "This shop sells cheap clothes.",
+            "Fruit is cheap at the market."
+        ]
+    },
+    {
+        "id": "w0175",
+        "type": "word",
+        "word": "choose",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/tʃuːz/",
+        "ipaUk": "/tʃuːz/",
+        "definition": "to decide which one you want from several options",
+        "examples": [
+            "You can choose any color you like.",
+            "It's hard to choose between these two phones."
+        ],
+        "note": "Past: chose, chosen."
+    },
+    {
+        "id": "w0176",
+        "type": "word",
+        "word": "clever",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈklev.ɚ/",
+        "ipaUk": "/ˈklev.ər/",
+        "definition": "able to learn and understand things quickly",
+        "examples": [
+            "She's a very clever student.",
+            "That's a clever idea!"
+        ],
+        "note": "More common in British English; Americans often say 'smart'."
+    },
+    {
+        "id": "w0177",
+        "type": "word",
+        "word": "compare",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/kəmˈper/",
+        "ipaUk": "/kəmˈpeər/",
+        "definition": "to look at two or more things to see how they are similar or different",
+        "examples": [
+            "Compare the prices before you buy.",
+            "My English is better if you compare it with last year."
+        ]
+    },
+    {
+        "id": "w0178",
+        "type": "word",
+        "word": "dangerous",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈdeɪn.dʒɚ.əs/",
+        "ipaUk": "/ˈdeɪn.dʒər.əs/",
+        "definition": "able to cause harm or injury",
+        "examples": [
+            "It's dangerous to swim here.",
+            "Driving fast is dangerous."
+        ]
+    },
+    {
+        "id": "w0179",
+        "type": "word",
+        "word": "decide",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/dɪˈsaɪd/",
+        "ipaUk": "/dɪˈsaɪd/",
+        "definition": "to make a choice about something after thinking about it",
+        "examples": [
+            "I can't decide what to wear.",
+            "We decided to stay at home."
+        ]
+    },
+    {
+        "id": "w0180",
+        "type": "word",
+        "word": "describe",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/dɪˈskraɪb/",
+        "ipaUk": "/dɪˈskraɪb/",
+        "definition": "to say or write what someone or something is like",
+        "examples": [
+            "Can you describe the man you saw?",
+            "She described her new house to me."
+        ]
+    },
+    {
+        "id": "w0181",
+        "type": "word",
+        "word": "difficult",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈdɪf.ə.kəlt/",
+        "ipaUk": "/ˈdɪf.ɪ.kəlt/",
+        "definition": "not easy; needing a lot of effort or skill",
+        "examples": [
+            "This exercise is very difficult.",
+            "It's difficult to find a good job."
+        ]
+    },
+    {
+        "id": "w0182",
+        "type": "word",
+        "word": "enjoy",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ɪnˈdʒɔɪ/",
+        "ipaUk": "/ɪnˈdʒɔɪ/",
+        "definition": "to get pleasure from something",
+        "examples": [
+            "I really enjoy cooking.",
+            "Did you enjoy the party?"
+        ],
+        "note": "Followed by -ing: I enjoy reading, not 'I enjoy to read'."
+    },
+    {
+        "id": "w0183",
+        "type": "word",
+        "word": "explain",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ɪkˈspleɪn/",
+        "ipaUk": "/ɪkˈspleɪn/",
+        "definition": "to make something clear or easy to understand",
+        "examples": [
+            "Can you explain this word to me?",
+            "The teacher explained the rules again."
+        ],
+        "note": "Say 'explain something to someone', not 'explain someone something'."
+    },
+    {
+        "id": "w0184",
+        "type": "word",
+        "word": "famous",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈfeɪ.məs/",
+        "ipaUk": "/ˈfeɪ.məs/",
+        "definition": "known by many people",
+        "examples": [
+            "She wants to be a famous singer.",
+            "Madagascar is famous for its lemurs."
+        ]
+    },
+    {
+        "id": "w0185",
+        "type": "word",
+        "word": "forget",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/fɚˈɡet/",
+        "ipaUk": "/fəˈɡet/",
+        "definition": "to not remember something",
+        "examples": [
+            "Don't forget your keys!",
+            "I always forget people's names."
+        ],
+        "note": "Past: forgot, forgotten."
+    },
+    {
+        "id": "w0186",
+        "type": "word",
+        "word": "friendly",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈfrend.li/",
+        "ipaUk": "/ˈfrend.li/",
+        "definition": "behaving in a kind and pleasant way",
+        "examples": [
+            "The people here are very friendly.",
+            "He gave me a friendly smile."
+        ]
+    },
+    {
+        "id": "w0187",
+        "type": "word",
+        "word": "healthy",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈhel.θi/",
+        "ipaUk": "/ˈhel.θi/",
+        "definition": "good for your body, or physically strong and well",
+        "examples": [
+            "Try to eat healthy food.",
+            "My grandmother is still very healthy."
+        ]
+    },
+    {
+        "id": "w0188",
+        "type": "word",
+        "word": "hungry",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈhʌŋ.ɡri/",
+        "ipaUk": "/ˈhʌŋ.ɡri/",
+        "definition": "wanting or needing food",
+        "examples": [
+            "I'm hungry, let's eat.",
+            "The kids were hungry after school."
+        ]
+    },
+    {
+        "id": "w0189",
+        "type": "word",
+        "word": "invite",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ɪnˈvaɪt/",
+        "ipaUk": "/ɪnˈvaɪt/",
+        "definition": "to ask someone to come to an event or place",
+        "examples": [
+            "I want to invite you to my birthday party.",
+            "They invited us for dinner."
+        ]
+    },
+    {
+        "id": "w0190",
+        "type": "word",
+        "word": "journey",
+        "partOfSpeech": "noun",
+        "level": "A2",
+        "ipaUs": "/ˈdʒɝː.ni/",
+        "ipaUk": "/ˈdʒɜː.ni/",
+        "definition": "the act of travelling from one place to another",
+        "examples": [
+            "The journey takes three hours by bus.",
+            "Have a safe journey!"
+        ]
+    },
+    {
+        "id": "w0191",
+        "type": "word",
+        "word": "kind",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/kaɪnd/",
+        "ipaUk": "/kaɪnd/",
+        "definition": "generous, helpful and caring towards other people",
+        "examples": [
+            "Thank you, that's very kind of you.",
+            "She's always kind to animals."
+        ],
+        "note": "As a noun, 'kind' means type: What kind of music do you like?"
+    },
+    {
+        "id": "w0192",
+        "type": "word",
+        "word": "lazy",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈleɪ.zi/",
+        "ipaUk": "/ˈleɪ.zi/",
+        "definition": "not wanting to work or make an effort",
+        "examples": [
+            "Don't be lazy, help me clean!",
+            "I feel lazy on Sunday mornings."
+        ]
+    },
+    {
+        "id": "w0193",
+        "type": "word",
+        "word": "lucky",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈlʌk.i/",
+        "ipaUk": "/ˈlʌk.i/",
+        "definition": "having good things happen to you by chance",
+        "examples": [
+            "You're lucky to have such good friends.",
+            "Seven is my lucky number."
+        ]
+    },
+    {
+        "id": "w0194",
+        "type": "word",
+        "word": "message",
+        "partOfSpeech": "noun",
+        "level": "A2",
+        "ipaUs": "/ˈmes.ɪdʒ/",
+        "ipaUk": "/ˈmes.ɪdʒ/",
+        "definition": "a short piece of written or spoken information you send to someone",
+        "examples": [
+            "I sent you a message this morning.",
+            "Can I leave a message for her?"
+        ]
+    },
+    {
+        "id": "w0195",
+        "type": "word",
+        "word": "noisy",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈnɔɪ.zi/",
+        "ipaUk": "/ˈnɔɪ.zi/",
+        "definition": "making a lot of loud sound",
+        "examples": [
+            "The street is very noisy at night.",
+            "Our neighbours are so noisy!"
+        ]
+    },
+    {
+        "id": "w0196",
+        "type": "word",
+        "word": "order",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ˈɔːr.dɚ/",
+        "ipaUk": "/ˈɔː.dər/",
+        "definition": "to ask for food, drinks or goods",
+        "examples": [
+            "Are you ready to order?",
+            "I ordered a new phone online."
+        ]
+    },
+    {
+        "id": "w0197",
+        "type": "word",
+        "word": "polite",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/pəˈlaɪt/",
+        "ipaUk": "/pəˈlaɪt/",
+        "definition": "behaving in a way that shows respect for other people",
+        "examples": [
+            "It's polite to say thank you.",
+            "He's always very polite to customers."
+        ]
+    },
+    {
+        "id": "w0198",
+        "type": "word",
+        "word": "popular",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈpɑː.pjə.lɚ/",
+        "ipaUk": "/ˈpɒp.jə.lər/",
+        "definition": "liked by many people",
+        "examples": [
+            "Football is very popular in Africa.",
+            "This is our most popular dish."
+        ]
+    },
+    {
+        "id": "w0199",
+        "type": "word",
+        "word": "promise",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ˈprɑː.mɪs/",
+        "ipaUk": "/ˈprɒm.ɪs/",
+        "definition": "to tell someone that you will certainly do something",
+        "examples": [
+            "I promise I'll call you tomorrow.",
+            "He promised to help me."
+        ]
+    },
+    {
+        "id": "w0200",
+        "type": "word",
+        "word": "quiet",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈkwaɪ.ət/",
+        "ipaUk": "/ˈkwaɪ.ət/",
+        "definition": "making little or no noise",
+        "examples": [
+            "The library is very quiet.",
+            "Please be quiet, the baby is sleeping."
+        ],
+        "note": "Don't confuse with 'quite' /kwaɪt/ (= fairly)."
+    },
+    {
+        "id": "w0201",
+        "type": "word",
+        "word": "receive",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/rɪˈsiːv/",
+        "ipaUk": "/rɪˈsiːv/",
+        "definition": "to get something that someone gives or sends you",
+        "examples": [
+            "Did you receive my email?",
+            "She received a prize for her work."
+        ]
+    },
+    {
+        "id": "w0202",
+        "type": "word",
+        "word": "remember",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/rɪˈmem.bɚ/",
+        "ipaUk": "/rɪˈmem.bər/",
+        "definition": "to keep something in your mind, or to bring it back into your mind",
+        "examples": [
+            "Do you remember my name?",
+            "I can't remember where I put my phone."
+        ]
+    },
+    {
+        "id": "w0203",
+        "type": "word",
+        "word": "rude",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ruːd/",
+        "ipaUk": "/ruːd/",
+        "definition": "not polite; showing no respect",
+        "examples": [
+            "It's rude to interrupt people.",
+            "The waiter was very rude to us."
+        ]
+    },
+    {
+        "id": "w0204",
+        "type": "word",
+        "word": "safe",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/seɪf/",
+        "ipaUk": "/seɪf/",
+        "definition": "not in danger, or not likely to cause harm",
+        "examples": [
+            "Is it safe to walk here at night?",
+            "Keep your passport in a safe place."
+        ]
+    },
+    {
+        "id": "w0205",
+        "type": "word",
+        "word": "serious",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈsɪr.i.əs/",
+        "ipaUk": "/ˈsɪə.ri.əs/",
+        "definition": "not joking, or very bad and important",
+        "examples": [
+            "Are you serious?",
+            "He had a serious accident."
+        ]
+    },
+    {
+        "id": "w0206",
+        "type": "word",
+        "word": "share",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ʃer/",
+        "ipaUk": "/ʃeər/",
+        "definition": "to have or use something together with other people",
+        "examples": [
+            "Can I share your umbrella?",
+            "We share a flat with two friends."
+        ]
+    },
+    {
+        "id": "w0207",
+        "type": "word",
+        "word": "strange",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/streɪndʒ/",
+        "ipaUk": "/streɪndʒ/",
+        "definition": "unusual or difficult to understand",
+        "examples": [
+            "I heard a strange noise last night.",
+            "It's strange that he didn't call."
+        ]
+    },
+    {
+        "id": "w0208",
+        "type": "word",
+        "word": "surprised",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/sɚˈpraɪzd/",
+        "ipaUk": "/səˈpraɪzd/",
+        "definition": "feeling or showing that something unexpected has happened",
+        "examples": [
+            "I was surprised to see him at the party.",
+            "She looked surprised when we gave her the gift."
+        ]
+    },
+    {
+        "id": "w0209",
+        "type": "word",
+        "word": "tidy",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈtaɪ.di/",
+        "ipaUk": "/ˈtaɪ.di/",
+        "definition": "neat and organized, with everything in its place",
+        "examples": [
+            "Please keep your room tidy.",
+            "Her desk is always tidy."
+        ],
+        "note": "Mostly British English; Americans often say 'neat'."
+    },
+    {
+        "id": "w0210",
+        "type": "word",
+        "word": "wonderful",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈwʌn.dɚ.fəl/",
+        "ipaUk": "/ˈwʌn.də.fəl/",
+        "definition": "extremely good or pleasant",
+        "examples": [
+            "We had a wonderful holiday.",
+            "What a wonderful idea!"
+        ]
+    },
+    {
+        "id": "w0211",
+        "type": "word",
+        "word": "worry",
+        "partOfSpeech": "verb",
+        "level": "A2",
+        "ipaUs": "/ˈwɝː.i/",
+        "ipaUk": "/ˈwʌr.i/",
+        "definition": "to keep thinking about problems or bad things that might happen",
+        "examples": [
+            "Don't worry, everything will be fine.",
+            "My mother always worries about me."
+        ]
+    },
+    {
+        "id": "w0212",
+        "type": "word",
+        "word": "nervous",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈnɝː.vəs/",
+        "ipaUk": "/ˈnɜː.vəs/",
+        "definition": "a little afraid or worried about something that is going to happen",
+        "examples": [
+            "I always feel nervous before exams.",
+            "She was nervous about her first day at work."
+        ]
     }
 ]

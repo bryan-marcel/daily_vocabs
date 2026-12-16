@@ -1,0 +1,711 @@
+[
+    {
+        "id": "w0213",
+        "type": "word",
+        "word": "admire",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ədˈmaɪr/",
+        "ipaUk": "/ədˈmaɪər/",
+        "definition": "to respect and approve of someone or something",
+        "examples": [
+            "I really admire my father.",
+            "We stopped to admire the view."
+        ]
+    },
+    {
+        "id": "w0214",
+        "type": "word",
+        "word": "announce",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/əˈnaʊns/",
+        "ipaUk": "/əˈnaʊns/",
+        "definition": "to tell people something officially and publicly",
+        "examples": [
+            "They will announce the winner tomorrow.",
+            "The company announced new jobs."
+        ]
+    },
+    {
+        "id": "w0215",
+        "type": "word",
+        "word": "argue",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˈɑːrɡ.juː/",
+        "ipaUk": "/ˈɑːɡ.juː/",
+        "definition": "to speak angrily to someone because you disagree",
+        "examples": [
+            "My brothers argue all the time.",
+            "They argued about money."
+        ]
+    },
+    {
+        "id": "w0216",
+        "type": "word",
+        "word": "attempt",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/əˈtempt/",
+        "ipaUk": "/əˈtempt/",
+        "definition": "an act of trying to do something difficult",
+        "examples": [
+            "He passed his driving test at the first attempt.",
+            "This is my third attempt to call you."
+        ]
+    },
+    {
+        "id": "w0217",
+        "type": "word",
+        "word": "benefit",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈben.ə.fɪt/",
+        "ipaUk": "/ˈben.ɪ.fɪt/",
+        "definition": "an advantage or good result that you get from something",
+        "examples": [
+            "What are the benefits of the new system?",
+            "Exercise has many health benefits."
+        ]
+    },
+    {
+        "id": "w0218",
+        "type": "word",
+        "word": "brave",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/breɪv/",
+        "ipaUk": "/breɪv/",
+        "definition": "showing no fear in dangerous or difficult situations",
+        "examples": [
+            "The brave firefighter saved the family.",
+            "It was brave of you to tell the truth."
+        ]
+    },
+    {
+        "id": "w0219",
+        "type": "word",
+        "word": "calm",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/kɑːm/",
+        "ipaUk": "/kɑːm/",
+        "definition": "peaceful and relaxed, not worried or angry",
+        "examples": [
+            "Stay calm and listen to me.",
+            "The sea was calm this morning."
+        ],
+        "note": "The 'l' is usually silent."
+    },
+    {
+        "id": "w0220",
+        "type": "word",
+        "word": "career",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/kəˈrɪr/",
+        "ipaUk": "/kəˈrɪər/",
+        "definition": "the series of jobs you do during your working life",
+        "examples": [
+            "She has a successful career in medicine.",
+            "He started his career as a teacher."
+        ]
+    },
+    {
+        "id": "w0221",
+        "type": "word",
+        "word": "cancel",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˈkæn.səl/",
+        "ipaUk": "/ˈkæn.səl/",
+        "definition": "to decide that a planned event will not happen",
+        "examples": [
+            "We had to cancel the trip because of the storm.",
+            "Can I cancel my order?"
+        ],
+        "note": "Past: canceled (US) / cancelled (UK)."
+    },
+    {
+        "id": "w0222",
+        "type": "word",
+        "word": "colleague",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈkɑː.liːɡ/",
+        "ipaUk": "/ˈkɒl.iːɡ/",
+        "definition": "a person you work with",
+        "examples": [
+            "I had lunch with a colleague.",
+            "My colleagues are very helpful."
+        ]
+    },
+    {
+        "id": "w0223",
+        "type": "word",
+        "word": "consider",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/kənˈsɪd.ɚ/",
+        "ipaUk": "/kənˈsɪd.ər/",
+        "definition": "to think carefully about something before deciding",
+        "examples": [
+            "I'm considering a new job.",
+            "Have you considered moving abroad?"
+        ]
+    },
+    {
+        "id": "w0224",
+        "type": "word",
+        "word": "delay",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/dɪˈleɪ/",
+        "ipaUk": "/dɪˈleɪ/",
+        "definition": "a period when you have to wait because something is late",
+        "examples": [
+            "There was a two-hour delay at the airport.",
+            "Sorry for the delay in replying."
+        ]
+    },
+    {
+        "id": "w0225",
+        "type": "word",
+        "word": "deserve",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/dɪˈzɝːv/",
+        "ipaUk": "/dɪˈzɜːv/",
+        "definition": "to have earned something because of what you have done",
+        "examples": [
+            "You worked hard, you deserve a break.",
+            "She deserved to win."
+        ]
+    },
+    {
+        "id": "w0226",
+        "type": "word",
+        "word": "doubt",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/daʊt/",
+        "ipaUk": "/daʊt/",
+        "definition": "a feeling of not being sure about something",
+        "examples": [
+            "I have no doubt that you'll succeed.",
+            "If you have any doubts, ask me."
+        ],
+        "note": "The 'b' is silent."
+    },
+    {
+        "id": "w0227",
+        "type": "word",
+        "word": "embarrassed",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ɪmˈber.əst/",
+        "ipaUk": "/ɪmˈbær.əst/",
+        "definition": "feeling shy or ashamed in front of other people",
+        "examples": [
+            "I was so embarrassed when I fell.",
+            "She felt embarrassed about her mistake."
+        ],
+        "note": "Spelling: double r and double s."
+    },
+    {
+        "id": "w0228",
+        "type": "word",
+        "word": "emergency",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ɪˈmɝː.dʒən.si/",
+        "ipaUk": "/ɪˈmɜː.dʒən.si/",
+        "definition": "a sudden dangerous situation that needs action immediately",
+        "examples": [
+            "Call this number in an emergency.",
+            "The plane made an emergency landing."
+        ]
+    },
+    {
+        "id": "w0229",
+        "type": "word",
+        "word": "equipment",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ɪˈkwɪp.mənt/",
+        "ipaUk": "/ɪˈkwɪp.mənt/",
+        "definition": "the tools or machines needed for a particular activity",
+        "examples": [
+            "The gym has modern equipment.",
+            "We need new camping equipment."
+        ],
+        "note": "Uncountable: say 'a piece of equipment'."
+    },
+    {
+        "id": "w0230",
+        "type": "word",
+        "word": "explore",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪkˈsplɔːr/",
+        "ipaUk": "/ɪkˈsplɔːr/",
+        "definition": "to travel around a place to learn about it",
+        "examples": [
+            "We spent the day exploring the old town.",
+            "I want to explore the north of the island."
+        ]
+    },
+    {
+        "id": "w0231",
+        "type": "word",
+        "word": "fair",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/fer/",
+        "ipaUk": "/feər/",
+        "definition": "treating people equally and in the right way",
+        "examples": [
+            "It's not fair, he got more than me!",
+            "We want a fair price."
+        ]
+    },
+    {
+        "id": "w0232",
+        "type": "word",
+        "word": "forgive",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/fɚˈɡɪv/",
+        "ipaUk": "/fəˈɡɪv/",
+        "definition": "to stop being angry with someone who has done something wrong",
+        "examples": [
+            "Please forgive me, I didn't mean it.",
+            "She never forgave him for lying."
+        ]
+    },
+    {
+        "id": "w0233",
+        "type": "word",
+        "word": "gentle",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈdʒen.t̬əl/",
+        "ipaUk": "/ˈdʒen.təl/",
+        "definition": "kind and calm, not rough or violent",
+        "examples": [
+            "Be gentle with the baby.",
+            "There was a gentle wind from the sea."
+        ]
+    },
+    {
+        "id": "w0234",
+        "type": "word",
+        "word": "grab",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɡræb/",
+        "ipaUk": "/ɡræb/",
+        "definition": "to take hold of something quickly and roughly",
+        "examples": [
+            "She grabbed my arm.",
+            "Let's grab a coffee before the meeting."
+        ],
+        "note": "Informal 'grab a coffee / a bite' = get one quickly."
+    },
+    {
+        "id": "w0235",
+        "type": "word",
+        "word": "harm",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/hɑːrm/",
+        "ipaUk": "/hɑːm/",
+        "definition": "physical or mental damage or injury",
+        "examples": [
+            "Too much sun can cause harm to your skin.",
+            "I didn't mean any harm."
+        ]
+    },
+    {
+        "id": "w0236",
+        "type": "word",
+        "word": "ignore",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪɡˈnɔːr/",
+        "ipaUk": "/ɪɡˈnɔːr/",
+        "definition": "to pay no attention to someone or something",
+        "examples": [
+            "Just ignore him, he's being silly.",
+            "She ignored my messages all week."
+        ]
+    },
+    {
+        "id": "w0237",
+        "type": "word",
+        "word": "impress",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪmˈpres/",
+        "ipaUk": "/ɪmˈpres/",
+        "definition": "to make someone admire you",
+        "examples": [
+            "He tried to impress her with his cooking.",
+            "I was impressed by her English."
+        ]
+    },
+    {
+        "id": "w0238",
+        "type": "word",
+        "word": "independent",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˌɪn.dɪˈpen.dənt/",
+        "ipaUk": "/ˌɪn.dɪˈpen.dənt/",
+        "definition": "not needing help or money from other people",
+        "examples": [
+            "She's very independent for her age.",
+            "I want to be financially independent."
+        ]
+    },
+    {
+        "id": "w0239",
+        "type": "word",
+        "word": "instead",
+        "partOfSpeech": "adverb",
+        "level": "B1",
+        "ipaUs": "/ɪnˈsted/",
+        "ipaUk": "/ɪnˈsted/",
+        "definition": "in place of someone or something else",
+        "examples": [
+            "We didn't have rice, so we ate pasta instead.",
+            "Can I have tea instead of coffee?"
+        ]
+    },
+    {
+        "id": "w0240",
+        "type": "word",
+        "word": "involve",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪnˈvɑːlv/",
+        "ipaUk": "/ɪnˈvɒlv/",
+        "definition": "to include someone or something as a necessary part",
+        "examples": [
+            "The job involves a lot of travel.",
+            "Try to involve everyone in the discussion."
+        ]
+    },
+    {
+        "id": "w0241",
+        "type": "word",
+        "word": "knowledge",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈnɑː.lɪdʒ/",
+        "ipaUk": "/ˈnɒl.ɪdʒ/",
+        "definition": "information and understanding that you have about something",
+        "examples": [
+            "He has a good knowledge of history.",
+            "Reading is a great way to gain knowledge."
+        ],
+        "note": "The 'k' is silent."
+    },
+    {
+        "id": "w0242",
+        "type": "word",
+        "word": "likely",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈlaɪ.kli/",
+        "ipaUk": "/ˈlaɪ.kli/",
+        "definition": "probably going to happen or be true",
+        "examples": [
+            "It's likely to rain this afternoon.",
+            "She's the most likely winner."
+        ]
+    },
+    {
+        "id": "w0243",
+        "type": "word",
+        "word": "obey",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/oʊˈbeɪ/",
+        "ipaUk": "/əˈbeɪ/",
+        "definition": "to do what a person, rule or law tells you to do",
+        "examples": [
+            "Children should obey their parents.",
+            "Drivers must obey the speed limit."
+        ]
+    },
+    {
+        "id": "w0244",
+        "type": "word",
+        "word": "option",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈɑːp.ʃən/",
+        "ipaUk": "/ˈɒp.ʃən/",
+        "definition": "something that you can choose",
+        "examples": [
+            "We have two options: stay or leave.",
+            "There are many vegetarian options on the menu."
+        ]
+    },
+    {
+        "id": "w0245",
+        "type": "word",
+        "word": "permission",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/pɚˈmɪʃ.ən/",
+        "ipaUk": "/pəˈmɪʃ.ən/",
+        "definition": "the act of allowing someone to do something",
+        "examples": [
+            "You need permission to take photos here.",
+            "Did you ask for permission?"
+        ]
+    },
+    {
+        "id": "w0246",
+        "type": "word",
+        "word": "pleasant",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈplez.ənt/",
+        "ipaUk": "/ˈplez.ənt/",
+        "definition": "enjoyable, nice or friendly",
+        "examples": [
+            "We had a pleasant evening together.",
+            "The weather is very pleasant today."
+        ]
+    },
+    {
+        "id": "w0247",
+        "type": "word",
+        "word": "purpose",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈpɝː.pəs/",
+        "ipaUk": "/ˈpɜː.pəs/",
+        "definition": "the reason why something is done or exists",
+        "examples": [
+            "What is the purpose of your visit?",
+            "He did it on purpose."
+        ],
+        "note": "'On purpose' = deliberately."
+    },
+    {
+        "id": "w0248",
+        "type": "word",
+        "word": "rare",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/rer/",
+        "ipaUk": "/reər/",
+        "definition": "not happening or found very often",
+        "examples": [
+            "This is a rare bird.",
+            "It's rare to see snow here."
+        ],
+        "note": "For meat, 'rare' means only lightly cooked."
+    },
+    {
+        "id": "w0249",
+        "type": "word",
+        "word": "reduce",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/rɪˈduːs/",
+        "ipaUk": "/rɪˈdʒuːs/",
+        "definition": "to make something smaller in size, amount or price",
+        "examples": [
+            "We need to reduce our costs.",
+            "The shop reduced all its prices."
+        ]
+    },
+    {
+        "id": "w0250",
+        "type": "word",
+        "word": "relax",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/rɪˈlæks/",
+        "ipaUk": "/rɪˈlæks/",
+        "definition": "to rest and feel calm",
+        "examples": [
+            "I like to relax with a good book.",
+            "Relax, there's no hurry."
+        ]
+    },
+    {
+        "id": "w0251",
+        "type": "word",
+        "word": "replace",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/rɪˈpleɪs/",
+        "ipaUk": "/rɪˈpleɪs/",
+        "definition": "to put something new in the place of something old or broken",
+        "examples": [
+            "I need to replace my phone battery.",
+            "The old bridge was replaced last year."
+        ]
+    },
+    {
+        "id": "w0252",
+        "type": "word",
+        "word": "request",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/rɪˈkwest/",
+        "ipaUk": "/rɪˈkwest/",
+        "definition": "a polite or formal act of asking for something",
+        "examples": [
+            "We received your request yesterday.",
+            "They agreed to my request for a day off."
+        ]
+    },
+    {
+        "id": "w0253",
+        "type": "word",
+        "word": "rescue",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˈres.kjuː/",
+        "ipaUk": "/ˈres.kjuː/",
+        "definition": "to save someone from a dangerous situation",
+        "examples": [
+            "Firefighters rescued the cat from the tree.",
+            "The boat came to rescue the fishermen."
+        ]
+    },
+    {
+        "id": "w0254",
+        "type": "word",
+        "word": "satisfied",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈsæt̬.ɪs.faɪd/",
+        "ipaUk": "/ˈsæt.ɪs.faɪd/",
+        "definition": "pleased because you got what you wanted",
+        "examples": [
+            "I'm satisfied with my exam result.",
+            "Our customers are very satisfied."
+        ]
+    },
+    {
+        "id": "w0255",
+        "type": "word",
+        "word": "scared",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/skerd/",
+        "ipaUk": "/skeəd/",
+        "definition": "feeling afraid",
+        "examples": [
+            "I'm scared of snakes.",
+            "Don't be scared, it's only a dog."
+        ]
+    },
+    {
+        "id": "w0256",
+        "type": "word",
+        "word": "solve",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/sɑːlv/",
+        "ipaUk": "/sɒlv/",
+        "definition": "to find the answer to a problem",
+        "examples": [
+            "Can you solve this puzzle?",
+            "We solved the problem together."
+        ]
+    },
+    {
+        "id": "w0257",
+        "type": "word",
+        "word": "survive",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/sɚˈvaɪv/",
+        "ipaUk": "/səˈvaɪv/",
+        "definition": "to continue to live or exist, especially after a difficult situation",
+        "examples": [
+            "Plants can't survive without water.",
+            "Everyone survived the accident."
+        ]
+    },
+    {
+        "id": "w0258",
+        "type": "word",
+        "word": "threat",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/θret/",
+        "ipaUk": "/θret/",
+        "definition": "a sign that something dangerous or bad may happen",
+        "examples": [
+            "Pollution is a threat to our health.",
+            "The storm is no longer a threat."
+        ]
+    },
+    {
+        "id": "w0259",
+        "type": "word",
+        "word": "trust",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/trʌst/",
+        "ipaUk": "/trʌst/",
+        "definition": "to believe that someone is honest and will not harm you",
+        "examples": [
+            "I trust you completely.",
+            "You can't trust everything you read online."
+        ]
+    },
+    {
+        "id": "w0260",
+        "type": "word",
+        "word": "unique",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/juːˈniːk/",
+        "ipaUk": "/juːˈniːk/",
+        "definition": "being the only one of its kind; very special",
+        "examples": [
+            "Every person is unique.",
+            "Madagascar's wildlife is unique."
+        ]
+    },
+    {
+        "id": "w0261",
+        "type": "word",
+        "word": "upset",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ʌpˈset/",
+        "ipaUk": "/ʌpˈset/",
+        "definition": "unhappy or worried because something unpleasant has happened",
+        "examples": [
+            "She was upset because she lost her job.",
+            "Don't be upset, it's not your fault."
+        ]
+    },
+    {
+        "id": "w0262",
+        "type": "word",
+        "word": "waste",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/weɪst/",
+        "ipaUk": "/weɪst/",
+        "definition": "to use more of something than you need, or to use it badly",
+        "examples": [
+            "Don't waste water.",
+            "I wasted the whole day watching TV."
+        ]
+    }
+]

@@ -76,5 +76,630 @@
             "We sent them the contract, so the ball is in their court."
         ],
         "note": "You can change the pronoun: 'in my court', 'in their court'."
+    },
+    {
+        "id": "i0007",
+        "type": "idiom",
+        "word": "cost an arm and a leg",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to be very expensive",
+        "examples": [
+            "That new phone cost an arm and a leg.",
+            "Eating out every day costs an arm and a leg."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0008",
+        "type": "idiom",
+        "word": "call it a day",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to stop working on something, usually because you are tired or have done enough",
+        "examples": [
+            "It's getting late, let's call it a day.",
+            "We finished the report and decided to call it a day."
+        ]
+    },
+    {
+        "id": "i0009",
+        "type": "idiom",
+        "word": "get the hang of it",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to learn how to do something, especially after some practice",
+        "examples": [
+            "Don't worry, you'll get the hang of it soon.",
+            "Driving was hard at first, but I'm starting to get the hang of it."
+        ],
+        "note": "Informal. You can also say 'get the hang of something'."
+    },
+    {
+        "id": "i0010",
+        "type": "idiom",
+        "word": "hang in there",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to keep going and not give up during a difficult time",
+        "examples": [
+            "Hang in there, things will get better.",
+            "I know the job is hard, but hang in there."
+        ],
+        "note": "Informal, used to encourage someone."
+    },
+    {
+        "id": "i0011",
+        "type": "idiom",
+        "word": "better late than never",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "it is better to do something late than not to do it at all",
+        "examples": [
+            "He finally said sorry. Better late than never!",
+            "I started learning English at 40. Better late than never."
+        ]
+    },
+    {
+        "id": "i0012",
+        "type": "idiom",
+        "word": "in the same boat",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "in the same difficult situation as other people",
+        "examples": [
+            "Don't worry, we're all in the same boat.",
+            "Everyone lost their job, so we were in the same boat."
+        ]
+    },
+    {
+        "id": "i0013",
+        "type": "idiom",
+        "word": "on the same page",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "agreeing with or understanding something in the same way as others",
+        "examples": [
+            "Let's make sure we're all on the same page before the meeting.",
+            "My partner and I are on the same page about money."
+        ],
+        "note": "Common at work."
+    },
+    {
+        "id": "i0014",
+        "type": "idiom",
+        "word": "cut corners",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to do something quickly or cheaply by not doing it properly",
+        "examples": [
+            "Never cut corners when it comes to safety.",
+            "The builders cut corners, and now the roof leaks."
+        ]
+    },
+    {
+        "id": "i0015",
+        "type": "idiom",
+        "word": "miss the boat",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to lose a chance because you did not act quickly enough",
+        "examples": [
+            "If you don't apply today, you'll miss the boat.",
+            "Tickets sold out in an hour, so we missed the boat."
+        ]
+    },
+    {
+        "id": "i0016",
+        "type": "idiom",
+        "word": "face the music",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to accept the bad results of something you did",
+        "examples": [
+            "Sooner or later, he'll have to face the music.",
+            "I broke the window, so I had to face the music."
+        ]
+    },
+    {
+        "id": "i0017",
+        "type": "idiom",
+        "word": "let the cat out of the bag",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to tell a secret by mistake",
+        "examples": [
+            "Who let the cat out of the bag about the surprise party?",
+            "Be careful not to let the cat out of the bag."
+        ]
+    },
+    {
+        "id": "i0018",
+        "type": "idiom",
+        "word": "spill the beans",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to tell people secret information",
+        "examples": [
+            "Come on, spill the beans! What happened?",
+            "She refused to spill the beans about her new job."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0019",
+        "type": "idiom",
+        "word": "bite off more than you can chew",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to try to do more than you are able to do",
+        "examples": [
+            "Don't bite off more than you can chew with three jobs.",
+            "Taking five courses at once? Don't bite off more than you can chew."
+        ]
+    },
+    {
+        "id": "i0020",
+        "type": "idiom",
+        "word": "on cloud nine",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "extremely happy",
+        "examples": [
+            "She was on cloud nine after the wedding.",
+            "He's been on cloud nine since he got the job."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0021",
+        "type": "idiom",
+        "word": "over the moon",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "very happy and pleased",
+        "examples": [
+            "I was over the moon when I passed my exam.",
+            "My parents were over the moon about the news."
+        ],
+        "note": "Informal, especially British English."
+    },
+    {
+        "id": "i0022",
+        "type": "idiom",
+        "word": "sleep on it",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to wait until the next day before making a decision",
+        "examples": [
+            "You don't have to answer now. Sleep on it.",
+            "Let me sleep on it and I'll call you tomorrow."
+        ]
+    },
+    {
+        "id": "i0023",
+        "type": "idiom",
+        "word": "keep an eye on",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to watch someone or something carefully",
+        "examples": [
+            "Can you keep an eye on my bag for a minute?",
+            "Please keep an eye on the children while I cook."
+        ]
+    },
+    {
+        "id": "i0024",
+        "type": "idiom",
+        "word": "by heart",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "from memory, without needing to read it",
+        "examples": [
+            "I know this song by heart.",
+            "Students had to learn the poem by heart."
+        ],
+        "note": "Usually with 'know' or 'learn'."
+    },
+    {
+        "id": "i0025",
+        "type": "idiom",
+        "word": "make up your mind",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to decide something",
+        "examples": [
+            "Hurry up and make up your mind!",
+            "I can't make up my mind about which phone to buy."
+        ],
+        "note": "Change the pronoun: make up my mind, make up her mind."
+    },
+    {
+        "id": "i0026",
+        "type": "idiom",
+        "word": "out of the blue",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "suddenly and unexpectedly",
+        "examples": [
+            "He called me out of the blue after ten years.",
+            "The idea came to me out of the blue."
+        ]
+    },
+    {
+        "id": "i0027",
+        "type": "idiom",
+        "word": "a blessing in disguise",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "something that seems bad at first but turns out to be good",
+        "examples": [
+            "Losing that job was a blessing in disguise.",
+            "Missing the bus was a blessing in disguise, because I met my future wife."
+        ]
+    },
+    {
+        "id": "i0028",
+        "type": "idiom",
+        "word": "every cloud has a silver lining",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "there is something good in every bad situation",
+        "examples": [
+            "Don't be sad. Every cloud has a silver lining.",
+            "I lost my job, but every cloud has a silver lining: now I can study."
+        ],
+        "note": "A proverb."
+    },
+    {
+        "id": "i0029",
+        "type": "idiom",
+        "word": "the last straw",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "the final problem in a series of problems that makes you lose your patience",
+        "examples": [
+            "When he was late again, it was the last straw.",
+            "The rude email was the last straw, so I quit."
+        ]
+    },
+    {
+        "id": "i0030",
+        "type": "idiom",
+        "word": "kill two birds with one stone",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to achieve two things with one action",
+        "examples": [
+            "I can kill two birds with one stone by visiting my aunt on the way to work.",
+            "Cycling to work lets me kill two birds with one stone: exercise and transport."
+        ]
+    },
+    {
+        "id": "i0031",
+        "type": "idiom",
+        "word": "hit the road",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to leave a place or start a journey",
+        "examples": [
+            "It's getting late, we should hit the road.",
+            "We hit the road early to avoid traffic."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0032",
+        "type": "idiom",
+        "word": "hit the sack",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to go to bed",
+        "examples": [
+            "I'm exhausted, I'm going to hit the sack.",
+            "Let's hit the sack, we have to wake up early."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0033",
+        "type": "idiom",
+        "word": "break a leg",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "good luck (said before a performance or an important event)",
+        "examples": [
+            "Break a leg tonight!",
+            "You have your interview today? Break a leg!"
+        ],
+        "note": "Never said literally. Common in theatre."
+    },
+    {
+        "id": "i0034",
+        "type": "idiom",
+        "word": "get out of hand",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to become difficult to control",
+        "examples": [
+            "Don't let things get out of hand.",
+            "The party started to get out of hand after midnight."
+        ]
+    },
+    {
+        "id": "i0035",
+        "type": "idiom",
+        "word": "in hot water",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "in trouble",
+        "examples": [
+            "He's in hot water with his boss.",
+            "You'll be in hot water if you're late again."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0036",
+        "type": "idiom",
+        "word": "learn the ropes",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to learn how to do a job or activity",
+        "examples": [
+            "It takes a few weeks to learn the ropes.",
+            "My colleague helped me learn the ropes on my first day."
+        ]
+    },
+    {
+        "id": "i0037",
+        "type": "idiom",
+        "word": "keep in touch",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to continue to communicate with someone",
+        "examples": [
+            "Let's keep in touch after the course.",
+            "We still keep in touch by email."
+        ]
+    },
+    {
+        "id": "i0038",
+        "type": "idiom",
+        "word": "take it easy",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "to relax and not work too hard or worry",
+        "examples": [
+            "Take it easy this weekend.",
+            "The doctor told him to take it easy for a few days."
+        ],
+        "note": "Also used to say goodbye: 'Take it easy!'"
+    },
+    {
+        "id": "i0039",
+        "type": "idiom",
+        "word": "no pain, no gain",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "you have to work hard or suffer to get good results",
+        "examples": [
+            "Training is hard, but no pain, no gain!",
+            "I study every night. No pain, no gain."
+        ],
+        "note": "A saying, often about sport."
+    },
+    {
+        "id": "i0040",
+        "type": "idiom",
+        "word": "the early bird catches the worm",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "people who start early have a better chance of success",
+        "examples": [
+            "I always start work at 6am. The early bird catches the worm!",
+            "Get to the sale early: the early bird catches the worm."
+        ],
+        "note": "A proverb. You can also just say 'early bird' for someone who gets up early."
+    },
+    {
+        "id": "i0041",
+        "type": "idiom",
+        "word": "actions speak louder than words",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "what you do shows more about you than what you say",
+        "examples": [
+            "He promises a lot, but actions speak louder than words.",
+            "Don't tell me you're sorry. Actions speak louder than words."
+        ],
+        "note": "A proverb."
+    },
+    {
+        "id": "i0042",
+        "type": "idiom",
+        "word": "easier said than done",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "much more difficult to do than to talk about",
+        "examples": [
+            "Saving money is easier said than done.",
+            "'Just relax!' That's easier said than done."
+        ]
+    },
+    {
+        "id": "i0043",
+        "type": "idiom",
+        "word": "on the tip of my tongue",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "almost able to remember something, but not quite",
+        "examples": [
+            "His name is on the tip of my tongue.",
+            "The answer is on the tip of my tongue!"
+        ],
+        "note": "Change the pronoun: on the tip of her tongue."
+    },
+    {
+        "id": "i0044",
+        "type": "idiom",
+        "word": "get cold feet",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to suddenly feel too nervous to do something you planned",
+        "examples": [
+            "Many people get cold feet before their wedding.",
+            "I wanted to jump, but I started to get cold feet."
+        ]
+    },
+    {
+        "id": "i0045",
+        "type": "idiom",
+        "word": "see eye to eye",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to agree with someone",
+        "examples": [
+            "My brother and I don't always see eye to eye.",
+            "We finally see eye to eye on the budget."
+        ],
+        "note": "Often used in the negative."
+    },
+    {
+        "id": "i0046",
+        "type": "idiom",
+        "word": "a long shot",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "something that has very little chance of success",
+        "examples": [
+            "It's a long shot, but let's try anyway.",
+            "Getting tickets now is a long shot."
+        ]
+    },
+    {
+        "id": "i0047",
+        "type": "idiom",
+        "word": "time flies",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "time seems to pass very quickly",
+        "examples": [
+            "Time flies when you're having fun.",
+            "It's already December? Time flies!"
+        ]
+    },
+    {
+        "id": "i0048",
+        "type": "idiom",
+        "word": "make ends meet",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to have just enough money to pay for the things you need",
+        "examples": [
+            "Many families struggle to make ends meet.",
+            "He works two jobs to make ends meet."
+        ]
+    },
+    {
+        "id": "i0049",
+        "type": "idiom",
+        "word": "go the extra mile",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to make more effort than what is expected of you",
+        "examples": [
+            "Good teachers go the extra mile for their students.",
+            "Our team is always ready to go the extra mile."
+        ]
+    },
+    {
+        "id": "i0050",
+        "type": "idiom",
+        "word": "when pigs fly",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "never; used to say that something will not happen",
+        "examples": [
+            "He'll clean his room when pigs fly.",
+            "'Will she say sorry?' 'Yes, when pigs fly!'"
+        ],
+        "note": "Humorous, mostly American English."
+    },
+    {
+        "id": "i0051",
+        "type": "idiom",
+        "word": "a dime a dozen",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "very common and not special or valuable",
+        "examples": [
+            "Cheap phones are a dime a dozen these days.",
+            "Good ideas are a dime a dozen; good execution is rare."
+        ],
+        "note": "American English (a dime is a 10-cent coin)."
+    },
+    {
+        "id": "i0052",
+        "type": "idiom",
+        "word": "raining cats and dogs",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "raining very heavily",
+        "examples": [
+            "Take an umbrella, it's raining cats and dogs.",
+            "It was raining cats and dogs all night."
+        ],
+        "note": "Usually 'It's raining cats and dogs'. A bit old-fashioned but well known."
+    },
+    {
+        "id": "i0053",
+        "type": "idiom",
+        "word": "back to square one",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "back to the start, after an attempt has failed",
+        "examples": [
+            "The plan didn't work, so we're back to square one.",
+            "The client said no, so it's back to square one."
+        ]
+    },
+    {
+        "id": "i0054",
+        "type": "idiom",
+        "word": "call the shots",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to be the person who makes the important decisions",
+        "examples": [
+            "Who gets to call the shots on this project?",
+            "In our house, my mother likes to call the shots."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0055",
+        "type": "idiom",
+        "word": "get it off your chest",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to talk about something that has been worrying you, so you feel better",
+        "examples": [
+            "Talk to me. Get it off your chest.",
+            "I needed to get it off my chest, so I told her the truth."
+        ],
+        "note": "Change the pronoun: get it off my chest."
+    },
+    {
+        "id": "i0056",
+        "type": "idiom",
+        "word": "hit the nail on the head",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to say something that is exactly right",
+        "examples": [
+            "You hit the nail on the head with that comment.",
+            "I think she hit the nail on the head: we need more time."
+        ]
     }
 ]

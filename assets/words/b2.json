@@ -82,5 +82,1411 @@
             "The kids were eager to open their presents.",
             "He's eager to learn new skills."
         ]
+    },
+    {
+        "id": "w0063",
+        "type": "word",
+        "word": "abandon",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/əˈbæn.dən/",
+        "ipaUk": "/əˈbæn.dən/",
+        "definition": "to leave someone or something forever, or to stop doing something before it is finished",
+        "examples": [
+            "They had to abandon the car in the snow.",
+            "The project was abandoned because of a lack of money."
+        ]
+    },
+    {
+        "id": "w0064",
+        "type": "word",
+        "word": "accurate",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈæk.jɚ.ət/",
+        "ipaUk": "/ˈæk.jə.rət/",
+        "definition": "correct and true in every detail",
+        "examples": [
+            "The weather forecast was surprisingly accurate.",
+            "Make sure your figures are accurate before the meeting."
+        ]
+    },
+    {
+        "id": "w0065",
+        "type": "word",
+        "word": "acknowledge",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/əkˈnɑː.lɪdʒ/",
+        "ipaUk": "/əkˈnɒl.ɪdʒ/",
+        "definition": "to accept or admit that something is true or exists",
+        "examples": [
+            "He refused to acknowledge his mistake.",
+            "The company acknowledged that there was a problem."
+        ]
+    },
+    {
+        "id": "w0066",
+        "type": "word",
+        "word": "adapt",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/əˈdæpt/",
+        "ipaUk": "/əˈdæpt/",
+        "definition": "to change your behaviour or ideas to fit a new situation",
+        "examples": [
+            "It took me a few months to adapt to city life.",
+            "Animals adapt to their environment over time."
+        ],
+        "note": "Note the spelling: adapt (change) is different from adopt (take as your own)."
+    },
+    {
+        "id": "w0067",
+        "type": "word",
+        "word": "adequate",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈæd.ə.kwət/",
+        "ipaUk": "/ˈæd.ɪ.kwət/",
+        "definition": "good enough or large enough for a particular need",
+        "examples": [
+            "The room is small but adequate for two people.",
+            "Many schools don't have adequate equipment."
+        ]
+    },
+    {
+        "id": "w0068",
+        "type": "word",
+        "word": "anticipate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ænˈtɪs.ə.peɪt/",
+        "ipaUk": "/ænˈtɪs.ɪ.peɪt/",
+        "definition": "to expect something and often prepare for it",
+        "examples": [
+            "We didn't anticipate so many problems.",
+            "Good drivers anticipate what other drivers will do."
+        ]
+    },
+    {
+        "id": "w0069",
+        "type": "word",
+        "word": "apparent",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/əˈper.ənt/",
+        "ipaUk": "/əˈpær.ənt/",
+        "definition": "easy to see or understand",
+        "examples": [
+            "It soon became apparent that he was lying.",
+            "For no apparent reason, the computer stopped working."
+        ]
+    },
+    {
+        "id": "w0070",
+        "type": "word",
+        "word": "approach",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/əˈproʊtʃ/",
+        "ipaUk": "/əˈprəʊtʃ/",
+        "definition": "a way of dealing with a situation or problem",
+        "examples": [
+            "We need a new approach to this problem.",
+            "Her teaching approach is very practical."
+        ],
+        "note": "Also a verb: to come closer to something."
+    },
+    {
+        "id": "w0071",
+        "type": "word",
+        "word": "assume",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/əˈsuːm/",
+        "ipaUk": "/əˈsjuːm/",
+        "definition": "to believe something is true without having proof",
+        "examples": [
+            "I assume you've already eaten.",
+            "Don't assume that everyone agrees with you."
+        ]
+    },
+    {
+        "id": "w0072",
+        "type": "word",
+        "word": "beneficial",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˌben.əˈfɪʃ.əl/",
+        "ipaUk": "/ˌben.ɪˈfɪʃ.əl/",
+        "definition": "having a good or helpful effect",
+        "examples": [
+            "Regular exercise is beneficial for your health.",
+            "The agreement is beneficial to both companies."
+        ]
+    },
+    {
+        "id": "w0073",
+        "type": "word",
+        "word": "cautious",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈkɑː.ʃəs/",
+        "ipaUk": "/ˈkɔː.ʃəs/",
+        "definition": "careful to avoid risks or danger",
+        "examples": [
+            "Be cautious when you walk alone at night.",
+            "Investors are cautious about the market right now."
+        ]
+    },
+    {
+        "id": "w0074",
+        "type": "word",
+        "word": "coherent",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/koʊˈhɪr.ənt/",
+        "ipaUk": "/kəʊˈhɪə.rənt/",
+        "definition": "clear, logical and easy to understand",
+        "examples": [
+            "Your essay needs a more coherent structure.",
+            "He was too tired to give a coherent answer."
+        ]
+    },
+    {
+        "id": "w0075",
+        "type": "word",
+        "word": "commitment",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/kəˈmɪt.mənt/",
+        "ipaUk": "/kəˈmɪt.mənt/",
+        "definition": "a promise or strong decision to give your time and energy to something",
+        "examples": [
+            "Learning a language requires commitment.",
+            "She has a strong commitment to her family."
+        ]
+    },
+    {
+        "id": "w0076",
+        "type": "word",
+        "word": "compromise",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/ˈkɑːm.prə.maɪz/",
+        "ipaUk": "/ˈkɒm.prə.maɪz/",
+        "definition": "an agreement where each side accepts less than it wanted",
+        "examples": [
+            "After hours of talks, they reached a compromise.",
+            "Marriage is all about compromise."
+        ]
+    },
+    {
+        "id": "w0077",
+        "type": "word",
+        "word": "concern",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/kənˈsɝːn/",
+        "ipaUk": "/kənˈsɜːn/",
+        "definition": "a feeling of worry about something important",
+        "examples": [
+            "There is growing concern about air pollution.",
+            "Thank you for your concern, but I'm fine."
+        ]
+    },
+    {
+        "id": "w0078",
+        "type": "word",
+        "word": "consequence",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/ˈkɑːn.sə.kwəns/",
+        "ipaUk": "/ˈkɒn.sɪ.kwəns/",
+        "definition": "a result of an action, often a bad one",
+        "examples": [
+            "You have to accept the consequences of your choices.",
+            "Climate change has serious consequences for farmers."
+        ]
+    },
+    {
+        "id": "w0079",
+        "type": "word",
+        "word": "consistent",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/kənˈsɪs.tənt/",
+        "ipaUk": "/kənˈsɪs.tənt/",
+        "definition": "always behaving or happening in the same way",
+        "examples": [
+            "Try to be consistent with your study routine.",
+            "Her results have been consistent all year."
+        ]
+    },
+    {
+        "id": "w0080",
+        "type": "word",
+        "word": "contribute",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/kənˈtrɪb.juːt/",
+        "ipaUk": "/kənˈtrɪb.juːt/",
+        "definition": "to give something, such as money, time or ideas, to help achieve a goal",
+        "examples": [
+            "Everyone contributed to the success of the project.",
+            "Stress can contribute to health problems."
+        ]
+    },
+    {
+        "id": "w0081",
+        "type": "word",
+        "word": "controversial",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˌkɑːn.trəˈvɝː.ʃəl/",
+        "ipaUk": "/ˌkɒn.trəˈvɜː.ʃəl/",
+        "definition": "causing a lot of disagreement or strong opinions",
+        "examples": [
+            "The new law is very controversial.",
+            "He made a controversial decision."
+        ]
+    },
+    {
+        "id": "w0082",
+        "type": "word",
+        "word": "crucial",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈkruː.ʃəl/",
+        "ipaUk": "/ˈkruː.ʃəl/",
+        "definition": "extremely important, because other things depend on it",
+        "examples": [
+            "The next few days will be crucial.",
+            "Good communication is crucial in any team."
+        ]
+    },
+    {
+        "id": "w0083",
+        "type": "word",
+        "word": "deliberately",
+        "partOfSpeech": "adverb",
+        "level": "B2",
+        "ipaUs": "/dɪˈlɪb.ɚ.ət.li/",
+        "ipaUk": "/dɪˈlɪb.ər.ət.li/",
+        "definition": "on purpose, not by accident",
+        "examples": [
+            "I think he deliberately ignored my message.",
+            "She deliberately arrived early to get a good seat."
+        ]
+    },
+    {
+        "id": "w0084",
+        "type": "word",
+        "word": "demanding",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/dɪˈmæn.dɪŋ/",
+        "ipaUk": "/dɪˈmɑːn.dɪŋ/",
+        "definition": "needing a lot of time, energy or attention",
+        "examples": [
+            "Being a nurse is a very demanding job.",
+            "My boss is demanding but fair."
+        ]
+    },
+    {
+        "id": "w0085",
+        "type": "word",
+        "word": "determined",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/dɪˈtɝː.mɪnd/",
+        "ipaUk": "/dɪˈtɜː.mɪnd/",
+        "definition": "having made a firm decision and not letting anything stop you",
+        "examples": [
+            "She was determined to pass the exam.",
+            "He's a very determined young man."
+        ]
+    },
+    {
+        "id": "w0086",
+        "type": "word",
+        "word": "dilemma",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/daɪˈlem.ə/",
+        "ipaUk": "/daɪˈlem.ə/",
+        "definition": "a situation in which you must make a difficult choice between two options",
+        "examples": [
+            "I'm in a dilemma: stay here or move abroad?",
+            "Doctors often face moral dilemmas."
+        ]
+    },
+    {
+        "id": "w0087",
+        "type": "word",
+        "word": "diminish",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/dɪˈmɪn.ɪʃ/",
+        "ipaUk": "/dɪˈmɪn.ɪʃ/",
+        "definition": "to become or make something smaller or less important",
+        "examples": [
+            "The pain will diminish after a few days.",
+            "His interest in the project diminished over time."
+        ]
+    },
+    {
+        "id": "w0088",
+        "type": "word",
+        "word": "distinguish",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/dɪˈstɪŋ.ɡwɪʃ/",
+        "ipaUk": "/dɪˈstɪŋ.ɡwɪʃ/",
+        "definition": "to see or understand the difference between two things",
+        "examples": [
+            "Can you distinguish between the two sounds?",
+            "It's hard to distinguish the twins."
+        ]
+    },
+    {
+        "id": "w0089",
+        "type": "word",
+        "word": "efficient",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ɪˈfɪʃ.ənt/",
+        "ipaUk": "/ɪˈfɪʃ.ənt/",
+        "definition": "working well and quickly without wasting time or energy",
+        "examples": [
+            "This new heater is more efficient.",
+            "We need a more efficient way to work."
+        ]
+    },
+    {
+        "id": "w0090",
+        "type": "word",
+        "word": "eliminate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/iˈlɪm.ə.neɪt/",
+        "ipaUk": "/iˈlɪm.ɪ.neɪt/",
+        "definition": "to remove something completely",
+        "examples": [
+            "The new system will eliminate most errors.",
+            "Our team was eliminated in the first round."
+        ]
+    },
+    {
+        "id": "w0091",
+        "type": "word",
+        "word": "emerge",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪˈmɝːdʒ/",
+        "ipaUk": "/ɪˈmɜːdʒ/",
+        "definition": "to appear or come out from somewhere",
+        "examples": [
+            "The sun emerged from behind the clouds.",
+            "New problems may emerge later."
+        ]
+    },
+    {
+        "id": "w0092",
+        "type": "word",
+        "word": "enhance",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪnˈhæns/",
+        "ipaUk": "/ɪnˈhɑːns/",
+        "definition": "to improve the quality or value of something",
+        "examples": [
+            "Good lighting can enhance a photo.",
+            "This course will enhance your career."
+        ]
+    },
+    {
+        "id": "w0093",
+        "type": "word",
+        "word": "essential",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ɪˈsen.ʃəl/",
+        "ipaUk": "/ɪˈsen.ʃəl/",
+        "definition": "absolutely necessary",
+        "examples": [
+            "Water is essential for life.",
+            "Experience is essential for this job."
+        ]
+    },
+    {
+        "id": "w0094",
+        "type": "word",
+        "word": "evaluate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪˈvæl.ju.eɪt/",
+        "ipaUk": "/ɪˈvæl.ju.eɪt/",
+        "definition": "to judge how good, useful or successful something is",
+        "examples": [
+            "Teachers evaluate students' progress every term.",
+            "We need to evaluate the results carefully."
+        ]
+    },
+    {
+        "id": "w0095",
+        "type": "word",
+        "word": "evidence",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/ˈev.ə.dəns/",
+        "ipaUk": "/ˈev.ɪ.dəns/",
+        "definition": "facts or signs that show something is true",
+        "examples": [
+            "There is no evidence that he was there.",
+            "Scientists found new evidence of water on Mars."
+        ],
+        "note": "Uncountable: say 'a piece of evidence', not 'an evidence'."
+    },
+    {
+        "id": "w0096",
+        "type": "word",
+        "word": "exaggerate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪɡˈzædʒ.ə.reɪt/",
+        "ipaUk": "/ɪɡˈzædʒ.ər.eɪt/",
+        "definition": "to describe something as bigger, better or worse than it really is",
+        "examples": [
+            "Don't exaggerate, it wasn't that bad!",
+            "He always exaggerates his stories."
+        ]
+    },
+    {
+        "id": "w0097",
+        "type": "word",
+        "word": "exhausted",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ɪɡˈzɑː.stɪd/",
+        "ipaUk": "/ɪɡˈzɔː.stɪd/",
+        "definition": "extremely tired",
+        "examples": [
+            "I was exhausted after the long trip.",
+            "The exhausted runners finally crossed the line."
+        ]
+    },
+    {
+        "id": "w0098",
+        "type": "word",
+        "word": "feasible",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈfiː.zə.bəl/",
+        "ipaUk": "/ˈfiː.zə.bəl/",
+        "definition": "possible to do or achieve",
+        "examples": [
+            "Is it feasible to finish the work by Monday?",
+            "The plan is not financially feasible."
+        ]
+    },
+    {
+        "id": "w0099",
+        "type": "word",
+        "word": "flexible",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈflek.sə.bəl/",
+        "ipaUk": "/ˈflek.sə.bəl/",
+        "definition": "able to change easily to suit new situations",
+        "examples": [
+            "I have flexible working hours.",
+            "We need to be flexible about the dates."
+        ]
+    },
+    {
+        "id": "w0100",
+        "type": "word",
+        "word": "frustrated",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/frʌsˈtreɪ.t̬ɪd/",
+        "ipaUk": "/frʌsˈtreɪ.tɪd/",
+        "definition": "annoyed because you cannot do or get what you want",
+        "examples": [
+            "I get frustrated when my internet is slow.",
+            "She felt frustrated with her progress."
+        ]
+    },
+    {
+        "id": "w0101",
+        "type": "word",
+        "word": "fundamental",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˌfʌn.dəˈmen.t̬əl/",
+        "ipaUk": "/ˌfʌn.dəˈmen.təl/",
+        "definition": "basic and very important, forming the base of something",
+        "examples": [
+            "There is a fundamental problem with this plan.",
+            "Education is a fundamental right."
+        ]
+    },
+    {
+        "id": "w0102",
+        "type": "word",
+        "word": "gradually",
+        "partOfSpeech": "adverb",
+        "level": "B2",
+        "ipaUs": "/ˈɡrædʒ.u.ə.li/",
+        "ipaUk": "/ˈɡrædʒ.u.ə.li/",
+        "definition": "slowly, over a period of time",
+        "examples": [
+            "My English gradually improved.",
+            "The weather gradually got warmer."
+        ]
+    },
+    {
+        "id": "w0103",
+        "type": "word",
+        "word": "guarantee",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌɡer.ənˈtiː/",
+        "ipaUk": "/ˌɡær.ənˈtiː/",
+        "definition": "to promise that something will happen or is true",
+        "examples": [
+            "I can't guarantee that we'll finish on time.",
+            "The shop guaranteed a full refund."
+        ]
+    },
+    {
+        "id": "w0104",
+        "type": "word",
+        "word": "hesitate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˈhez.ə.teɪt/",
+        "ipaUk": "/ˈhez.ɪ.teɪt/",
+        "definition": "to pause before you do or say something because you are not sure",
+        "examples": [
+            "Don't hesitate to call me if you need help.",
+            "She hesitated before answering."
+        ]
+    },
+    {
+        "id": "w0105",
+        "type": "word",
+        "word": "hostile",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈhɑː.stəl/",
+        "ipaUk": "/ˈhɒs.taɪl/",
+        "definition": "unfriendly and showing that you do not like someone",
+        "examples": [
+            "The crowd was hostile to the speaker.",
+            "Why are you so hostile towards me?"
+        ]
+    },
+    {
+        "id": "w0106",
+        "type": "word",
+        "word": "implement",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˈɪm.plə.ment/",
+        "ipaUk": "/ˈɪm.plɪ.ment/",
+        "definition": "to start using a plan or system",
+        "examples": [
+            "The new rules will be implemented next year.",
+            "It's time to implement our ideas."
+        ]
+    },
+    {
+        "id": "w0107",
+        "type": "word",
+        "word": "imply",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪmˈplaɪ/",
+        "ipaUk": "/ɪmˈplaɪ/",
+        "definition": "to suggest something without saying it directly",
+        "examples": [
+            "What do you mean to imply by that?",
+            "Silence doesn't always imply agreement."
+        ]
+    },
+    {
+        "id": "w0108",
+        "type": "word",
+        "word": "inevitable",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ɪˈnev.ə.t̬ə.bəl/",
+        "ipaUk": "/ɪˈnev.ɪ.tə.bəl/",
+        "definition": "certain to happen and impossible to avoid",
+        "examples": [
+            "Change is inevitable.",
+            "Some mistakes are inevitable when you learn something new."
+        ]
+    },
+    {
+        "id": "w0109",
+        "type": "word",
+        "word": "insight",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/ˈɪn.saɪt/",
+        "ipaUk": "/ˈɪn.saɪt/",
+        "definition": "a clear and deep understanding of something",
+        "examples": [
+            "The book gives a great insight into Japanese culture.",
+            "Her comments were full of insight."
+        ]
+    },
+    {
+        "id": "w0110",
+        "type": "word",
+        "word": "inspire",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪnˈspaɪr/",
+        "ipaUk": "/ɪnˈspaɪər/",
+        "definition": "to give someone the desire or ideas to do something",
+        "examples": [
+            "Her story inspired me to start my own business.",
+            "Great teachers inspire their students."
+        ]
+    },
+    {
+        "id": "w0111",
+        "type": "word",
+        "word": "intend",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪnˈtend/",
+        "ipaUk": "/ɪnˈtend/",
+        "definition": "to plan or want to do something",
+        "examples": [
+            "I intend to finish this book tonight.",
+            "I didn't intend to hurt you."
+        ]
+    },
+    {
+        "id": "w0112",
+        "type": "word",
+        "word": "interfere",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌɪn.t̬ɚˈfɪr/",
+        "ipaUk": "/ˌɪn.təˈfɪər/",
+        "definition": "to get involved in a situation when you are not wanted",
+        "examples": [
+            "Please don't interfere in my private life.",
+            "Noise can interfere with your sleep."
+        ]
+    },
+    {
+        "id": "w0113",
+        "type": "word",
+        "word": "investigate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ɪnˈves.tə.ɡeɪt/",
+        "ipaUk": "/ɪnˈves.tɪ.ɡeɪt/",
+        "definition": "to try to find out the facts about something",
+        "examples": [
+            "The police are investigating the accident.",
+            "Scientists want to investigate the cause."
+        ]
+    },
+    {
+        "id": "w0114",
+        "type": "word",
+        "word": "justify",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˈdʒʌs.tə.faɪ/",
+        "ipaUk": "/ˈdʒʌs.tɪ.faɪ/",
+        "definition": "to give a good reason for something",
+        "examples": [
+            "How can you justify spending so much money?",
+            "Nothing can justify violence."
+        ]
+    },
+    {
+        "id": "w0115",
+        "type": "word",
+        "word": "keen",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/kiːn/",
+        "ipaUk": "/kiːn/",
+        "definition": "very interested in something or wanting to do it",
+        "examples": [
+            "I'm keen to learn more about photography.",
+            "He's a keen football fan."
+        ],
+        "note": "'Keen on' is common in British English: I'm keen on music."
+    },
+    {
+        "id": "w0116",
+        "type": "word",
+        "word": "maintain",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/meɪnˈteɪn/",
+        "ipaUk": "/meɪnˈteɪn/",
+        "definition": "to keep something in good condition or at the same level",
+        "examples": [
+            "It's expensive to maintain an old car.",
+            "Try to maintain a healthy weight."
+        ]
+    },
+    {
+        "id": "w0117",
+        "type": "word",
+        "word": "misleading",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˌmɪsˈliː.dɪŋ/",
+        "ipaUk": "/ˌmɪsˈliː.dɪŋ/",
+        "definition": "giving the wrong idea or impression",
+        "examples": [
+            "The advert was misleading.",
+            "His answer was deliberately misleading."
+        ]
+    },
+    {
+        "id": "w0118",
+        "type": "word",
+        "word": "negotiate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/nəˈɡoʊ.ʃi.eɪt/",
+        "ipaUk": "/nəˈɡəʊ.ʃi.eɪt/",
+        "definition": "to discuss something in order to reach an agreement",
+        "examples": [
+            "We need to negotiate a better price.",
+            "The two sides negotiated for hours."
+        ]
+    },
+    {
+        "id": "w0119",
+        "type": "word",
+        "word": "neglect",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/nɪˈɡlekt/",
+        "ipaUk": "/nɪˈɡlekt/",
+        "definition": "to not give enough care or attention to someone or something",
+        "examples": [
+            "Don't neglect your health.",
+            "The old house had been neglected for years."
+        ]
+    },
+    {
+        "id": "w0120",
+        "type": "word",
+        "word": "notable",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈnoʊ.t̬ə.bəl/",
+        "ipaUk": "/ˈnəʊ.tə.bəl/",
+        "definition": "important or interesting enough to be noticed",
+        "examples": [
+            "The city has many notable buildings.",
+            "With a few notable exceptions, the results were good."
+        ]
+    },
+    {
+        "id": "w0121",
+        "type": "word",
+        "word": "obstacle",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/ˈɑːb.stə.kəl/",
+        "ipaUk": "/ˈɒb.stə.kəl/",
+        "definition": "something that makes progress difficult",
+        "examples": [
+            "Fear is the biggest obstacle to success.",
+            "We had to overcome many obstacles."
+        ]
+    },
+    {
+        "id": "w0122",
+        "type": "word",
+        "word": "obvious",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈɑːb.vi.əs/",
+        "ipaUk": "/ˈɒb.vi.əs/",
+        "definition": "easy to see or understand",
+        "examples": [
+            "The answer seems obvious now.",
+            "It was obvious that she was tired."
+        ]
+    },
+    {
+        "id": "w0123",
+        "type": "word",
+        "word": "occasionally",
+        "partOfSpeech": "adverb",
+        "level": "B2",
+        "ipaUs": "/əˈkeɪ.ʒən.əl.i/",
+        "ipaUk": "/əˈkeɪ.ʒən.əl.i/",
+        "definition": "sometimes, but not often",
+        "examples": [
+            "I occasionally eat meat.",
+            "We occasionally meet for coffee."
+        ]
+    },
+    {
+        "id": "w0124",
+        "type": "word",
+        "word": "outcome",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/ˈaʊt.kʌm/",
+        "ipaUk": "/ˈaʊt.kʌm/",
+        "definition": "the final result of an activity or process",
+        "examples": [
+            "We're waiting for the outcome of the meeting.",
+            "Nobody can predict the outcome of the election."
+        ]
+    },
+    {
+        "id": "w0125",
+        "type": "word",
+        "word": "overcome",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌoʊ.vɚˈkʌm/",
+        "ipaUk": "/ˌəʊ.vəˈkʌm/",
+        "definition": "to succeed in dealing with a problem or difficulty",
+        "examples": [
+            "She worked hard to overcome her fear of speaking.",
+            "Together we can overcome any challenge."
+        ]
+    },
+    {
+        "id": "w0126",
+        "type": "word",
+        "word": "overlook",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌoʊ.vɚˈlʊk/",
+        "ipaUk": "/ˌəʊ.vəˈlʊk/",
+        "definition": "to fail to notice or consider something",
+        "examples": [
+            "It's easy to overlook small details.",
+            "Don't overlook the importance of sleep."
+        ],
+        "note": "Also: to have a view of a place. Our hotel room overlooked the sea."
+    },
+    {
+        "id": "w0127",
+        "type": "word",
+        "word": "persistent",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/pɚˈsɪs.tənt/",
+        "ipaUk": "/pəˈsɪs.tənt/",
+        "definition": "continuing to try or to exist for a long time",
+        "examples": [
+            "Be persistent and you will succeed.",
+            "She had a persistent cough for weeks."
+        ]
+    },
+    {
+        "id": "w0128",
+        "type": "word",
+        "word": "perspective",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/pɚˈspek.tɪv/",
+        "ipaUk": "/pəˈspek.tɪv/",
+        "definition": "a particular way of thinking about something",
+        "examples": [
+            "Travelling gives you a new perspective on life.",
+            "Try to see it from my perspective."
+        ]
+    },
+    {
+        "id": "w0129",
+        "type": "word",
+        "word": "plausible",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈplɑː.zə.bəl/",
+        "ipaUk": "/ˈplɔː.zə.bəl/",
+        "definition": "seeming likely to be true",
+        "examples": [
+            "His excuse sounded plausible.",
+            "There is no plausible explanation for this."
+        ]
+    },
+    {
+        "id": "w0130",
+        "type": "word",
+        "word": "precise",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/prɪˈsaɪs/",
+        "ipaUk": "/prɪˈsaɪs/",
+        "definition": "exact and accurate in every detail",
+        "examples": [
+            "Can you give me the precise time?",
+            "Her instructions were clear and precise."
+        ]
+    },
+    {
+        "id": "w0131",
+        "type": "word",
+        "word": "predict",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/prɪˈdɪkt/",
+        "ipaUk": "/prɪˈdɪkt/",
+        "definition": "to say what will happen in the future",
+        "examples": [
+            "Experts predict that prices will rise.",
+            "Nobody can predict the future."
+        ]
+    },
+    {
+        "id": "w0132",
+        "type": "word",
+        "word": "priority",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/praɪˈɔːr.ə.t̬i/",
+        "ipaUk": "/praɪˈɒr.ə.ti/",
+        "definition": "something that is more important than other things",
+        "examples": [
+            "My family is my first priority.",
+            "Safety is our top priority."
+        ]
+    },
+    {
+        "id": "w0133",
+        "type": "word",
+        "word": "prosperous",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈprɑː.spɚ.əs/",
+        "ipaUk": "/ˈprɒs.pər.əs/",
+        "definition": "rich and successful",
+        "examples": [
+            "It's a prosperous town with many businesses.",
+            "We wish you a prosperous new year."
+        ]
+    },
+    {
+        "id": "w0134",
+        "type": "word",
+        "word": "pursue",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/pɚˈsuː/",
+        "ipaUk": "/pəˈsjuː/",
+        "definition": "to try to achieve something over a long period",
+        "examples": [
+            "She left her job to pursue a career in music.",
+            "He pursued his dream of becoming a doctor."
+        ]
+    },
+    {
+        "id": "w0135",
+        "type": "word",
+        "word": "reassure",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌriː.əˈʃʊr/",
+        "ipaUk": "/ˌriː.əˈʃɔːr/",
+        "definition": "to make someone feel less worried",
+        "examples": [
+            "The doctor tried to reassure me.",
+            "I was reassured by her calm voice."
+        ]
+    },
+    {
+        "id": "w0136",
+        "type": "word",
+        "word": "reinforce",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌriː.ɪnˈfɔːrs/",
+        "ipaUk": "/ˌriː.ɪnˈfɔːs/",
+        "definition": "to make an idea, feeling or structure stronger",
+        "examples": [
+            "Practice helps reinforce what you learn.",
+            "The wall was reinforced with steel."
+        ]
+    },
+    {
+        "id": "w0137",
+        "type": "word",
+        "word": "relevant",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈrel.ə.vənt/",
+        "ipaUk": "/ˈrel.ə.vənt/",
+        "definition": "connected to what is being discussed or done",
+        "examples": [
+            "Please include only relevant information.",
+            "Is this question relevant to our topic?"
+        ]
+    },
+    {
+        "id": "w0138",
+        "type": "word",
+        "word": "remarkable",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/rɪˈmɑːr.kə.bəl/",
+        "ipaUk": "/rɪˈmɑː.kə.bəl/",
+        "definition": "unusual or special in a way that surprises you",
+        "examples": [
+            "She made remarkable progress in one year.",
+            "It's a remarkable story."
+        ]
+    },
+    {
+        "id": "w0139",
+        "type": "word",
+        "word": "resent",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/rɪˈzent/",
+        "ipaUk": "/rɪˈzent/",
+        "definition": "to feel angry because you think something is unfair",
+        "examples": [
+            "I resent being treated like a child.",
+            "He resented his brother's success."
+        ]
+    },
+    {
+        "id": "w0140",
+        "type": "word",
+        "word": "resolve",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/rɪˈzɑːlv/",
+        "ipaUk": "/rɪˈzɒlv/",
+        "definition": "to find a solution to a problem",
+        "examples": [
+            "We need to resolve this issue quickly.",
+            "The conflict was finally resolved."
+        ]
+    },
+    {
+        "id": "w0141",
+        "type": "word",
+        "word": "restrict",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/rɪˈstrɪkt/",
+        "ipaUk": "/rɪˈstrɪkt/",
+        "definition": "to put a limit on something",
+        "examples": [
+            "The new law restricts the use of plastic bags.",
+            "Try to restrict your screen time before bed."
+        ]
+    },
+    {
+        "id": "w0142",
+        "type": "word",
+        "word": "reveal",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/rɪˈviːl/",
+        "ipaUk": "/rɪˈviːl/",
+        "definition": "to make something known that was secret or hidden",
+        "examples": [
+            "She refused to reveal her age.",
+            "The study revealed some surprising results."
+        ]
+    },
+    {
+        "id": "w0143",
+        "type": "word",
+        "word": "rigid",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈrɪdʒ.ɪd/",
+        "ipaUk": "/ˈrɪdʒ.ɪd/",
+        "definition": "not able to change or bend easily",
+        "examples": [
+            "The school has very rigid rules.",
+            "Use a rigid box to send fragile items."
+        ]
+    },
+    {
+        "id": "w0144",
+        "type": "word",
+        "word": "scarce",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/skers/",
+        "ipaUk": "/skeəs/",
+        "definition": "not easy to find because there is not much of it",
+        "examples": [
+            "Water is scarce in the desert.",
+            "Good jobs are scarce in this area."
+        ]
+    },
+    {
+        "id": "w0145",
+        "type": "word",
+        "word": "sophisticated",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/səˈfɪs.tə.keɪ.t̬ɪd/",
+        "ipaUk": "/səˈfɪs.tɪ.keɪ.tɪd/",
+        "definition": "advanced and complex, or showing a lot of knowledge and good taste",
+        "examples": [
+            "This phone has a very sophisticated camera.",
+            "She has a sophisticated sense of style."
+        ]
+    },
+    {
+        "id": "w0146",
+        "type": "word",
+        "word": "spontaneous",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/spɑːnˈteɪ.ni.əs/",
+        "ipaUk": "/spɒnˈteɪ.ni.əs/",
+        "definition": "happening naturally, without planning",
+        "examples": [
+            "We took a spontaneous trip to the beach.",
+            "The audience broke into spontaneous applause."
+        ]
+    },
+    {
+        "id": "w0147",
+        "type": "word",
+        "word": "straightforward",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˌstreɪtˈfɔːr.wɚd/",
+        "ipaUk": "/ˌstreɪtˈfɔː.wəd/",
+        "definition": "simple and easy to understand or do",
+        "examples": [
+            "The instructions are quite straightforward.",
+            "She gave me a straightforward answer."
+        ]
+    },
+    {
+        "id": "w0148",
+        "type": "word",
+        "word": "substantial",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/səbˈstæn.ʃəl/",
+        "ipaUk": "/səbˈstæn.ʃəl/",
+        "definition": "large in amount or importance",
+        "examples": [
+            "He earns a substantial salary.",
+            "There has been a substantial increase in prices."
+        ]
+    },
+    {
+        "id": "w0149",
+        "type": "word",
+        "word": "sufficient",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/səˈfɪʃ.ənt/",
+        "ipaUk": "/səˈfɪʃ.ənt/",
+        "definition": "enough for a particular purpose",
+        "examples": [
+            "We don't have sufficient time to finish.",
+            "Is one hour sufficient for the test?"
+        ]
+    },
+    {
+        "id": "w0150",
+        "type": "word",
+        "word": "superficial",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˌsuː.pɚˈfɪʃ.əl/",
+        "ipaUk": "/ˌsuː.pəˈfɪʃ.əl/",
+        "definition": "only on the surface, not deep or serious",
+        "examples": [
+            "He has only a superficial knowledge of the subject.",
+            "Luckily, the cut was superficial."
+        ]
+    },
+    {
+        "id": "w0151",
+        "type": "word",
+        "word": "sustainable",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/səˈsteɪ.nə.bəl/",
+        "ipaUk": "/səˈsteɪ.nə.bəl/",
+        "definition": "able to continue for a long time without harming the environment",
+        "examples": [
+            "We need more sustainable sources of energy.",
+            "Is this business model sustainable?"
+        ]
+    },
+    {
+        "id": "w0152",
+        "type": "word",
+        "word": "tedious",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈtiː.di.əs/",
+        "ipaUk": "/ˈtiː.di.əs/",
+        "definition": "boring because it continues for too long or is repetitive",
+        "examples": [
+            "Filling in forms is so tedious.",
+            "It was a long and tedious meeting."
+        ]
+    },
+    {
+        "id": "w0153",
+        "type": "word",
+        "word": "tendency",
+        "partOfSpeech": "noun",
+        "level": "B2",
+        "ipaUs": "/ˈten.dən.si/",
+        "ipaUk": "/ˈten.dən.si/",
+        "definition": "something that someone or something often does",
+        "examples": [
+            "He has a tendency to talk too much.",
+            "There's a growing tendency to work from home."
+        ]
+    },
+    {
+        "id": "w0154",
+        "type": "word",
+        "word": "thorough",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈθɝː.oʊ/",
+        "ipaUk": "/ˈθʌr.ə/",
+        "definition": "done carefully and completely, with attention to every detail",
+        "examples": [
+            "The police carried out a thorough search.",
+            "She's very thorough in her work."
+        ],
+        "note": "Don't confuse with 'through' /θruː/ or 'though' /ðoʊ/."
+    },
+    {
+        "id": "w0155",
+        "type": "word",
+        "word": "tolerate",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˈtɑː.lə.reɪt/",
+        "ipaUk": "/ˈtɒl.ər.eɪt/",
+        "definition": "to accept something unpleasant without complaining",
+        "examples": [
+            "I can't tolerate rude behaviour.",
+            "Some plants can tolerate very dry conditions."
+        ]
+    },
+    {
+        "id": "w0156",
+        "type": "word",
+        "word": "transparent",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/trænˈsper.ənt/",
+        "ipaUk": "/trænˈspær.ənt/",
+        "definition": "clear enough to see through, or honest and open",
+        "examples": [
+            "The bottle is made of transparent plastic.",
+            "The government should be more transparent."
+        ]
+    },
+    {
+        "id": "w0157",
+        "type": "word",
+        "word": "undermine",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌʌn.dɚˈmaɪn/",
+        "ipaUk": "/ˌʌn.dəˈmaɪn/",
+        "definition": "to make something weaker, often gradually",
+        "examples": [
+            "Constant criticism can undermine your confidence.",
+            "The scandal undermined trust in the company."
+        ]
+    },
+    {
+        "id": "w0158",
+        "type": "word",
+        "word": "vague",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/veɪɡ/",
+        "ipaUk": "/veɪɡ/",
+        "definition": "not clear or detailed",
+        "examples": [
+            "He gave a vague answer.",
+            "I have only a vague memory of that day."
+        ]
+    },
+    {
+        "id": "w0159",
+        "type": "word",
+        "word": "versatile",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈvɝː.sə.t̬əl/",
+        "ipaUk": "/ˈvɜː.sə.taɪl/",
+        "definition": "able to be used in many ways, or able to do many different things",
+        "examples": [
+            "Rice is a very versatile food.",
+            "She's a versatile actress."
+        ]
+    },
+    {
+        "id": "w0160",
+        "type": "word",
+        "word": "vulnerable",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈvʌl.nɚ.ə.bəl/",
+        "ipaUk": "/ˈvʌl.nər.ə.bəl/",
+        "definition": "easily hurt or harmed, physically or emotionally",
+        "examples": [
+            "Old people are more vulnerable to the cold.",
+            "He felt vulnerable after the breakup."
+        ]
+    },
+    {
+        "id": "w0161",
+        "type": "word",
+        "word": "widespread",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˌwaɪdˈspred/",
+        "ipaUk": "/ˌwaɪdˈspred/",
+        "definition": "happening or existing in many places or among many people",
+        "examples": [
+            "Mobile phones are now widespread in Africa.",
+            "There is widespread support for the plan."
+        ]
+    },
+    {
+        "id": "w0162",
+        "type": "word",
+        "word": "withdraw",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/wɪðˈdrɑː/",
+        "ipaUk": "/wɪðˈdrɔː/",
+        "definition": "to take money out of a bank account, or to leave or stop taking part",
+        "examples": [
+            "I need to withdraw some cash.",
+            "He decided to withdraw from the competition."
+        ]
     }
 ]

@@ -1,0 +1,620 @@
+[
+    {
+        "id": "i0057",
+        "type": "idiom",
+        "word": "burn the midnight oil",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to work or study late into the night",
+        "examples": [
+            "I had to burn the midnight oil to finish my essay.",
+            "Students often burn the midnight oil before exams."
+        ]
+    },
+    {
+        "id": "i0058",
+        "type": "idiom",
+        "word": "beat around the bush",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to avoid saying something directly",
+        "examples": [
+            "Don't beat around the bush. What do you want?",
+            "Stop trying to beat around the bush and tell me the truth."
+        ],
+        "note": "British English often says 'beat about the bush'."
+    },
+    {
+        "id": "i0059",
+        "type": "idiom",
+        "word": "bite the bullet",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to do something difficult or unpleasant that you have been avoiding",
+        "examples": [
+            "I hate the dentist, but I'll have to bite the bullet.",
+            "It's time to bite the bullet and ask for a raise."
+        ]
+    },
+    {
+        "id": "i0060",
+        "type": "idiom",
+        "word": "by the skin of my teeth",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "only just; with almost no margin",
+        "examples": [
+            "I passed the exam by the skin of my teeth.",
+            "We caught the train by the skin of our teeth."
+        ],
+        "note": "Change the pronoun: by the skin of our teeth."
+    },
+    {
+        "id": "i0061",
+        "type": "idiom",
+        "word": "cross that bridge when we come to it",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to deal with a problem only when it actually happens",
+        "examples": [
+            "What if it rains? Let's cross that bridge when we come to it.",
+            "We'll cross that bridge when we come to it."
+        ]
+    },
+    {
+        "id": "i0062",
+        "type": "idiom",
+        "word": "cut to the chase",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to talk about the most important thing without wasting time",
+        "examples": [
+            "Let's cut to the chase: how much does it cost?",
+            "I'll cut to the chase, we need more money."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0063",
+        "type": "idiom",
+        "word": "down to earth",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "practical, simple and friendly, not proud",
+        "examples": [
+            "She's famous but very down to earth.",
+            "I like him because he's so down to earth."
+        ]
+    },
+    {
+        "id": "i0064",
+        "type": "idiom",
+        "word": "get your act together",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to start organizing yourself and behaving in a more effective way",
+        "examples": [
+            "You need to get your act together if you want to pass.",
+            "He finally decided to get his act together."
+        ],
+        "note": "Informal. Change the pronoun: get his act together."
+    },
+    {
+        "id": "i0065",
+        "type": "idiom",
+        "word": "the benefit of the doubt",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to believe someone even though you are not completely sure they are telling the truth",
+        "examples": [
+            "Let's give her the benefit of the doubt.",
+            "I'll give you the benefit of the doubt this time."
+        ],
+        "note": "Usually 'give someone the benefit of the doubt'."
+    },
+    {
+        "id": "i0066",
+        "type": "idiom",
+        "word": "back to the drawing board",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to start planning something again because the first plan failed",
+        "examples": [
+            "The design failed, so it's back to the drawing board.",
+            "We have to go back to the drawing board."
+        ]
+    },
+    {
+        "id": "i0067",
+        "type": "idiom",
+        "word": "hit the ground running",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to start a new activity quickly and successfully",
+        "examples": [
+            "New staff need to hit the ground running.",
+            "She was ready to hit the ground running on her first day."
+        ]
+    },
+    {
+        "id": "i0068",
+        "type": "idiom",
+        "word": "in a nutshell",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "in a few words, very briefly",
+        "examples": [
+            "In a nutshell, the project was a success.",
+            "So, in a nutshell, we need more time."
+        ]
+    },
+    {
+        "id": "i0069",
+        "type": "idiom",
+        "word": "not rocket science",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "not difficult to understand or do",
+        "examples": [
+            "Cooking rice is not rocket science.",
+            "Come on, it's not rocket science!"
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0070",
+        "type": "idiom",
+        "word": "jump on the bandwagon",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to join something because it has become popular",
+        "examples": [
+            "Everyone wants to jump on the bandwagon now that it's trendy.",
+            "Many companies jump on the bandwagon of new technology."
+        ]
+    },
+    {
+        "id": "i0071",
+        "type": "idiom",
+        "word": "keep your chin up",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to stay positive in a difficult situation",
+        "examples": [
+            "Keep your chin up, you'll find another job.",
+            "I know it's hard, but keep your chin up."
+        ],
+        "note": "Informal, used to encourage someone."
+    },
+    {
+        "id": "i0072",
+        "type": "idiom",
+        "word": "let off steam",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to do something that helps you get rid of strong feelings or energy",
+        "examples": [
+            "I go running to let off steam.",
+            "The kids need to let off steam after school."
+        ]
+    },
+    {
+        "id": "i0073",
+        "type": "idiom",
+        "word": "no strings attached",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "with no special conditions or limits",
+        "examples": [
+            "They offered free training with no strings attached.",
+            "It's a gift, no strings attached."
+        ]
+    },
+    {
+        "id": "i0074",
+        "type": "idiom",
+        "word": "on the fence",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "not able to decide between two options",
+        "examples": [
+            "I'm still on the fence about moving to the city.",
+            "Many voters are still on the fence."
+        ]
+    },
+    {
+        "id": "i0075",
+        "type": "idiom",
+        "word": "once in a lifetime",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "happening only once, very special and rare",
+        "examples": [
+            "This is a chance that comes once in a lifetime.",
+            "Seeing the northern lights was a once in a lifetime experience."
+        ],
+        "note": "Often written with hyphens before a noun: a once-in-a-lifetime trip."
+    },
+    {
+        "id": "i0076",
+        "type": "idiom",
+        "word": "play it by ear",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to decide what to do as things happen, without planning",
+        "examples": [
+            "I don't know what we'll do tomorrow. Let's play it by ear.",
+            "We decided to play it by ear and see how we feel."
+        ]
+    },
+    {
+        "id": "i0077",
+        "type": "idiom",
+        "word": "pull yourself together",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to calm down and control your emotions",
+        "examples": [
+            "Pull yourself together, everything will be okay.",
+            "She told herself to pull herself together before the interview."
+        ],
+        "note": "Change the pronoun: pull herself together."
+    },
+    {
+        "id": "i0078",
+        "type": "idiom",
+        "word": "rule of thumb",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "a simple, practical rule based on experience rather than exact calculation",
+        "examples": [
+            "As a rule of thumb, save 10% of your salary.",
+            "A good rule of thumb is to drink a glass of water before each meal."
+        ]
+    },
+    {
+        "id": "i0079",
+        "type": "idiom",
+        "word": "safe and sound",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "not hurt or damaged",
+        "examples": [
+            "They arrived home safe and sound.",
+            "The lost child was found safe and sound."
+        ]
+    },
+    {
+        "id": "i0080",
+        "type": "idiom",
+        "word": "so far so good",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "everything is going well until now",
+        "examples": [
+            "So far so good, no problems yet.",
+            "How's the new job? So far so good."
+        ]
+    },
+    {
+        "id": "i0081",
+        "type": "idiom",
+        "word": "speak of the devil",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "said when the person you were just talking about appears",
+        "examples": [
+            "Speak of the devil! We were just talking about you.",
+            "Oh, speak of the devil, here comes Tom."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0082",
+        "type": "idiom",
+        "word": "with a grain of salt",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "not believing something completely",
+        "examples": [
+            "Take his advice with a grain of salt.",
+            "I read online reviews with a grain of salt."
+        ],
+        "note": "British English often says 'with a pinch of salt'."
+    },
+    {
+        "id": "i0083",
+        "type": "idiom",
+        "word": "the best of both worlds",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "a situation in which you have the advantages of two different things",
+        "examples": [
+            "Working from home gives me the best of both worlds.",
+            "Living near the city and the beach is the best of both worlds."
+        ]
+    },
+    {
+        "id": "i0084",
+        "type": "idiom",
+        "word": "the tip of the iceberg",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "a small part of a much bigger problem",
+        "examples": [
+            "These complaints are just the tip of the iceberg.",
+            "The reported cases are only the tip of the iceberg."
+        ]
+    },
+    {
+        "id": "i0085",
+        "type": "idiom",
+        "word": "throw in the towel",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to stop trying because you think you cannot succeed",
+        "examples": [
+            "Don't throw in the towel yet!",
+            "After three failed attempts, he decided to throw in the towel."
+        ]
+    },
+    {
+        "id": "i0086",
+        "type": "idiom",
+        "word": "up in the air",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "not yet decided",
+        "examples": [
+            "Our holiday plans are still up in the air.",
+            "The date of the meeting is up in the air."
+        ]
+    },
+    {
+        "id": "i0087",
+        "type": "idiom",
+        "word": "word of mouth",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "when people tell each other about something, instead of advertising",
+        "examples": [
+            "The restaurant became popular by word of mouth.",
+            "Most of our customers find us through word of mouth."
+        ]
+    },
+    {
+        "id": "i0088",
+        "type": "idiom",
+        "word": "a drop in the ocean",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "a very small amount compared to what is needed",
+        "examples": [
+            "Our donation is just a drop in the ocean.",
+            "Ten new teachers is a drop in the ocean."
+        ],
+        "note": "American English often says 'a drop in the bucket'."
+    },
+    {
+        "id": "i0089",
+        "type": "idiom",
+        "word": "against the clock",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "trying to do something as fast as possible before a time limit",
+        "examples": [
+            "We're working against the clock to finish the project.",
+            "It was a race against the clock."
+        ]
+    },
+    {
+        "id": "i0090",
+        "type": "idiom",
+        "word": "all ears",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "listening carefully and with interest",
+        "examples": [
+            "Tell me everything, I'm all ears.",
+            "You have a plan? I'm all ears."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0091",
+        "type": "idiom",
+        "word": "at the drop of a hat",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "immediately, without waiting or thinking",
+        "examples": [
+            "She would travel at the drop of a hat.",
+            "He's ready to help at the drop of a hat."
+        ]
+    },
+    {
+        "id": "i0092",
+        "type": "idiom",
+        "word": "cry over spilt milk",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to be upset about something that has already happened and cannot be changed",
+        "examples": [
+            "It's done now. Don't cry over spilt milk.",
+            "There's no point in crying over spilt milk."
+        ],
+        "note": "American English: 'spilled milk'."
+    },
+    {
+        "id": "i0093",
+        "type": "idiom",
+        "word": "cut me some slack",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to be less strict or critical with someone",
+        "examples": [
+            "Cut me some slack, it's my first day!",
+            "My boss agreed to cut me some slack this week."
+        ],
+        "note": "Informal. Change the pronoun: cut him some slack."
+    },
+    {
+        "id": "i0094",
+        "type": "idiom",
+        "word": "get the ball rolling",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to start an activity or process",
+        "examples": [
+            "Let's get the ball rolling with a quick introduction.",
+            "Who wants to get the ball rolling?"
+        ]
+    },
+    {
+        "id": "i0095",
+        "type": "idiom",
+        "word": "give it a shot",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to try to do something",
+        "examples": [
+            "I've never surfed, but I'll give it a shot.",
+            "Why not give it a shot? You might like it."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0096",
+        "type": "idiom",
+        "word": "go with the flow",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to accept things as they happen, without trying to control them",
+        "examples": [
+            "Don't plan everything, just go with the flow.",
+            "On holiday, I like to go with the flow."
+        ]
+    },
+    {
+        "id": "i0097",
+        "type": "idiom",
+        "word": "head over heels",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "completely in love",
+        "examples": [
+            "He's head over heels in love with her.",
+            "They fell head over heels for each other."
+        ]
+    },
+    {
+        "id": "i0098",
+        "type": "idiom",
+        "word": "in the long run",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "over a long period of time; in the end",
+        "examples": [
+            "Exercise saves you money in the long run.",
+            "In the long run, honesty is the best choice."
+        ]
+    },
+    {
+        "id": "i0099",
+        "type": "idiom",
+        "word": "last but not least",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "said before the final item in a list, to show it is just as important",
+        "examples": [
+            "And last but not least, thanks to my family.",
+            "Last but not least, don't forget your passport."
+        ]
+    },
+    {
+        "id": "i0100",
+        "type": "idiom",
+        "word": "lose track of time",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to forget what time it is because you are busy or having fun",
+        "examples": [
+            "I always lose track of time when I read.",
+            "Sorry I'm late, I lost track of time."
+        ]
+    },
+    {
+        "id": "i0101",
+        "type": "idiom",
+        "word": "out of the question",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "impossible or not allowed",
+        "examples": [
+            "Going out tonight is out of the question.",
+            "A pay rise is out of the question this year."
+        ]
+    },
+    {
+        "id": "i0102",
+        "type": "idiom",
+        "word": "put all your eggs in one basket",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to depend completely on one plan or thing, which is risky",
+        "examples": [
+            "Don't put all your eggs in one basket.",
+            "Investors shouldn't put all their eggs in one basket."
+        ],
+        "note": "Change the pronoun: all their eggs."
+    },
+    {
+        "id": "i0103",
+        "type": "idiom",
+        "word": "the elephant in the room",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "an obvious problem that everyone avoids talking about",
+        "examples": [
+            "Money was the elephant in the room during dinner.",
+            "Let's talk about the elephant in the room."
+        ]
+    },
+    {
+        "id": "i0104",
+        "type": "idiom",
+        "word": "think outside the box",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to think in a creative, original way",
+        "examples": [
+            "We need to think outside the box to solve this.",
+            "Good designers think outside the box."
+        ]
+    },
+    {
+        "id": "i0105",
+        "type": "idiom",
+        "word": "under the radar",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "without being noticed",
+        "examples": [
+            "The problem stayed under the radar for months.",
+            "The band was under the radar until their song went viral."
+        ]
+    },
+    {
+        "id": "i0106",
+        "type": "idiom",
+        "word": "wrap my head around",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "to understand something that is complicated or surprising",
+        "examples": [
+            "I can't wrap my head around this math problem.",
+            "It took me a while to wrap my head around the news."
+        ],
+        "note": "Informal. Change the pronoun: wrap your head around."
+    }
+]
