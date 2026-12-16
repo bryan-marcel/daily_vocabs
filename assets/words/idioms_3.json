@@ -1,0 +1,622 @@
+[
+    {
+        "id": "i0107",
+        "type": "idiom",
+        "word": "at the end of the day",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "when everything has been considered; what is most important",
+        "examples": [
+            "At the end of the day, it's your decision.",
+            "At the end of the day, family is what matters most."
+        ]
+    },
+    {
+        "id": "i0108",
+        "type": "idiom",
+        "word": "a big deal",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "something important or serious",
+        "examples": [
+            "Don't worry, it's not a big deal.",
+            "Passing this exam is a big deal for me."
+        ],
+        "note": "Informal. 'No big deal' = it's not important."
+    },
+    {
+        "id": "i0109",
+        "type": "idiom",
+        "word": "all of a sudden",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "suddenly and unexpectedly",
+        "examples": [
+            "All of a sudden, the lights went out.",
+            "We were talking and all of a sudden she started crying."
+        ]
+    },
+    {
+        "id": "i0110",
+        "type": "idiom",
+        "word": "better safe than sorry",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "it is wiser to be careful than to take a risk and regret it",
+        "examples": [
+            "Take a jacket, better safe than sorry.",
+            "I checked the door twice. Better safe than sorry!"
+        ]
+    },
+    {
+        "id": "i0111",
+        "type": "idiom",
+        "word": "by the way",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "used to add something that is not connected to the main subject",
+        "examples": [
+            "By the way, have you seen my keys?",
+            "Oh, by the way, Sarah called you."
+        ],
+        "note": "Often written 'BTW' in messages."
+    },
+    {
+        "id": "i0112",
+        "type": "idiom",
+        "word": "change your mind",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "to change your decision or opinion",
+        "examples": [
+            "Did you change your mind about the trip?",
+            "If you change your mind, call me."
+        ],
+        "note": "Change the pronoun: I changed my mind."
+    },
+    {
+        "id": "i0113",
+        "type": "idiom",
+        "word": "do your best",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "to try as hard as you can",
+        "examples": [
+            "Just do your best, that's all that matters.",
+            "Students should do their best in every exam."
+        ],
+        "note": "Change the pronoun: do my best, do their best."
+    },
+    {
+        "id": "i0114",
+        "type": "idiom",
+        "word": "make yourself at home",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "said to a guest to make them feel relaxed and comfortable",
+        "examples": [
+            "Come in and make yourself at home.",
+            "Please make yourself at home while I make some tea."
+        ]
+    },
+    {
+        "id": "i0115",
+        "type": "idiom",
+        "word": "fingers crossed",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "said to wish for good luck",
+        "examples": [
+            "Fingers crossed for your exam tomorrow!",
+            "I applied for the job. Fingers crossed!"
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0116",
+        "type": "idiom",
+        "word": "for good",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "permanently; for ever",
+        "examples": [
+            "He left the country for good.",
+            "I've stopped smoking for good."
+        ]
+    },
+    {
+        "id": "i0117",
+        "type": "idiom",
+        "word": "from scratch",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "from the very beginning, without using anything that already exists",
+        "examples": [
+            "I built the website from scratch.",
+            "She makes her bread from scratch."
+        ]
+    },
+    {
+        "id": "i0118",
+        "type": "idiom",
+        "word": "get on my nerves",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to annoy someone a lot",
+        "examples": [
+            "His loud music really gets on my nerves.",
+            "Stop it, you're starting to get on my nerves!"
+        ],
+        "note": "Informal. Change the pronoun: get on her nerves."
+    },
+    {
+        "id": "i0119",
+        "type": "idiom",
+        "word": "give me a hand",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to help someone",
+        "examples": [
+            "Can you give me a hand with these bags?",
+            "Could you give me a hand moving this table?"
+        ],
+        "note": "Informal. Change the pronoun: give him a hand."
+    },
+    {
+        "id": "i0120",
+        "type": "idiom",
+        "word": "go for it",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to try hard to get or do something; used to encourage someone",
+        "examples": [
+            "If you really want that job, go for it!",
+            "I wasn't sure, but I decided to go for it."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0121",
+        "type": "idiom",
+        "word": "have a go",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to try to do something",
+        "examples": [
+            "Can I have a go on your guitar?",
+            "I've never cooked this before, but I'll have a go."
+        ],
+        "note": "Informal, especially British English."
+    },
+    {
+        "id": "i0122",
+        "type": "idiom",
+        "word": "in the middle of nowhere",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "in a place far away from towns and people",
+        "examples": [
+            "Their house is in the middle of nowhere.",
+            "Our car broke down in the middle of nowhere."
+        ]
+    },
+    {
+        "id": "i0123",
+        "type": "idiom",
+        "word": "up to you",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "your decision; you can choose",
+        "examples": [
+            "Tea or coffee? It's up to you.",
+            "Where should we eat? It's up to you."
+        ]
+    },
+    {
+        "id": "i0124",
+        "type": "idiom",
+        "word": "just in case",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "as a precaution, because something might happen",
+        "examples": [
+            "Take an umbrella, just in case.",
+            "I saved a copy just in case."
+        ]
+    },
+    {
+        "id": "i0125",
+        "type": "idiom",
+        "word": "inside out",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "in great detail, very well (with 'know')",
+        "examples": [
+            "She knows the city inside out.",
+            "He knows the software inside out."
+        ],
+        "note": "Also means with the inside part on the outside: Your T-shirt is inside out!"
+    },
+    {
+        "id": "i0126",
+        "type": "idiom",
+        "word": "make sense",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "to be easy to understand, or to be a good idea",
+        "examples": [
+            "This sentence doesn't make sense.",
+            "It makes sense to leave early."
+        ]
+    },
+    {
+        "id": "i0127",
+        "type": "idiom",
+        "word": "never mind",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "don't worry about it; it's not important",
+        "examples": [
+            "Never mind, I'll do it myself.",
+            "'I forgot your book.' 'Never mind.'"
+        ]
+    },
+    {
+        "id": "i0128",
+        "type": "idiom",
+        "word": "no way",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "used to say that something will not happen, or to show surprise",
+        "examples": [
+            "No way! I'm not going out in this rain.",
+            "You won the prize? No way!"
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0129",
+        "type": "idiom",
+        "word": "now and then",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "sometimes, but not often",
+        "examples": [
+            "I see him now and then at the market.",
+            "Now and then, we go to the beach."
+        ],
+        "note": "Also 'every now and then'."
+    },
+    {
+        "id": "i0130",
+        "type": "idiom",
+        "word": "on time",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "at the planned time, not late",
+        "examples": [
+            "The train arrived on time.",
+            "Please be on time for the meeting."
+        ],
+        "note": "'In time' = early enough: We arrived in time to see the start."
+    },
+    {
+        "id": "i0131",
+        "type": "idiom",
+        "word": "out of order",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "not working (for a machine)",
+        "examples": [
+            "The lift is out of order.",
+            "Sorry, the coffee machine is out of order."
+        ]
+    },
+    {
+        "id": "i0132",
+        "type": "idiom",
+        "word": "sooner or later",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "at some time in the future; certainly, but you don't know when",
+        "examples": [
+            "Sooner or later, you'll understand.",
+            "He'll find out the truth sooner or later."
+        ]
+    },
+    {
+        "id": "i0133",
+        "type": "idiom",
+        "word": "take care",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "used to say goodbye, or to tell someone to be careful",
+        "examples": [
+            "Take care, see you tomorrow!",
+            "Take care on the roads tonight."
+        ]
+    },
+    {
+        "id": "i0134",
+        "type": "idiom",
+        "word": "take your time",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "there's no need to hurry",
+        "examples": [
+            "Take your time, there's no rush.",
+            "Take your time and read the questions carefully."
+        ]
+    },
+    {
+        "id": "i0135",
+        "type": "idiom",
+        "word": "the sooner the better",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "it would be best if it happened as soon as possible",
+        "examples": [
+            "When should I send it? The sooner the better.",
+            "Book your tickets now: the sooner the better."
+        ]
+    },
+    {
+        "id": "i0136",
+        "type": "idiom",
+        "word": "to be honest",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "used to say what you really think",
+        "examples": [
+            "To be honest, I didn't enjoy the film.",
+            "To be honest, I'm a bit tired."
+        ]
+    },
+    {
+        "id": "i0137",
+        "type": "idiom",
+        "word": "up to date",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "modern, or having the latest information",
+        "examples": [
+            "Keep your software up to date.",
+            "Is this information up to date?"
+        ],
+        "note": "Written with hyphens before a noun: an up-to-date map."
+    },
+    {
+        "id": "i0138",
+        "type": "idiom",
+        "word": "what's up",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "an informal way to say hello, or to ask what the problem is",
+        "examples": [
+            "Hey, what's up?",
+            "You look sad. What's up?"
+        ],
+        "note": "Very informal."
+    },
+    {
+        "id": "i0139",
+        "type": "idiom",
+        "word": "you never know",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "something unexpected could happen",
+        "examples": [
+            "Buy a lottery ticket, you never know!",
+            "Bring your CV, you never know who you'll meet."
+        ]
+    },
+    {
+        "id": "i0140",
+        "type": "idiom",
+        "word": "cost a fortune",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to be very expensive",
+        "examples": [
+            "That watch must cost a fortune.",
+            "Fixing the car will cost a fortune."
+        ]
+    },
+    {
+        "id": "i0141",
+        "type": "idiom",
+        "word": "a lot on my plate",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "a lot of work or problems to deal with",
+        "examples": [
+            "I have a lot on my plate this week.",
+            "Sorry I didn't call, I had a lot on my plate."
+        ],
+        "note": "Informal. Change the pronoun: a lot on her plate."
+    },
+    {
+        "id": "i0142",
+        "type": "idiom",
+        "word": "in no time",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "very quickly",
+        "examples": [
+            "Don't worry, we'll be there in no time.",
+            "She learned to swim in no time."
+        ]
+    },
+    {
+        "id": "i0143",
+        "type": "idiom",
+        "word": "out of breath",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "breathing quickly because of physical effort",
+        "examples": [
+            "I was out of breath after climbing the stairs.",
+            "He arrived out of breath."
+        ]
+    },
+    {
+        "id": "i0144",
+        "type": "idiom",
+        "word": "on purpose",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "deliberately, not by accident",
+        "examples": [
+            "She broke the glass on purpose.",
+            "Sorry, I didn't do it on purpose."
+        ]
+    },
+    {
+        "id": "i0145",
+        "type": "idiom",
+        "word": "by chance",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "without being planned",
+        "examples": [
+            "We met by chance at the market.",
+            "I found this book by chance."
+        ]
+    },
+    {
+        "id": "i0146",
+        "type": "idiom",
+        "word": "in a hurry",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "needing to do something quickly",
+        "examples": [
+            "Sorry, I'm in a hurry.",
+            "He left in a hurry and forgot his phone."
+        ]
+    },
+    {
+        "id": "i0147",
+        "type": "idiom",
+        "word": "at first sight",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "the first time you see someone or something",
+        "examples": [
+            "It was love at first sight.",
+            "At first sight, the problem looked easy."
+        ]
+    },
+    {
+        "id": "i0148",
+        "type": "idiom",
+        "word": "feel like",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to want to have or do something",
+        "examples": [
+            "I don't feel like cooking tonight.",
+            "Do you feel like going for a walk?"
+        ],
+        "note": "Followed by a noun or -ing: I feel like pizza / I feel like dancing."
+    },
+    {
+        "id": "i0149",
+        "type": "idiom",
+        "word": "get lost",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to become unable to find your way",
+        "examples": [
+            "It's easy to get lost in this city.",
+            "We started to get lost in the forest."
+        ],
+        "note": "Careful: 'Get lost!' said to a person is a rude way to tell them to go away."
+    },
+    {
+        "id": "i0150",
+        "type": "idiom",
+        "word": "keep going",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to continue doing something, especially when it is difficult",
+        "examples": [
+            "Don't stop now, keep going!",
+            "It was hard, but we decided to keep going."
+        ]
+    },
+    {
+        "id": "i0151",
+        "type": "idiom",
+        "word": "once upon a time",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "a long time ago (used to start stories, especially for children)",
+        "examples": [
+            "Once upon a time, there was a little girl.",
+            "Once upon a time, this town was a small village."
+        ]
+    },
+    {
+        "id": "i0152",
+        "type": "idiom",
+        "word": "in the mood",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "wanting to do or have something",
+        "examples": [
+            "I'm not in the mood to talk.",
+            "Are you in the mood for pizza?"
+        ]
+    },
+    {
+        "id": "i0153",
+        "type": "idiom",
+        "word": "face to face",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "directly, with the other person in front of you",
+        "examples": [
+            "Let's discuss it face to face.",
+            "I've never met him face to face."
+        ],
+        "note": "Hyphenated before a noun: a face-to-face meeting."
+    },
+    {
+        "id": "i0154",
+        "type": "idiom",
+        "word": "a waste of time",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "something that is not useful or worth doing",
+        "examples": [
+            "That meeting was a waste of time.",
+            "Don't argue with him, it's a waste of time."
+        ]
+    },
+    {
+        "id": "i0155",
+        "type": "idiom",
+        "word": "on the way",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "travelling towards a place; coming soon",
+        "examples": [
+            "I'm on the way, see you in ten minutes!",
+            "We stopped for coffee on the way."
+        ],
+        "note": "'On my way' is also common: I'm on my way."
+    },
+    {
+        "id": "i0156",
+        "type": "idiom",
+        "word": "at least",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "not less than; or used to say something positive in a bad situation",
+        "examples": [
+            "The trip takes at least two hours.",
+            "I lost my bag, but at least I have my phone."
+        ]
+    }
+]
