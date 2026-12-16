@@ -1,31 +1,20 @@
 import 'dart:async';
 
+import 'package:daily_vocab/app_services.dart';
 import 'package:daily_vocab/models/word.dart';
 import 'package:daily_vocab/screen/exercise_screen.dart';
 import 'package:daily_vocab/screen/word_detail_screen.dart';
+import 'package:daily_vocab/screens/level_screen.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
-import 'package:daily_vocab/services/exercise_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
-import 'package:daily_vocab/services/tts_service.dart';
-import 'package:daily_vocab/services/widget_service.dart';
+import 'package:daily_vocab/services/settings_service.dart';
 import 'package:daily_vocab/widgets/word_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 class TodayScreen extends StatefulWidget {
-  final DailyWordsService dailyService;
-  final ExerciseService exerciseService;
-  final ProgressService progress;
-  final WidgetService widgetService;
-  final TtsService tts;
+  final AppServices services;
 
-  const TodayScreen({
-    super.key,
-    required this.dailyService,
-    required this.exerciseService,
-    required this.progress,
-    required this.widgetService,
-    required this.tts,
-  });
+  const TodayScreen({super.key, required this.services});
 
   @override
   State<TodayScreen> createState() => _TodayScreenState();
@@ -33,11 +22,14 @@ class TodayScreen extends StatefulWidget {
 
 class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
   DailyWords? _today;
+  LearnerLevel _level = SettingsService.defaultLevel;
   int _dueCount = 0;
   int _learnedCount = 0;
   int _masteredCount = 0;
   Object? _error;
   Timer? _ticker;
+
+  AppServices get _s => widget.services;
 
   @override
   void initState() {
@@ -61,19 +53,21 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
 
   Future<void> _load() async {
     try {
-      final today = await widget.dailyService
+      final today = await _s.daily
           .getToday(); // enregistre aussi les mots débloqués
-      final due = await widget.progress.dueIds();
-      final boxes = await widget.progress.countByBox();
+      final level = await _s.settings.getLevel();
+      final due = await _s.progress.dueIds();
+      final boxes = await _s.progress.countByBox();
       if (!mounted) return;
       setState(() {
         _today = today;
+        _level = level;
         _dueCount = due.length;
         _learnedCount = boxes.values.fold(0, (a, b) => a + b);
         _masteredCount = boxes[ProgressService.maxBox] ?? 0;
         _error = null;
       });
-      widget.widgetService.refresh();
+      _s.widgetService.refresh(); // sans await : ne bloque pas l'écran
     } catch (e) {
       if (!mounted) return;
       setState(() => _error = e);
@@ -101,7 +95,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
   void _openDetail(Word word) {
     Navigator.of(context).push(
       MaterialPageRoute(
-        builder: (_) => WordDetailScreen(word: word, tts: widget.tts),
+        builder: (_) => WordDetailScreen(word: word, tts: _s.tts),
       ),
     );
   }
@@ -111,19 +105,34 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
       MaterialPageRoute(
         builder: (_) => ExerciseScreen(
           mode: mode,
-          exerciseService: widget.exerciseService,
-          progress: widget.progress,
-          tts: widget.tts,
+          exerciseService: _s.exercises,
+          progress: _s.progress,
+          tts: _s.tts,
         ),
       ),
     );
     _load(); // met à jour le nombre de révisions et les stats
   }
 
+  Future<void> _openLevel() async {
+    await Navigator.of(context)
+        .push(MaterialPageRoute(builder: (_) => LevelScreen(services: _s)));
+    _load();
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Today's words")),
+      appBar: AppBar(
+        title: const Text("Today's words"),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.tune),
+            tooltip: 'Level',
+            onPressed: _openLevel,
+          ),
+        ],
+      ),
       body: _buildBody(context),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _openSession(SessionMode.practice),
@@ -163,7 +172,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
           Text(_formatDate(today.date), style: theme.textTheme.titleMedium),
           const SizedBox(height: 4),
           Text(
-            'Learned: $_learnedCount  ·  Mastered: $_masteredCount',
+            '${_level.label}  ·  Learned: $_learnedCount  ·  Mastered: $_masteredCount',
             style: theme.textTheme.bodyMedium?.copyWith(
               color: theme.colorScheme.onSurfaceVariant,
             ),
@@ -238,7 +247,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
               padding: const EdgeInsets.only(bottom: 12),
               child: WordCard(
                 word: w,
-                onSpeak: () => widget.tts.speak(w.word),
+                onSpeak: () => _s.tts.speak(w.word),
                 onTap: () => _openDetail(w),
               ),
             ),
@@ -264,7 +273,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
             ),
             WordCard(
               word: idiom,
-              onSpeak: () => widget.tts.speak(idiom.word),
+              onSpeak: () => _s.tts.speak(idiom.word),
               onTap: () => _openDetail(idiom),
             ),
           ],

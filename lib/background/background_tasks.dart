@@ -1,11 +1,6 @@
 import 'dart:ui';
 
-import 'package:daily_vocab/data/database.dart';
-import 'package:daily_vocab/data/word_repository.dart';
-import 'package:daily_vocab/services/daily_words_service.dart';
-import 'package:daily_vocab/services/notification_service.dart';
-import 'package:daily_vocab/services/progress_service.dart';
-import 'package:daily_vocab/services/widget_service.dart';
+import 'package:daily_vocab/app_services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:workmanager/workmanager.dart';
 
@@ -19,23 +14,20 @@ void callbackDispatcher() {
     WidgetsFlutterBinding.ensureInitialized();
     DartPluginRegistrant.ensureInitialized();
 
-    final db = AppDatabase();
+    AppServices? services;
     try {
-      final progress = ProgressService(db);
-      final repo = WordRepository();
-      final daily = DailyWordsService(repo, progress);
+      services = await AppServices.create();
 
-      final notifications = NotificationService();
-      await notifications.init();
-      await notifications.scheduleUpcoming(daily);
+      // Niveau pas encore choisi : l'écran d'accueil s'occupera de tout.
+      if (await services.settings.getLevelOrNull() == null) return true;
 
-      await WidgetService(daily, progress).refresh();
+      await services.refreshSchedules();
       return true;
     } catch (e, st) {
       debugPrint('Background refresh failed: $e\n$st');
       return false;
     } finally {
-      await db.close();
+      await services?.dispose();
     }
   });
 }
@@ -49,7 +41,7 @@ Future<void> registerBackgroundTasks() async {
   );
 }
 
-/// Pour tester : lance la tâche une fois, tout de suite
+/// Pour tester : lance la tâche une fois, tout de suite.
 Future<void> runBackgroundRefreshOnce() async {
   await Workmanager().registerOneOffTask(
     'daily_refresh_test',

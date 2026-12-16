@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:daily_vocab/data/word_repository.dart';
 import 'package:daily_vocab/models/word.dart';
 import 'package:daily_vocab/services/progress_service.dart';
+import 'package:daily_vocab/services/settings_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class DailyWords {
@@ -56,7 +57,9 @@ class DailyWordsService {
 
   final WordRepository _repo;
   final ProgressService _progress;
-  DailyWordsService(this._repo, this._progress);
+  final SettingsService _settings;
+
+  DailyWordsService(this._repo, this._progress, this._settings);
 
   // Verrou simple : les opérations s'exécutent l'une après l'autre.
   Future<void> _lock = Future.value();
@@ -81,7 +84,8 @@ class DailyWordsService {
     final today = _startOfDay(moment);
     return _synchronized(() async {
       await (await SharedPreferences.getInstance()).reload();
-      final result = await _getOrCreate(today);
+      final level = await _settings.getLevel();
+      final result = await _getOrCreate(today, level);
       await _cleanupPastSets(today);
       await _recordUnlocked(result, moment);
       return result;
@@ -93,14 +97,51 @@ class DailyWordsService {
     final start = _startOfDay(from ?? DateTime.now());
     return _synchronized(() async {
       await (await SharedPreferences.getInstance()).reload();
+      final level = await _settings.getLevel();
       final result = <DailyWords>[];
       for (var i = 0; i < days; i++) {
         result.add(
-          await _getOrCreate(DateTime(start.year, start.month, start.day + i)),
+          await _getOrCreate(
+            DateTime(start.year, start.month, start.day + i),
+            level,
+          ),
         );
       }
       await _cleanupPastSets(start);
       return result;
+    });
+  }
+
+  /// Efface les tirages des jours à venir (après un changement de niveau) et remet
+  /// leurs mots dans la réserve, puisqu'ils n'ont jamais été montrés.
+  /// [includeToday] : efface aussi le tirage d'aujourd'hui (nouvel utilisateur).
+  Future<void> resetUpcoming({bool includeToday = false, DateTime? now}) {
+    final todayKey = _dateKey(_startOfDay(now ?? DateTime.now()));
+    return _synchronized(() async {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.reload();
+
+      final keys = prefs.getKeys().where((k) {
+        if (!k.startsWith(_dailyPrefix)) return false;
+        final cmp = k.substring(_dailyPrefix.length).compareTo(todayKey);
+        return includeToday ? cmp >= 0 : cmp > 0;
+      }).toList();
+
+      final released = <String>{};
+      for (final k in keys) {
+        released.addAll(prefs.getStringList(k) ?? const <String>[]);
+        await prefs.remove(k);
+      }
+
+      for (final seenKey in [_seenWordsKey, _seenIdiomsKey]) {
+        final seen = prefs.getStringList(seenKey);
+        if (seen != null) {
+          await prefs.setStringList(
+            seenKey,
+            seen.where((id) => !released.contains(id)).toList(),
+          );
+        }
+      }
     });
   }
 
@@ -113,7 +154,7 @@ class DailyWordsService {
     await _progress.addUnlocked(unlocked, now: now);
   }
 
-  Future<DailyWords> _getOrCreate(DateTime day) async {
+  Future<DailyWords> _getOrCreate(DateTime day, LearnerLevel level) async {
     final prefs = await SharedPreferences.getInstance();
     final all = await _repo.getAll();
     final byId = {for (final e in all) e.id: e};
@@ -139,6 +180,7 @@ class DailyWordsService {
         wordsNeeded,
         seed,
         _seenWordsKey,
+        level,
       );
       final pickedIdioms = idiomsNeeded == 0
           ? <String>[]
@@ -148,6 +190,7 @@ class DailyWordsService {
               idiomsNeeded,
               seed + 7919,
               _seenIdiomsKey,
+              level,
             );
       ids = [...pickedWords, ...pickedIdioms];
       await prefs.setStringList(key, ids);
@@ -164,13 +207,16 @@ class DailyWordsService {
     );
   }
 
-  /// Tire [needed] entrées non vues ; recommence un cycle quand tout a été vu.
+  /// Tire [needed] entrées non vues, du niveau choisi si possible.
+  /// Si le niveau n'a pas assez d'entrées, on prend dans tous les niveaux.
+  /// Quand toutes les entrées possibles ont été vues, on recommence un cycle.
   Future<List<String>> _pick(
     SharedPreferences prefs,
     List<Word> source,
     int needed,
     int seed,
     String seenKey,
+    LearnerLevel level,
   ) async {
     if (source.length < needed) {
       throw StateError(
@@ -178,12 +224,16 @@ class DailyWordsService {
       );
     }
 
-    var seen = (prefs.getStringList(seenKey) ?? const <String>[]).toSet();
-    var pool = source.where((e) => !seen.contains(e.id)).toList();
+    var candidates = source.where((e) => level.includes(e.level)).toList();
+    if (candidates.length < needed) candidates = source;
+    final candidateIds = candidates.map((e) => e.id).toSet();
+
+    final seen = (prefs.getStringList(seenKey) ?? const <String>[]).toSet();
+    var pool = candidates.where((e) => !seen.contains(e.id)).toList();
 
     if (pool.length < needed) {
-      seen = <String>{};
-      pool = List.of(source);
+      seen.removeAll(candidateIds); // nouveau cycle pour ce niveau uniquement
+      pool = List.of(candidates);
     }
 
     pool.shuffle(Random(seed));

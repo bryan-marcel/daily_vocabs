@@ -1,54 +1,36 @@
 import 'dart:async';
 
+import 'package:daily_vocab/app_services.dart';
 import 'package:daily_vocab/background/background_tasks.dart';
-import 'package:daily_vocab/data/database.dart';
-import 'package:daily_vocab/data/word_repository.dart';
 import 'package:daily_vocab/screen/today_screen.dart';
-import 'package:daily_vocab/services/daily_words_service.dart';
-import 'package:daily_vocab/services/exercise_service.dart';
-import 'package:daily_vocab/services/notification_service.dart';
-import 'package:daily_vocab/services/progress_service.dart';
-import 'package:daily_vocab/services/tts_service.dart';
-import 'package:daily_vocab/services/widget_service.dart';
+import 'package:daily_vocab/screens/level_screen.dart';
 import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  final db = AppDatabase();
-  final progress = ProgressService(db);
-  await progress.migrateFromPrefs();
-  // await progress.debugMakeAllDue(); // ← décommente pour tester les révisions
+  final services = await AppServices.create();
+  // await services.progress.debugMakeAllDue(); // ← décommente pour tester les révisions
 
-  final repo = WordRepository();
-  final dailyService = DailyWordsService(repo, progress);
-  final exerciseService = ExerciseService(repo, progress);
-  final widgetService = WidgetService(dailyService, progress);
-  final notifications = NotificationService();
-  await notifications.init();
+  final hasLevel = await services.settings.getLevelOrNull() != null;
 
-  runApp(
-    VocabApp(
-      dailyService: dailyService,
-      exerciseService: exerciseService,
-      progress: progress,
-      widgetService: widgetService,
-      tts: TtsService(),
-    ),
-  );
+  runApp(VocabApp(services: services, showOnboarding: !hasLevel));
 
   // Après runApp : la demande de permission a besoin de l'écran affiché.
-  unawaited(_setupNotifications(notifications, dailyService));
+  // Sans niveau choisi, c'est l'écran d'accueil qui programmera les notifications.
+  unawaited(_setupNotifications(services, scheduleNow: hasLevel));
   unawaited(_setupBackground());
 }
 
 Future<void> _setupNotifications(
-  NotificationService notifications,
-  DailyWordsService dailyService,
-) async {
+  AppServices services, {
+  required bool scheduleNow,
+}) async {
   try {
-    await notifications.requestPermission();
-    await notifications.scheduleUpcoming(dailyService);
+    await services.notifications.requestPermission();
+    if (scheduleNow) {
+      await services.notifications.scheduleUpcoming(services.daily);
+    }
   } catch (e, st) {
     debugPrint('Notification setup failed: $e\n$st');
   }
@@ -57,25 +39,20 @@ Future<void> _setupNotifications(
 Future<void> _setupBackground() async {
   try {
     await registerBackgroundTasks();
+    // await runBackgroundRefreshOnce(); // ← décommente pour tester la tâche de fond
   } catch (e, st) {
     debugPrint('Background setup failed: $e\n$st');
   }
 }
 
 class VocabApp extends StatelessWidget {
-  final DailyWordsService dailyService;
-  final ExerciseService exerciseService;
-  final ProgressService progress;
-  final WidgetService widgetService;
-  final TtsService tts;
+  final AppServices services;
+  final bool showOnboarding;
 
   const VocabApp({
     super.key,
-    required this.dailyService,
-    required this.exerciseService,
-    required this.progress,
-    required this.widgetService,
-    required this.tts,
+    required this.services,
+    required this.showOnboarding,
   });
 
   @override
@@ -89,13 +66,9 @@ class VocabApp extends StatelessWidget {
         brightness: Brightness.dark,
         useMaterial3: true,
       ),
-      home: TodayScreen(
-        dailyService: dailyService,
-        exerciseService: exerciseService,
-        progress: progress,
-        widgetService: widgetService,
-        tts: tts,
-      ),
+      home: showOnboarding
+          ? LevelScreen(services: services, isOnboarding: true)
+          : TodayScreen(services: services),
     );
   }
 }
