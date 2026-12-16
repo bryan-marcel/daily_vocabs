@@ -1,0 +1,86 @@
+[
+    {
+        "id": "w0001",
+        "type": "word",
+        "word": "resilient",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/rɪˈzɪl.jənt/",
+        "ipaUk": "/rɪˈzɪl.i.ənt/",
+        "definition": "able to recover quickly after something difficult or painful happens",
+        "examples": [
+            "Children are often more resilient than adults think.",
+            "The town proved resilient after the cyclone."
+        ]
+    },
+    {
+        "id": "w0003",
+        "type": "word",
+        "word": "reluctant",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/rɪˈlʌk.tənt/",
+        "ipaUk": "/rɪˈlʌk.tənt/",
+        "definition": "not wanting to do something, and slow to do it",
+        "examples": [
+            "He was reluctant to ask for help.",
+            "Many people are reluctant to change their habits."
+        ]
+    },
+    {
+        "id": "w0004",
+        "type": "word",
+        "word": "thrive",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/θraɪv/",
+        "ipaUk": "/θraɪv/",
+        "definition": "to grow, develop or succeed very well",
+        "examples": [
+            "These plants thrive in hot weather.",
+            "Some people thrive under pressure."
+        ]
+    },
+    {
+        "id": "w0006",
+        "type": "word",
+        "word": "overwhelm",
+        "partOfSpeech": "verb",
+        "level": "B2",
+        "ipaUs": "/ˌoʊ.vɚˈwelm/",
+        "ipaUk": "/ˌəʊ.vəˈwelm/",
+        "definition": "to affect someone so strongly that they cannot think or act normally",
+        "examples": [
+            "The amount of work overwhelmed him.",
+            "Don't let small problems overwhelm you."
+        ]
+    },
+    {
+        "id": "w0011",
+        "type": "word",
+        "word": "genuine",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈdʒen.ju.ɪn/",
+        "ipaUk": "/ˈdʒen.ju.ɪn/",
+        "definition": "real and sincere, not fake or pretended",
+        "examples": [
+            "She showed a genuine interest in our project.",
+            "Is this bag made of genuine leather?"
+        ]
+    },
+    {
+        "id": "w0012",
+        "type": "word",
+        "word": "eager",
+        "partOfSpeech": "adjective",
+        "level": "B2",
+        "ipaUs": "/ˈiː.ɡɚ/",
+        "ipaUk": "/ˈiː.ɡər/",
+        "definition": "wanting very much to do or have something",
+        "examples": [
+            "The kids were eager to open their presents.",
+            "He's eager to learn new skills."
+        ]
+    }
+]

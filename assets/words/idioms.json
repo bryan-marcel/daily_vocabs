@@ -1,0 +1,80 @@
+[
+    {
+        "id": "i0001",
+        "type": "idiom",
+        "word": "break the ice",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to make people feel more relaxed when they meet for the first time, usually by starting a conversation",
+        "examples": [
+            "He told a funny story to break the ice.",
+            "A simple game is a good way to break the ice at a meeting."
+        ],
+        "note": "Very common in social and work situations."
+    },
+    {
+        "id": "i0002",
+        "type": "idiom",
+        "word": "a piece of cake",
+        "partOfSpeech": "idiom",
+        "level": "A2",
+        "definition": "something that is very easy to do",
+        "examples": [
+            "The test was a piece of cake.",
+            "Don't worry, setting up the app is a piece of cake."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0003",
+        "type": "idiom",
+        "word": "hit the books",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "to start studying seriously",
+        "examples": [
+            "I can't go out tonight, I have to hit the books.",
+            "Exams start next week, so it's time to hit the books."
+        ],
+        "note": "Informal, especially American English."
+    },
+    {
+        "id": "i0004",
+        "type": "idiom",
+        "word": "under the weather",
+        "partOfSpeech": "idiom",
+        "level": "B1",
+        "definition": "feeling a little sick or tired",
+        "examples": [
+            "I'm feeling a bit under the weather today.",
+            "She stayed home because she was under the weather."
+        ],
+        "note": "Used for mild illness, not serious health problems."
+    },
+    {
+        "id": "i0005",
+        "type": "idiom",
+        "word": "once in a blue moon",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "very rarely",
+        "examples": [
+            "We only eat at restaurants once in a blue moon.",
+            "He calls me once in a blue moon."
+        ],
+        "note": "Informal."
+    },
+    {
+        "id": "i0006",
+        "type": "idiom",
+        "word": "the ball is in your court",
+        "partOfSpeech": "idiom",
+        "level": "B2",
+        "definition": "it is now your turn to decide or take action",
+        "examples": [
+            "I've made my offer. The ball is in your court now.",
+            "We sent them the contract, so the ball is in their court."
+        ],
+        "note": "You can change the pronoun: 'in my court', 'in their court'."
+    }
+]

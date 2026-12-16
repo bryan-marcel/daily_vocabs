@@ -1,0 +1,16 @@
+[
+    {
+        "id": "w0007",
+        "type": "word",
+        "word": "curious",
+        "partOfSpeech": "adjective",
+        "level": "A2",
+        "ipaUs": "/ˈkjʊr.i.əs/",
+        "ipaUk": "/ˈkjʊə.ri.əs/",
+        "definition": "wanting to know or learn about something",
+        "examples": [
+            "She was curious about how the machine worked.",
+            "Kids are naturally curious."
+        ]
+    }
+]

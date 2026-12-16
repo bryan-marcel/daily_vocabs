@@ -1,0 +1,782 @@
+[
+    {
+        "id": "w0002",
+        "type": "word",
+        "word": "grateful",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈɡreɪt.fəl/",
+        "ipaUk": "/ˈɡreɪt.fəl/",
+        "definition": "feeling or showing thanks to someone",
+        "examples": [
+            "I'm really grateful for your help.",
+            "She was grateful to have a job close to home."
+        ]
+    },
+    {
+        "id": "w0005",
+        "type": "word",
+        "word": "accomplish",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/əˈkɑːm.plɪʃ/",
+        "ipaUk": "/əˈkʌm.plɪʃ/",
+        "definition": "to succeed in doing something, often after a lot of effort",
+        "examples": [
+            "We accomplished everything we planned this week.",
+            "What do you want to accomplish this year?"
+        ]
+    },
+    {
+        "id": "w0008",
+        "type": "word",
+        "word": "postpone",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/poʊstˈpoʊn/",
+        "ipaUk": "/pəʊstˈpəʊn/",
+        "definition": "to move an event or action to a later time",
+        "examples": [
+            "The match was postponed because of the rain.",
+            "Can we postpone the meeting until Friday?"
+        ]
+    },
+    {
+        "id": "w0009",
+        "type": "word",
+        "word": "reliable",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/rɪˈlaɪ.ə.bəl/",
+        "ipaUk": "/rɪˈlaɪ.ə.bəl/",
+        "definition": "able to be trusted to work well or behave as expected",
+        "examples": [
+            "We need a reliable internet connection.",
+            "He's a reliable friend who always keeps his word."
+        ]
+    },
+    {
+        "id": "w0010",
+        "type": "word",
+        "word": "struggle",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˈstrʌɡ.əl/",
+        "ipaUk": "/ˈstrʌɡ.əl/",
+        "definition": "to try very hard to do something that is difficult",
+        "examples": [
+            "Many students struggle with grammar at first.",
+            "I struggled to understand his accent."
+        ]
+    },
+    {
+        "id": "w0013",
+        "type": "word",
+        "word": "achieve",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/əˈtʃiːv/",
+        "ipaUk": "/əˈtʃiːv/",
+        "definition": "to succeed in doing or getting something after working hard",
+        "examples": [
+            "She worked hard to achieve her dreams.",
+            "We achieved a lot this year."
+        ]
+    },
+    {
+        "id": "w0014",
+        "type": "word",
+        "word": "advice",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ədˈvaɪs/",
+        "ipaUk": "/ədˈvaɪs/",
+        "definition": "an opinion someone gives you about what you should do",
+        "examples": [
+            "Can you give me some advice about my CV?",
+            "My teacher's advice really helped me."
+        ],
+        "note": "Uncountable: say 'some advice' or 'a piece of advice', not 'an advice'."
+    },
+    {
+        "id": "w0015",
+        "type": "word",
+        "word": "afford",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/əˈfɔːrd/",
+        "ipaUk": "/əˈfɔːd/",
+        "definition": "to have enough money or time to pay for or do something",
+        "examples": [
+            "I can't afford a new phone right now.",
+            "We can't afford to waste time."
+        ]
+    },
+    {
+        "id": "w0016",
+        "type": "word",
+        "word": "appointment",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/əˈpɔɪnt.mənt/",
+        "ipaUk": "/əˈpɔɪnt.mənt/",
+        "definition": "a meeting arranged for a particular time, often with a doctor or an official",
+        "examples": [
+            "I have a dentist appointment at 3 o'clock.",
+            "Please call to make an appointment."
+        ]
+    },
+    {
+        "id": "w0017",
+        "type": "word",
+        "word": "attitude",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈæt̬.ə.tuːd/",
+        "ipaUk": "/ˈæt.ɪ.tʃuːd/",
+        "definition": "the way you think or feel about something, which shows in how you behave",
+        "examples": [
+            "She has a positive attitude to work.",
+            "His attitude changed after the meeting."
+        ]
+    },
+    {
+        "id": "w0018",
+        "type": "word",
+        "word": "available",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/əˈveɪ.lə.bəl/",
+        "ipaUk": "/əˈveɪ.lə.bəl/",
+        "definition": "ready to be used, bought or contacted",
+        "examples": [
+            "Is this room available tonight?",
+            "The manager is not available right now."
+        ]
+    },
+    {
+        "id": "w0019",
+        "type": "word",
+        "word": "avoid",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/əˈvɔɪd/",
+        "ipaUk": "/əˈvɔɪd/",
+        "definition": "to stay away from someone or something, or to stop something bad from happening",
+        "examples": [
+            "Try to avoid sugary drinks.",
+            "He avoided my question."
+        ]
+    },
+    {
+        "id": "w0020",
+        "type": "word",
+        "word": "aware",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/əˈwer/",
+        "ipaUk": "/əˈweər/",
+        "definition": "knowing that something exists or is happening",
+        "examples": [
+            "Are you aware of the new rules?",
+            "I wasn't aware that the shop was closed."
+        ],
+        "note": "Usually followed by 'of' or 'that'."
+    },
+    {
+        "id": "w0021",
+        "type": "word",
+        "word": "borrow",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˈbɑːr.oʊ/",
+        "ipaUk": "/ˈbɒr.əʊ/",
+        "definition": "to take something from someone and promise to give it back later",
+        "examples": [
+            "Can I borrow your pen?",
+            "She borrowed some money from her brother."
+        ],
+        "note": "You borrow FROM someone; you lend TO someone."
+    },
+    {
+        "id": "w0022",
+        "type": "word",
+        "word": "challenge",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈtʃæl.ɪndʒ/",
+        "ipaUk": "/ˈtʃæl.ɪndʒ/",
+        "definition": "something difficult that tests your ability",
+        "examples": [
+            "Learning a new language is a real challenge.",
+            "The team is ready for the challenge."
+        ]
+    },
+    {
+        "id": "w0023",
+        "type": "word",
+        "word": "comfortable",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈkʌm.fɚ.t̬ə.bəl/",
+        "ipaUk": "/ˈkʌm.fə.tə.bəl/",
+        "definition": "relaxed and pleasant, without pain or worry",
+        "examples": [
+            "These shoes are very comfortable.",
+            "I don't feel comfortable speaking in public."
+        ]
+    },
+    {
+        "id": "w0024",
+        "type": "word",
+        "word": "complain",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/kəmˈpleɪn/",
+        "ipaUk": "/kəmˈpleɪn/",
+        "definition": "to say that you are unhappy or not satisfied with something",
+        "examples": [
+            "He always complains about the weather.",
+            "Customers complained that the food was cold."
+        ]
+    },
+    {
+        "id": "w0025",
+        "type": "word",
+        "word": "confident",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈkɑːn.fə.dənt/",
+        "ipaUk": "/ˈkɒn.fɪ.dənt/",
+        "definition": "sure about yourself and your abilities",
+        "examples": [
+            "She felt confident before the interview.",
+            "I'm confident that we will win."
+        ]
+    },
+    {
+        "id": "w0026",
+        "type": "word",
+        "word": "convince",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/kənˈvɪns/",
+        "ipaUk": "/kənˈvɪns/",
+        "definition": "to make someone believe that something is true",
+        "examples": [
+            "She convinced me that the plan would work.",
+            "I couldn't convince him to come with us."
+        ]
+    },
+    {
+        "id": "w0027",
+        "type": "word",
+        "word": "deadline",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈded.laɪn/",
+        "ipaUk": "/ˈded.laɪn/",
+        "definition": "the time or date by which something must be finished",
+        "examples": [
+            "The deadline for the project is Friday.",
+            "I missed the deadline by one day."
+        ]
+    },
+    {
+        "id": "w0028",
+        "type": "word",
+        "word": "deny",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/dɪˈnaɪ/",
+        "ipaUk": "/dɪˈnaɪ/",
+        "definition": "to say that something is not true",
+        "examples": [
+            "He didn't deny that he was late.",
+            "There's no point trying to deny it."
+        ]
+    },
+    {
+        "id": "w0029",
+        "type": "word",
+        "word": "disappointed",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˌdɪs.əˈpɔɪn.t̬ɪd/",
+        "ipaUk": "/ˌdɪs.əˈpɔɪn.tɪd/",
+        "definition": "unhappy because something was not as good as you hoped",
+        "examples": [
+            "I was disappointed with my exam results.",
+            "She looked disappointed when she heard the news."
+        ]
+    },
+    {
+        "id": "w0030",
+        "type": "word",
+        "word": "effort",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈef.ɚt/",
+        "ipaUk": "/ˈef.ət/",
+        "definition": "the energy you use to do something",
+        "examples": [
+            "Thanks for all your effort.",
+            "Learning English takes time and effort."
+        ]
+    },
+    {
+        "id": "w0031",
+        "type": "word",
+        "word": "encourage",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪnˈkɝː.ɪdʒ/",
+        "ipaUk": "/ɪnˈkʌr.ɪdʒ/",
+        "definition": "to give someone support and confidence to do something",
+        "examples": [
+            "My parents always encourage me to try new things.",
+            "The teacher encouraged us to ask questions."
+        ]
+    },
+    {
+        "id": "w0032",
+        "type": "word",
+        "word": "environment",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ɪnˈvaɪ.rən.mənt/",
+        "ipaUk": "/ɪnˈvaɪə.rən.mənt/",
+        "definition": "the natural world, including the air, water and land",
+        "examples": [
+            "We need to protect the environment.",
+            "Plastic is bad for the environment."
+        ]
+    },
+    {
+        "id": "w0033",
+        "type": "word",
+        "word": "expect",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪkˈspekt/",
+        "ipaUk": "/ɪkˈspekt/",
+        "definition": "to think that something will probably happen",
+        "examples": [
+            "I expect it will rain tomorrow.",
+            "We didn't expect so many people to come."
+        ]
+    },
+    {
+        "id": "w0034",
+        "type": "word",
+        "word": "experience",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ɪkˈspɪr.i.əns/",
+        "ipaUk": "/ɪkˈspɪə.ri.əns/",
+        "definition": "knowledge or skill you get from doing something for a period of time",
+        "examples": [
+            "Do you have any experience in sales?",
+            "Living abroad was a great experience."
+        ]
+    },
+    {
+        "id": "w0035",
+        "type": "word",
+        "word": "familiar",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/fəˈmɪl.jɚ/",
+        "ipaUk": "/fəˈmɪl.i.ər/",
+        "definition": "known to you because you have seen or heard it before",
+        "examples": [
+            "Her face looks familiar.",
+            "Are you familiar with this software?"
+        ]
+    },
+    {
+        "id": "w0036",
+        "type": "word",
+        "word": "generous",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈdʒen.ɚ.əs/",
+        "ipaUk": "/ˈdʒen.ər.əs/",
+        "definition": "happy to give money, time or help to other people",
+        "examples": [
+            "It was very generous of you to help.",
+            "My uncle is a generous man."
+        ]
+    },
+    {
+        "id": "w0037",
+        "type": "word",
+        "word": "goal",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ɡoʊl/",
+        "ipaUk": "/ɡəʊl/",
+        "definition": "something you want to achieve in the future",
+        "examples": [
+            "My goal is to speak English fluently.",
+            "Write down your goals for this year."
+        ]
+    },
+    {
+        "id": "w0038",
+        "type": "word",
+        "word": "habit",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈhæb.ɪt/",
+        "ipaUk": "/ˈhæb.ɪt/",
+        "definition": "something you do often and regularly, sometimes without thinking",
+        "examples": [
+            "Reading every day is a good habit.",
+            "Smoking is a hard habit to break."
+        ]
+    },
+    {
+        "id": "w0039",
+        "type": "word",
+        "word": "honest",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈɑː.nɪst/",
+        "ipaUk": "/ˈɒn.ɪst/",
+        "definition": "telling the truth and not cheating or stealing",
+        "examples": [
+            "To be honest, I didn't like the movie.",
+            "She's an honest person."
+        ],
+        "note": "The 'h' is silent."
+    },
+    {
+        "id": "w0040",
+        "type": "word",
+        "word": "improve",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪmˈpruːv/",
+        "ipaUk": "/ɪmˈpruːv/",
+        "definition": "to become better, or to make something better",
+        "examples": [
+            "I want to improve my English.",
+            "His health has improved a lot."
+        ]
+    },
+    {
+        "id": "w0041",
+        "type": "word",
+        "word": "increase",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ɪnˈkriːs/",
+        "ipaUk": "/ɪnˈkriːs/",
+        "definition": "to become larger in amount or number, or to make something larger",
+        "examples": [
+            "Prices increase every year.",
+            "The company increased salaries by 5%."
+        ],
+        "note": "As a noun the stress moves to the start: an INcrease /ˈɪn.kriːs/."
+    },
+    {
+        "id": "w0042",
+        "type": "word",
+        "word": "influence",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˈɪn.flu.əns/",
+        "ipaUk": "/ˈɪn.flu.əns/",
+        "definition": "the power to change how someone thinks or behaves",
+        "examples": [
+            "Parents have a strong influence on their children.",
+            "Social media has a big influence on young people."
+        ]
+    },
+    {
+        "id": "w0043",
+        "type": "word",
+        "word": "lonely",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈloʊn.li/",
+        "ipaUk": "/ˈləʊn.li/",
+        "definition": "unhappy because you are alone or have no friends to talk to",
+        "examples": [
+            "She felt lonely in the new city.",
+            "Living far from family can be lonely."
+        ],
+        "note": "'Alone' only means without other people; 'lonely' means you feel sad about it."
+    },
+    {
+        "id": "w0044",
+        "type": "word",
+        "word": "manage",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˈmæn.ɪdʒ/",
+        "ipaUk": "/ˈmæn.ɪdʒ/",
+        "definition": "to succeed in doing something difficult",
+        "examples": [
+            "Did you manage to finish the report?",
+            "We managed to catch the last bus."
+        ]
+    },
+    {
+        "id": "w0045",
+        "type": "word",
+        "word": "mention",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˈmen.ʃən/",
+        "ipaUk": "/ˈmen.ʃən/",
+        "definition": "to talk about something briefly",
+        "examples": [
+            "Did he mention the meeting?",
+            "She mentioned that she was moving to Paris."
+        ]
+    },
+    {
+        "id": "w0046",
+        "type": "word",
+        "word": "opportunity",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/ˌɑː.pɚˈtuː.nə.t̬i/",
+        "ipaUk": "/ˌɒp.əˈtʃuː.nə.ti/",
+        "definition": "a chance to do something good or useful",
+        "examples": [
+            "This job is a great opportunity for me.",
+            "Don't miss this opportunity to learn."
+        ]
+    },
+    {
+        "id": "w0047",
+        "type": "word",
+        "word": "patient",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈpeɪ.ʃənt/",
+        "ipaUk": "/ˈpeɪ.ʃənt/",
+        "definition": "able to wait calmly without getting angry",
+        "examples": [
+            "Be patient, the bus will come soon.",
+            "Teachers need to be patient with their students."
+        ],
+        "note": "As a noun, a patient is a person who is receiving medical care."
+    },
+    {
+        "id": "w0048",
+        "type": "word",
+        "word": "persuade",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/pɚˈsweɪd/",
+        "ipaUk": "/pəˈsweɪd/",
+        "definition": "to make someone agree to do something by giving good reasons",
+        "examples": [
+            "I persuaded my friend to join the gym.",
+            "Can you persuade her to stay?"
+        ]
+    },
+    {
+        "id": "w0049",
+        "type": "word",
+        "word": "prefer",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/prɪˈfɝː/",
+        "ipaUk": "/prɪˈfɜːr/",
+        "definition": "to like one thing more than another",
+        "examples": [
+            "I prefer tea to coffee.",
+            "Would you prefer to stay home?"
+        ],
+        "note": "Use 'prefer A to B': I prefer walking to driving."
+    },
+    {
+        "id": "w0050",
+        "type": "word",
+        "word": "pretend",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/prɪˈtend/",
+        "ipaUk": "/prɪˈtend/",
+        "definition": "to act as if something is true when it is not",
+        "examples": [
+            "He pretended to be asleep.",
+            "Stop pretending you don't know!"
+        ]
+    },
+    {
+        "id": "w0051",
+        "type": "word",
+        "word": "prevent",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/prɪˈvent/",
+        "ipaUk": "/prɪˈvent/",
+        "definition": "to stop something from happening",
+        "examples": [
+            "Washing your hands helps prevent illness.",
+            "The rain prevented us from going out."
+        ]
+    },
+    {
+        "id": "w0052",
+        "type": "word",
+        "word": "proud",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/praʊd/",
+        "ipaUk": "/praʊd/",
+        "definition": "pleased about something you or someone close to you has done",
+        "examples": [
+            "I'm proud of you!",
+            "She was proud to represent her country."
+        ]
+    },
+    {
+        "id": "w0053",
+        "type": "word",
+        "word": "recommend",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/ˌrek.əˈmend/",
+        "ipaUk": "/ˌrek.əˈmend/",
+        "definition": "to say that someone or something is good and that others should try it",
+        "examples": [
+            "Can you recommend a good restaurant?",
+            "I recommend this book to everyone."
+        ]
+    },
+    {
+        "id": "w0054",
+        "type": "word",
+        "word": "refuse",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/rɪˈfjuːz/",
+        "ipaUk": "/rɪˈfjuːz/",
+        "definition": "to say that you will not do or accept something",
+        "examples": [
+            "She refused to answer the question.",
+            "He refused my offer."
+        ]
+    },
+    {
+        "id": "w0055",
+        "type": "word",
+        "word": "regret",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/rɪˈɡret/",
+        "ipaUk": "/rɪˈɡret/",
+        "definition": "to feel sorry about something you did or did not do",
+        "examples": [
+            "I regret not studying harder.",
+            "You won't regret it!"
+        ]
+    },
+    {
+        "id": "w0056",
+        "type": "word",
+        "word": "remind",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/rɪˈmaɪnd/",
+        "ipaUk": "/rɪˈmaɪnd/",
+        "definition": "to help someone remember something",
+        "examples": [
+            "Please remind me to call my mother.",
+            "This song reminds me of my childhood."
+        ]
+    },
+    {
+        "id": "w0057",
+        "type": "word",
+        "word": "responsible",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/rɪˈspɑːn.sə.bəl/",
+        "ipaUk": "/rɪˈspɒn.sə.bəl/",
+        "definition": "having the duty to take care of something or someone",
+        "examples": [
+            "Who is responsible for this project?",
+            "Parents are responsible for their children's safety."
+        ]
+    },
+    {
+        "id": "w0058",
+        "type": "word",
+        "word": "rely",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/rɪˈlaɪ/",
+        "ipaUk": "/rɪˈlaɪ/",
+        "definition": "to need or trust someone or something to help you",
+        "examples": [
+            "You can always rely on me.",
+            "Many families rely on farming."
+        ],
+        "note": "Always used with 'on': rely on someone."
+    },
+    {
+        "id": "w0059",
+        "type": "word",
+        "word": "skill",
+        "partOfSpeech": "noun",
+        "level": "B1",
+        "ipaUs": "/skɪl/",
+        "ipaUk": "/skɪl/",
+        "definition": "the ability to do something well, usually after training or practice",
+        "examples": [
+            "Communication is an important skill.",
+            "She has great cooking skills."
+        ]
+    },
+    {
+        "id": "w0060",
+        "type": "word",
+        "word": "suggest",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/səˈdʒest/",
+        "ipaUk": "/səˈdʒest/",
+        "definition": "to give an idea for someone to think about",
+        "examples": [
+            "I suggest we leave early.",
+            "My friend suggested a good hotel."
+        ],
+        "note": "Say 'suggest doing' or 'suggest that…', not 'suggest to do'."
+    },
+    {
+        "id": "w0061",
+        "type": "word",
+        "word": "support",
+        "partOfSpeech": "verb",
+        "level": "B1",
+        "ipaUs": "/səˈpɔːrt/",
+        "ipaUk": "/səˈpɔːt/",
+        "definition": "to help someone, especially when they are having a difficult time",
+        "examples": [
+            "My family always supports me.",
+            "We support each other at work."
+        ]
+    },
+    {
+        "id": "w0062",
+        "type": "word",
+        "word": "worried",
+        "partOfSpeech": "adjective",
+        "level": "B1",
+        "ipaUs": "/ˈwɝː.id/",
+        "ipaUk": "/ˈwʌr.id/",
+        "definition": "unhappy because you keep thinking about problems or bad things that might happen",
+        "examples": [
+            "I'm worried about my exam.",
+            "Don't look so worried!"
+        ]
+    }
+]
