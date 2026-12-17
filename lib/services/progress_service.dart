@@ -1,4 +1,5 @@
 import 'package:daily_vocab/data/database.dart';
+import 'package:daily_vocab/services/streak_service.dart';
 import 'package:drift/drift.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -8,7 +9,9 @@ class ProgressService {
   static const int maxBox = 5;
 
   final AppDatabase _db;
-  ProgressService(this._db);
+  final StreakService? _streak;
+
+  ProgressService(this._db, {this._streak});
 
   static DateTime _startOfDay(DateTime d) => DateTime(d.year, d.month, d.day);
   static DateTime _addDays(DateTime day, int days) =>
@@ -30,6 +33,7 @@ class ProgressService {
           ),
       ], mode: InsertMode.insertOrIgnore);
     });
+    await _streak?.markActive(now: moment);
   }
 
   Future<List<String>> learnedIdsNewestFirst() async {
@@ -130,6 +134,7 @@ class ProgressService {
         ),
       );
     });
+    await _streak?.markActive(now: moment);
   }
 
   /// Reprend l'ancienne liste "leaned_ids" de shared_preferences (étape 3), une seule fois.

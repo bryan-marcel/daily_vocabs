@@ -20,6 +20,13 @@ class VocabWidgetProvider : HomeWidgetProvider() {
             val views = RemoteViews(context.packageName, R.layout.vocab_widget)
             views.setTextViewText(R.id.widget_title, content.title)
 
+            if (content.streak > 0) {
+                views.setViewVisibility(R.id.widget_streak, View.VISIBLE)
+                views.setTextViewText(R.id.widget_streak_count, content.streak.toString())
+            } else {
+                views.setViewVisibility(R.id.widget_streak, View.GONE)
+            }
+
             if (content.words.isEmpty()) {
                 views.setViewVisibility(R.id.widget_words, View.GONE)
                 views.setViewVisibility(R.id.widget_message, View.VISIBLE)
@@ -64,6 +71,7 @@ class VocabWidgetProvider : HomeWidgetProvider() {
         val idiom: String? = null,
         val message: String = "",
         val footer: String = "",
+        val streak: Int = 0,
     )
 
     private fun buildContent(payload: String?): Content {
@@ -74,11 +82,18 @@ class VocabWidgetProvider : HomeWidgetProvider() {
         try {
             val json = JSONObject(payload)
             val now = Calendar.getInstance()
-            val todayKey = String.format(Locale.US, "%04d-%02d-%02d", now.get(Calendar.YEAR), now.get(Calendar.MONTH) + 1, now.get(Calendar.DAY_OF_MONTH))
+            val todayKey = dateKey(now)
+            val yesterdayKey = dateKey(Calendar.getInstance().apply { add(Calendar.DAY_OF_YEAR, -1) })
             val minuteOfDay = now.get(Calendar.HOUR_OF_DAY) * 60 + now.get(Calendar.MINUTE)
 
+            // Série : affichée seulement si le dernier jour actif est aujourd'hui ou hier.
+            val streak = json.optInt("streak", 0)
+            val streakLastDay = json.optString("streakLastDay", "")
+            val streakAlive = streak > 0 && (streakLastDay == todayKey || streakLastDay == yesterdayKey)
+            val streakValue = if (streakAlive) streak else 0
+
             val today = findDay(json, todayKey)
-                ?: return Content(title = "Daily Vocab", message = "Open the app to get new words")
+                ?: return Content(title = "Daily Vocab", message = "Open the app to get new words", streak = streakValue)
 
             val morningMin = today.getInt("morningMin")
             val afternoonMin = today.getInt("afternoonMin")
@@ -87,13 +102,13 @@ class VocabWidgetProvider : HomeWidgetProvider() {
             val reviewFooter = if (reviewsDue > 0) "$reviewsDue ${if (reviewsDue == 1) "word" else "words"} to review" else ""
 
             if (minuteOfDay >= afternoonMin) {
-                return batchContent("Afternoon words", today.getJSONObject("afternoon"), reviewFooter)
+                return batchContent("Afternoon words", today.getJSONObject("afternoon"), reviewFooter).copy(streak = streakValue)
             }
             if (minuteOfDay >= morningMin) {
                 val footer = if (reviewFooter.isNotEmpty()) reviewFooter else "Next words at ${formatTime(afternoonMin)}"
-                return batchContent("Morning words", today.getJSONObject("morning"), footer)
+                return batchContent("Morning words", today.getJSONObject("morning"), footer).copy(streak = streakValue)
             }
-            return Content(title = "Good morning!", message = "New words at ${formatTime(morningMin)}", footer = reviewFooter)
+            return Content(title = "Good morning!", message = "New words at ${formatTime(morningMin)}", footer = reviewFooter, streak = streakValue)
         } catch (e: Exception) {
             return Content(title = "Daily Vocab", message = "Open the app to refresh")
         }
@@ -123,4 +138,7 @@ class VocabWidgetProvider : HomeWidgetProvider() {
     }
 
     private fun formatTime(minutes: Int): String = String.format(Locale.US, "%02d:%02d", minutes / 60, minutes % 60)
+
+    private fun dateKey(c: Calendar): String =
+        String.format(Locale.US, "%04d-%02d-%02d", c.get(Calendar.YEAR), c.get(Calendar.MONTH) + 1, c.get(Calendar.DAY_OF_MONTH))
 }

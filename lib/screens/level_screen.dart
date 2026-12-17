@@ -91,7 +91,7 @@ class _LevelScreenState extends State<LevelScreen> {
                   if (widget.isOnboarding) ...[
                     const SizedBox(height: 24),
                     Text(
-                      'Welcome! 👋',
+                      'Welcome!',
                       style: theme.textTheme.headlineMedium?.copyWith(
                         fontWeight: FontWeight.bold,
                       ),

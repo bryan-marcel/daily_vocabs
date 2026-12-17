@@ -1,18 +1,20 @@
-import 'data/database.dart';
-import 'data/word_repository.dart';
-import 'services/daily_words_service.dart';
-import 'services/exercise_service.dart';
-import 'services/notification_service.dart';
-import 'services/progress_service.dart';
-import 'services/settings_service.dart';
-import 'services/tts_service.dart';
-import 'services/widget_service.dart';
+import 'package:daily_vocab/data/database.dart';
+import 'package:daily_vocab/data/word_repository.dart';
+import 'package:daily_vocab/services/daily_words_service.dart';
+import 'package:daily_vocab/services/exercise_service.dart';
+import 'package:daily_vocab/services/notification_service.dart';
+import 'package:daily_vocab/services/progress_service.dart';
+import 'package:daily_vocab/services/settings_service.dart';
+import 'package:daily_vocab/services/streak_service.dart';
+import 'package:daily_vocab/services/tts_service.dart';
+import 'package:daily_vocab/services/widget_service.dart';
 
 /// Regroupe tous les services de l'app (utilisé par l'UI et par la tâche de fond).
 class AppServices {
   final AppDatabase db;
   final WordRepository repo;
   final SettingsService settings;
+  final StreakService streak;
   final ProgressService progress;
   final DailyWordsService daily;
   final ExerciseService exercises;
@@ -27,6 +29,7 @@ class AppServices {
     required this.db,
     required this.repo,
     required this.settings,
+    required this.streak,
     required this.progress,
     required this.daily,
     required this.exercises,
@@ -38,7 +41,8 @@ class AppServices {
     final db = AppDatabase();
     final repo = WordRepository();
     final settings = SettingsService();
-    final progress = ProgressService(db);
+    final streak = StreakService();
+    final progress = ProgressService(db, streak: streak);
     await progress.migrateFromPrefs();
 
     final daily = DailyWordsService(repo, progress, settings);
@@ -49,11 +53,12 @@ class AppServices {
       db: db,
       repo: repo,
       settings: settings,
+      streak: streak,
       progress: progress,
       daily: daily,
       exercises: ExerciseService(repo, progress),
       notifications: notifications,
-      widgetService: WidgetService(daily, progress),
+      widgetService: WidgetService(daily, progress, streak),
     );
   }
 
@@ -76,7 +81,7 @@ class AppServices {
     await refreshSchedules();
   }
 
-  /// Enregistre les nouvelles heures, puis reprogramme notifications + widget
+  /// Enregistre les nouvelles heures, puis reprogramme notifications + widget.
   Future<void> applyScheduleChange(DailySchedule schedule) async {
     await settings.setSchedule(schedule);
     await refreshSchedules();

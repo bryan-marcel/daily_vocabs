@@ -69,7 +69,7 @@ class NotificationService {
       await _scheduleBatch(
         id++,
         day.morningUnlockAt,
-        '☀️ Your morning words',
+        'Your morning words',
         day.morning,
         day.morningIdiom,
         now,
@@ -77,7 +77,7 @@ class NotificationService {
       await _scheduleBatch(
         id++,
         day.afternoonUnlockAt,
-        '🌤️ Your afternoon words',
+        'Your afternoon words',
         day.afternoon,
         day.afternoonIdiom,
         now,
@@ -113,7 +113,7 @@ class NotificationService {
     const body = 'resilient · thrive · eager\nIdiom: "break the ice"';
     await _plugin.show(
       id: 9999,
-      title: '☀️ Your morning words',
+      title: 'Your morning words',
       body: body,
       notificationDetails: _details(body),
     );

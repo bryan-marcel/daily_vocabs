@@ -3,10 +3,12 @@ import 'dart:convert';
 import 'package:daily_vocab/models/word.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
+import 'package:daily_vocab/services/streak_service.dart';
 import 'package:home_widget/home_widget.dart';
 import 'package:flutter/foundation.dart';
 
 /// Prépare les données du widget Android : les tirages des prochains jours + le nombre de révisions.
+/// Le nombre de révision et la série de jours.
 /// Le code Kotlin choisit lui-même la vague à afficher selon l'heure.
 class WidgetService {
   static const String androidProvider = 'VocabWidgetProvider';
@@ -15,18 +17,22 @@ class WidgetService {
 
   final DailyWordsService _daily;
   final ProgressService _progress;
+  final StreakService _streak;
 
-  WidgetService(this._daily, this._progress);
+  WidgetService(this._daily, this._progress, this._streak);
 
   Future<void> refresh() async {
     try {
       final now = DateTime.now();
       final days = await _daily.getUpcoming(daysAhead, from: now);
       final due = await _progress.dueIds(now: now);
+      final streak = await _streak.get(now: now);
 
       final payload = {
         'reviewsDate': _dateKey(now),
         'reviewsDue': due.length,
+        'streak': streak.current,
+        'streakLastDay': streak.lastActiveDay ?? '',
         'days': [for (final d in days) _day(d)],
       };
 

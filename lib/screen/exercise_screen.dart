@@ -149,9 +149,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
           child: Padding(
             padding: const EdgeInsets.all(24),
             child: Text(
-              _isReview
-                  ? 'Nothing to review right now. 🎉\nCome back tomorrow!'
-                  : 'No words unlocked yet.\nCome back when your first words are available!',
+              _isReview ? 'Nothing to review right now.\nCome back tomorrow!' : 'No words unlocked yet.\nCome back when your first words are available!',
               textAlign: TextAlign.center,
             ),
           ),
@@ -368,7 +366,7 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
     final total = _results.length;
     final ratio = total == 0 ? 0.0 : score / total;
     final message = ratio == 1
-        ? 'Perfect! 🎉'
+        ? 'Perfect!'
         : ratio >= 0.7
         ? 'Great job!'
         : ratio >= 0.4

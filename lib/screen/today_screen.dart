@@ -8,6 +8,7 @@ import 'package:daily_vocab/screens/settings_screen.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/settings_service.dart';
+import 'package:daily_vocab/services/streak_service.dart';
 import 'package:daily_vocab/widgets/word_card.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -28,6 +29,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
   int _masteredCount = 0;
   Object? _error;
   Timer? _ticker;
+  StreakInfo? _streak;
 
   AppServices get _s => widget.services;
 
@@ -53,25 +55,53 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
 
   Future<void> _load() async {
     try {
+      final before = await _s.streak.get();
       final today = await _s.daily
           .getToday(); // enregistre aussi les mots débloqués
+      final streak = await _s.streak.get();
       final level = await _s.settings.getLevel();
       final due = await _s.progress.dueIds();
       final boxes = await _s.progress.countByBox();
       if (!mounted) return;
+
+      final previous = _streak?.current ?? before.current;
       setState(() {
         _today = today;
+        _streak = streak;
         _level = level;
         _dueCount = due.length;
         _learnedCount = boxes.values.fold(0, (a, b) => a + b);
         _masteredCount = boxes[ProgressService.maxBox] ?? 0;
         _error = null;
       });
+
+      if (streak.current > previous) _showStreakMessage(streak.current);
       _s.widgetService.refresh(); // sans await : ne bloque pas l'écran
     } catch (e) {
       if (!mounted) return;
       setState(() => _error = e);
     }
+  }
+
+  void _showStreakMessage(int days) {
+    final text = switch (days) {
+      1 => 'Day 1! Come back tomorrow to build your streak.',
+      7 => '7-day streak! One full week, well done!',
+      30 => '30-day streak! A whole month of English!',
+      100 => '100-day streak! Incredible!',
+      _ => '$days-day streak! Keep it up.',
+    };
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Row(
+          children: [
+            Icon(Icons.whatshot, color: Colors.orange.shade300),
+            const SizedBox(width: 12),
+            Expanded(child: Text(text)),
+          ],
+        ),
+      ),
+    );
   }
 
   void _onTick() {
@@ -170,7 +200,17 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
           96,
         ), // place pour le bouton Practice
         children: [
-          Text(_formatDate(today.date), style: theme.textTheme.titleMedium),
+          Row(
+            children: [
+              Expanded(
+                child: Text(
+                  _formatDate(today.date),
+                  style: theme.textTheme.titleMedium,
+                ),
+              ),
+              if (_streak != null) _StreakChip(streak: _streak!),
+            ],
+          ),
           const SizedBox(height: 4),
           Text(
             '${_level.label}  ·  Learned: $_learnedCount  ·  Mastered: $_masteredCount',
@@ -384,6 +424,58 @@ class _LockedCard extends StatelessWidget {
         leading: const Icon(Icons.lock_outline),
         title: Text('$label at $time'),
         subtitle: Text(countdown),
+      ),
+    );
+  }
+}
+
+class _StreakChip extends StatelessWidget {
+  final StreakInfo streak;
+
+  const _StreakChip({required this.streak});
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final active = streak.activeToday;
+
+    return Tooltip(
+      message: active
+          ? 'Current streak: ${streak.current} days  ·  Best: ${streak.best}'
+          : 'Learn something today to keep your streak!  ·  Best: ${streak.best}',
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+        decoration: BoxDecoration(
+          color: active
+              ? Colors.orange.shade100
+              : scheme.surfaceContainerHighest,
+          borderRadius: BorderRadius.circular(20),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Opacity(
+              opacity: active ? 1 : 0.4,
+              child: Icon(
+                Icons.whatshot,
+                size: 18,
+                color: active
+                    ? Colors.orange.shade800
+                    : scheme.onSurfaceVariant,
+              ),
+            ),
+            const SizedBox(width: 4),
+            Text(
+              '${streak.current}',
+              style: TextStyle(
+                fontWeight: FontWeight.bold,
+                color: active
+                    ? Colors.orange.shade900
+                    : scheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
