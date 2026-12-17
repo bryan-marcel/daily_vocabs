@@ -71,10 +71,30 @@ class DailySchedule {
       '${(minutes ~/ 60).toString().padLeft(2, '0')}:${(minutes % 60).toString().padLeft(2, '0')}';
 }
 
+/// Rappel du soir, envoyé seulement si l'utilisateur n'a rien fait de la journée.
+class ReminderSettings {
+  final bool enabled;
+  final int minutes;
+
+  const ReminderSettings({required this.enabled, required this.minutes});
+
+  static const ReminderSettings defaults = ReminderSettings(
+    enabled: true,
+    minutes: 20 * 60,
+  );
+
+  ReminderSettings copyWith({bool? enabled, int? minutes}) => ReminderSettings(
+    enabled: enabled ?? this.enabled,
+    minutes: minutes ?? this.minutes,
+  );
+}
+
 class SettingsService {
   static const String _levelKey = 'learner_level';
   static const String _morningKey = 'schedule_morning_minutes';
   static const String _afternoonKey = 'schedule_afternoon_minutes';
+  static const String _reminderEnabledKey = 'reminder_enabled';
+  static const String _reminderMinutesKey = 'reminder_minutes';
 
   static const LearnerLevel defaultLevel = LearnerLevel.intermediate;
 
@@ -111,5 +131,26 @@ class SettingsService {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setInt(_morningKey, schedule.morningMinutes);
     await prefs.setInt(_afternoonKey, schedule.afternoonMinutes);
+  }
+
+  // ------------- Rappel du soir -----------
+  Future<ReminderSettings> getReminder() async {
+    final prefs = await SharedPreferences.getInstance();
+    final minutes =
+        prefs.getInt(_reminderMinutesKey) ?? ReminderSettings.defaults.minutes;
+    return ReminderSettings(
+      enabled:
+          prefs.getBool(_reminderEnabledKey) ??
+          ReminderSettings.defaults.enabled,
+      minutes: (minutes >= 0 && minutes < 24 * 60)
+          ? minutes
+          : ReminderSettings.defaults.minutes,
+    );
+  }
+
+  Future<void> setReminder(ReminderSettings reminder) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool(_reminderEnabledKey, reminder.enabled);
+    await prefs.setInt(_reminderMinutesKey, reminder.minutes);
   }
 }

@@ -76,6 +76,11 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
       });
 
       if (streak.current > previous) _showStreakMessage(streak.current);
+      if (streak.activeToday) {
+        _s.notifications.cancelReminderFor(
+          DateTime.now(),
+        ); // journée validée : pas de rappel ce soir
+      }
       _s.widgetService.refresh(); // sans await : ne bloque pas l'écran
     } catch (e) {
       if (!mounted) return;

@@ -46,7 +46,10 @@ class AppServices {
     await progress.migrateFromPrefs();
 
     final daily = DailyWordsService(repo, progress, settings);
-    final notifications = NotificationService();
+    final notifications = NotificationService(
+      settings: settings,
+      streak: streak,
+    );
     await notifications.init();
 
     return AppServices._(
@@ -85,6 +88,12 @@ class AppServices {
   Future<void> applyScheduleChange(DailySchedule schedule) async {
     await settings.setSchedule(schedule);
     await refreshSchedules();
+  }
+
+  /// Enregistre le rappel du soir, puis reprogramme les notifications.
+  Future<void> applyReminderChange(ReminderSettings reminder) async {
+    await settings.setReminder(reminder);
+    await notifications.scheduleUpcoming(daily);
   }
 
   Future<void> dispose() => db.close();

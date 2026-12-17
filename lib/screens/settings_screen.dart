@@ -15,6 +15,7 @@ class SettingsScreen extends StatefulWidget {
 class _SettingsScreenState extends State<SettingsScreen> {
   LearnerLevel? _level;
   DailySchedule? _schedule;
+  ReminderSettings? _reminder;
   bool _saving = false;
 
   @override
@@ -26,12 +27,37 @@ class _SettingsScreenState extends State<SettingsScreen> {
   Future<void> _load() async {
     final level = await widget.services.settings.getLevel();
     final schedule = await widget.services.settings.getSchedule();
+    final reminder = await widget.services.settings.getReminder();
     if (!mounted) return;
     setState(() {
       _level = level;
       _schedule = schedule;
+      _reminder = reminder;
     });
   }
+
+  void _snack(String message) {
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(message)));
+  }
+
+  Future<int?> _showTime(int currentMinutes, String helpText) async {
+    final picked = await showTimePicker(
+      context: context,
+      initialTime: TimeOfDay(
+        hour: currentMinutes ~/ 60,
+        minute: currentMinutes % 60,
+      ),
+      helpText: helpText,
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(alwaysUse24HourFormat: true),
+        child: child!,
+      ),
+    );
+    return picked == null ? null : picked.hour * 60 + picked.minute;
+  }
+
+  // ---------- Niveau ----------
 
   Future<void> _openLevel() async {
     await Navigator.of(context).push(
@@ -40,37 +66,34 @@ class _SettingsScreenState extends State<SettingsScreen> {
     _load();
   }
 
-  Future<void> _pickTime({required bool morning}) async {
+  // ---------- Heures des mots ----------
+
+  Future<void> _pickWordsTime({required bool morning}) async {
     final schedule = _schedule;
-    if (schedule == null || _saving) return;
+    final reminder = _reminder;
+    if (schedule == null || reminder == null || _saving) return;
 
     final current = morning
         ? schedule.morningMinutes
         : schedule.afternoonMinutes;
-    final picked = await showTimePicker(
-      context: context,
-      initialTime: TimeOfDay(hour: current ~/ 60, minute: current % 60),
-      helpText: morning ? 'Morning words' : 'Afternoon words',
-      builder: (context, child) => MediaQuery(
-        data: MediaQuery.of(context).copyWith(alwaysUse24HourFormat: true),
-        child: child!,
-      ),
+    final minutes = await _showTime(
+      current,
+      morning ? 'Morning words' : 'Afternoon words',
     );
-    if (picked == null || !mounted) return;
+    if (minutes == null || !mounted) return;
 
-    final minutes = picked.hour * 60 + picked.minute;
     final updated = morning
         ? schedule.copyWith(morningMinutes: minutes)
         : schedule.copyWith(afternoonMinutes: minutes);
-
     if (updated.sameAs(schedule)) return;
+
     if (!updated.isValid) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text(
-            'Afternoon words must come at least 1 hour after morning words',
-          ),
-        ),
+      _snack('Afternoon words must come at least 1 hour after morning words.');
+      return;
+    }
+    if (reminder.enabled && updated.afternoonMinutes >= reminder.minutes) {
+      _snack(
+        'Afternoon words must come before your evening reminder (${DailySchedule.format(reminder.minutes)}).',
       );
       return;
     }
@@ -79,27 +102,78 @@ class _SettingsScreenState extends State<SettingsScreen> {
       _saving = true;
       _schedule = updated;
     });
-
     try {
       await widget.services.applyScheduleChange(updated);
     } catch (e) {
       debugPrint('Schedule change failed: $e');
     }
-
     if (!mounted) return;
     setState(() => _saving = false);
-    ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
-        content: Text('Schedule updated. Notifications have been rescheduled'),
-      ),
+    _snack('Schedule updated. Notifications have been rescheduled.');
+  }
+
+  // ---------- Rappel du soir ----------
+
+  Future<void> _applyReminder(ReminderSettings updated, String message) async {
+    setState(() {
+      _saving = true;
+      _reminder = updated;
+    });
+    try {
+      await widget.services.applyReminderChange(updated);
+    } catch (e) {
+      debugPrint('Reminder change failed: $e');
+    }
+    if (!mounted) return;
+    setState(() => _saving = false);
+    _snack(message);
+  }
+
+  Future<void> _toggleReminder(bool enabled) async {
+    final reminder = _reminder;
+    final schedule = _schedule;
+    if (reminder == null || schedule == null || _saving) return;
+
+    if (enabled && reminder.minutes <= schedule.afternoonMinutes) {
+      _snack(
+        'Choose a reminder time after your afternoon words (${DailySchedule.format(schedule.afternoonMinutes)}).',
+      );
+      return;
+    }
+    await _applyReminder(
+      reminder.copyWith(enabled: enabled),
+      enabled ? 'Evening reminder turned on.' : 'Evening reminder turned off.',
     );
   }
+
+  Future<void> _pickReminderTime() async {
+    final reminder = _reminder;
+    final schedule = _schedule;
+    if (reminder == null || schedule == null || _saving) return;
+
+    final minutes = await _showTime(reminder.minutes, 'Evening reminder');
+    if (minutes == null || !mounted || minutes == reminder.minutes) return;
+
+    if (minutes <= schedule.afternoonMinutes) {
+      _snack(
+        'The reminder must come after your afternoon words (${DailySchedule.format(schedule.afternoonMinutes)}).',
+      );
+      return;
+    }
+    await _applyReminder(
+      reminder.copyWith(minutes: minutes),
+      'Reminder set for ${DailySchedule.format(minutes)}.',
+    );
+  }
+
+  // ---------- UI ----------
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final level = _level;
     final schedule = _schedule;
+    final reminder = _reminder;
 
     return Scaffold(
       appBar: AppBar(
@@ -111,7 +185,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               )
             : null,
       ),
-      body: level == null || schedule == null
+      body: level == null || schedule == null || reminder == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(
               children: [
@@ -119,7 +193,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ListTile(
                   leading: const Icon(Icons.school_outlined),
                   title: const Text('Level'),
-                  subtitle: Text('${level.label} · ${level.range}'),
+                  subtitle: Text('${level.label}  ·  ${level.range}'),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: _saving ? null : _openLevel,
                 ),
@@ -133,7 +207,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     DailySchedule.format(schedule.morningMinutes),
                     style: theme.textTheme.titleMedium,
                   ),
-                  onTap: _saving ? null : () => _pickTime(morning: true),
+                  onTap: _saving ? null : () => _pickWordsTime(morning: true),
                 ),
                 ListTile(
                   leading: const Icon(Icons.wb_twilight_outlined),
@@ -143,12 +217,35 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     DailySchedule.format(schedule.afternoonMinutes),
                     style: theme.textTheme.titleMedium,
                   ),
-                  onTap: _saving ? null : () => _pickTime(morning: false),
+                  onTap: _saving ? null : () => _pickWordsTime(morning: false),
+                ),
+                const Divider(),
+                _sectionHeader(context, 'Reminder'),
+                SwitchListTile(
+                  secondary: const Icon(Icons.notifications_active_outlined),
+                  title: const Text('Evening reminder'),
+                  subtitle: const Text("Only if you haven't studied that day"),
+                  value: reminder.enabled,
+                  onChanged: _saving ? null : _toggleReminder,
+                ),
+                ListTile(
+                  enabled: reminder.enabled && !_saving,
+                  leading: const Icon(Icons.schedule),
+                  title: const Text('Reminder time'),
+                  trailing: Text(
+                    DailySchedule.format(reminder.minutes),
+                    style: theme.textTheme.titleMedium?.copyWith(
+                      color: reminder.enabled
+                          ? null
+                          : theme.colorScheme.onSurface.withValues(alpha: 0.38),
+                    ),
+                  ),
+                  onTap: _pickReminderTime,
                 ),
                 Padding(
                   padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
                   child: Text(
-                    'Notifications and the home screen widget follow this times.',
+                    'Notifications and the home screen widget follow these times.',
                     style: theme.textTheme.bodySmall?.copyWith(
                       color: theme.colorScheme.onSurfaceVariant,
                     ),
