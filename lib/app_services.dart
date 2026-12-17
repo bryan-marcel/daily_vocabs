@@ -76,5 +76,11 @@ class AppServices {
     await refreshSchedules();
   }
 
+  /// Enregistre les nouvelles heures, puis reprogramme notifications + widget
+  Future<void> applyScheduleChange(DailySchedule schedule) async {
+    await settings.setSchedule(schedule);
+    await refreshSchedules();
+  }
+
   Future<void> dispose() => db.close();
 }

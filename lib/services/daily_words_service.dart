@@ -12,29 +12,24 @@ class DailyWords {
   final List<Word> afternoon;
   final Word? morningIdiom;
   final Word? afternoonIdiom;
+  final int morningMinutes;
+  final int afternoonMinutes;
 
   const DailyWords({
     required this.date,
     required this.morning,
     required this.afternoon,
+    required this.morningMinutes,
+    required this.afternoonMinutes,
     this.morningIdiom,
     this.afternoonIdiom,
   });
 
-  DateTime get morningUnlockAt => DateTime(
-    date.year,
-    date.month,
-    date.day,
-    DailyWordsService.morningHour,
-    DailyWordsService.morningMinute,
-  );
-  DateTime get afternoonUnlockAt => DateTime(
-    date.year,
-    date.month,
-    date.day,
-    DailyWordsService.afternoonHour,
-    DailyWordsService.afternoonMinute,
-  );
+  DateTime _at(int minutes) =>
+      DateTime(date.year, date.month, date.day, minutes ~/ 60, minutes % 60);
+
+  DateTime get morningUnlockAt => _at(morningMinutes);
+  DateTime get afternoonUnlockAt => _at(afternoonMinutes);
 
   bool isMorningUnlocked(DateTime now) => !now.isBefore(morningUnlockAt);
   bool isAfternoonUnlocked(DateTime now) => !now.isBefore(afternoonUnlockAt);
@@ -44,10 +39,6 @@ class DailyWords {
 }
 
 class DailyWordsService {
-  static const int morningHour = 6;
-  static const int morningMinute = 0;
-  static const int afternoonHour = 13;
-  static const int afternoonMinute = 0;
   static const int wordsPerBatch = 3;
   static const int idiomsPerDay = 2;
 
@@ -85,7 +76,8 @@ class DailyWordsService {
     return _synchronized(() async {
       await (await SharedPreferences.getInstance()).reload();
       final level = await _settings.getLevel();
-      final result = await _getOrCreate(today, level);
+      final schedule = await _settings.getSchedule();
+      final result = await _getOrCreate(today, level, schedule);
       await _cleanupPastSets(today);
       await _recordUnlocked(result, moment);
       return result;
@@ -98,12 +90,14 @@ class DailyWordsService {
     return _synchronized(() async {
       await (await SharedPreferences.getInstance()).reload();
       final level = await _settings.getLevel();
+      final schedule = await _settings.getSchedule();
       final result = <DailyWords>[];
       for (var i = 0; i < days; i++) {
         result.add(
           await _getOrCreate(
             DateTime(start.year, start.month, start.day + i),
             level,
+            schedule,
           ),
         );
       }
@@ -154,7 +148,11 @@ class DailyWordsService {
     await _progress.addUnlocked(unlocked, now: now);
   }
 
-  Future<DailyWords> _getOrCreate(DateTime day, LearnerLevel level) async {
+  Future<DailyWords> _getOrCreate(
+    DateTime day,
+    LearnerLevel level,
+    DailySchedule schedule,
+  ) async {
     final prefs = await SharedPreferences.getInstance();
     final all = await _repo.getAll();
     final byId = {for (final e in all) e.id: e};
@@ -204,6 +202,8 @@ class DailyWordsService {
       afternoon: entries.sublist(wordsPerBatch, wordsNeeded),
       morningIdiom: idiomEntries.isNotEmpty ? idiomEntries[0] : null,
       afternoonIdiom: idiomEntries.length > 1 ? idiomEntries[1] : null,
+      morningMinutes: schedule.morningMinutes,
+      afternoonMinutes: schedule.afternoonMinutes,
     );
   }
 

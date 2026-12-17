@@ -4,7 +4,7 @@ import 'package:daily_vocab/app_services.dart';
 import 'package:daily_vocab/models/word.dart';
 import 'package:daily_vocab/screen/exercise_screen.dart';
 import 'package:daily_vocab/screen/word_detail_screen.dart';
-import 'package:daily_vocab/screens/level_screen.dart';
+import 'package:daily_vocab/screens/settings_screen.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/settings_service.dart';
@@ -114,9 +114,10 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
     _load(); // met à jour le nombre de révisions et les stats
   }
 
-  Future<void> _openLevel() async {
+  Future<void> _openSettings() async {
     await Navigator.of(context)
-        .push(MaterialPageRoute(builder: (_) => LevelScreen(services: _s)));
+        .push(MaterialPageRoute(builder: (_) => SettingsScreen(services: _s)));
+
     _load();
   }
 
@@ -127,9 +128,9 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
         title: const Text("Today's words"),
         actions: [
           IconButton(
-            icon: const Icon(Icons.tune),
-            tooltip: 'Level',
-            onPressed: _openLevel,
+            icon: const Icon(Icons.settings_outlined),
+            tooltip: 'Settings',
+            onPressed: _openSettings,
           ),
         ],
       ),

@@ -36,8 +36,46 @@ enum LearnerLevel {
   bool includes(String cefr) => cefrLevels.isEmpty || cefrLevels.contains(cefr);
 }
 
+/// Heure de déblocage des deux vagues, en minutes depuis minuit (ex: 6h00 = 360).
+class DailySchedule {
+  final int morningMinutes;
+  final int afternoonMinutes;
+
+  const DailySchedule({
+    required this.morningMinutes,
+    required this.afternoonMinutes,
+  });
+
+  static const DailySchedule defaults = DailySchedule(
+    morningMinutes: 6 * 60,
+    afternoonMinutes: 13 * 60,
+  );
+  static const int minGapMinutes = 60;
+
+  bool get isValid =>
+      morningMinutes >= 0 &&
+      afternoonMinutes < 24 * 60 &&
+      afternoonMinutes - morningMinutes >= minGapMinutes;
+
+  bool sameAs(DailySchedule other) =>
+      morningMinutes == other.morningMinutes &&
+      afternoonMinutes == other.afternoonMinutes;
+
+  DailySchedule copyWith({int? morningMinutes, int? afternoonMinutes}) =>
+      DailySchedule(
+        morningMinutes: morningMinutes ?? this.morningMinutes,
+        afternoonMinutes: afternoonMinutes ?? this.afternoonMinutes,
+      );
+
+  static String format(int minutes) =>
+      '${(minutes ~/ 60).toString().padLeft(2, '0')}:${(minutes % 60).toString().padLeft(2, '0')}';
+}
+
 class SettingsService {
   static const String _levelKey = 'learner_level';
+  static const String _morningKey = 'schedule_morning_minutes';
+  static const String _afternoonKey = 'schedule_afternoon_minutes';
+
   static const LearnerLevel defaultLevel = LearnerLevel.intermediate;
 
   /// null = l'utilisateur n'a jamais choisi (premier lancement).
@@ -53,5 +91,25 @@ class SettingsService {
   Future<void> setLevel(LearnerLevel level) async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_levelKey, level.name);
+  }
+
+  // -------- Horaires ---------------
+  Future<DailySchedule> getSchedule() async {
+    final prefs = await SharedPreferences.getInstance();
+    final schedule = DailySchedule(
+      morningMinutes:
+          prefs.getInt(_morningKey) ?? DailySchedule.defaults.morningMinutes,
+      afternoonMinutes:
+          prefs.getInt(_afternoonKey) ??
+          DailySchedule.defaults.afternoonMinutes,
+    );
+    return schedule.isValid ? schedule : DailySchedule.defaults;
+  }
+
+  Future<void> setSchedule(DailySchedule schedule) async {
+    if (!schedule.isValid) throw ArgumentError('Invalid schedule');
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setInt(_morningKey, schedule.morningMinutes);
+    await prefs.setInt(_afternoonKey, schedule.afternoonMinutes);
   }
 }
