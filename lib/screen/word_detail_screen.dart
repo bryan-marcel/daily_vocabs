@@ -1,20 +1,34 @@
 import 'package:daily_vocab/models/word.dart';
+import 'package:daily_vocab/services/favorites_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
+import 'package:daily_vocab/widgets/favorite_button.dart';
 import 'package:daily_vocab/widgets/word_card.dart';
 import 'package:material_ui/material_ui.dart';
 
 class WordDetailScreen extends StatelessWidget {
   final Word word;
   final TtsService tts;
+  final FavoritesService favorites;
 
-  const WordDetailScreen({super.key, required this.word, required this.tts});
+  const WordDetailScreen({
+    super.key,
+    required this.word,
+    required this.tts,
+    required this.favorites,
+  });
 
   @override
   Widget build(BuildContext context) {
     // TODO: implement build
     final theme = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(),
+      appBar: AppBar(
+        title: Text(word.word),
+        actions: [
+          FavoriteButton(favorites: favorites, entryId: word.id),
+          const SizedBox(width: 8),
+        ],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [

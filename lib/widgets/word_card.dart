@@ -1,14 +1,18 @@
 import 'package:daily_vocab/models/word.dart';
+import 'package:daily_vocab/services/favorites_service.dart';
+import 'package:daily_vocab/widgets/favorite_button.dart';
 import 'package:material_ui/material_ui.dart';
 
 class WordCard extends StatelessWidget {
   final Word word;
+  final FavoritesService favorites;
   final VoidCallback onSpeak;
   final VoidCallback onTap;
 
   const WordCard({
     super.key,
     required this.word,
+    required this.favorites,
     required this.onSpeak,
     required this.onTap,
   });
@@ -53,6 +57,7 @@ class WordCard extends StatelessWidget {
                     ),
                   ),
                   LevelBadge(level: word.level),
+                  FavoriteButton(favorites: favorites, entryId: word.id),
                   const SizedBox(width: 8),
                   IconButton.filledTonal(
                     onPressed: onSpeak,

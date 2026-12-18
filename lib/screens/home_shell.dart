@@ -1,4 +1,5 @@
 import 'package:daily_vocab/app_services.dart';
+import 'package:daily_vocab/screen/library_screen.dart';
 import 'package:daily_vocab/screen/today_screen.dart';
 import 'package:daily_vocab/screens/practice_screen.dart';
 import 'package:daily_vocab/screens/settings_screen.dart';
@@ -17,6 +18,16 @@ class HomeShell extends StatefulWidget {
 class _HomeShellState extends State<HomeShell> {
   int _index = 0;
   Key _todayKey = UniqueKey();
+  Key _libraryKey = UniqueKey();
+
+  void _select(int i) {
+    if (i == _index) return;
+    setState(() {
+      if (i == 0) _todayKey = UniqueKey();
+      if (i == 2) _libraryKey = UniqueKey();
+      _index = i;
+    });
+  }
 
   static const _items = [
     FloatingNavItem(
@@ -41,15 +52,6 @@ class _HomeShellState extends State<HomeShell> {
     ),
   ];
 
-  void _select(int i) {
-    if (i == _index) return;
-    setState(() {
-      // Coming back to Today: rebuild it so it reloads stats and reviews.
-      if (i == 0) _todayKey = UniqueKey();
-      _index = i;
-    });
-  }
-
   @override
   Widget build(BuildContext context) {
     // TODO: implement build
@@ -58,11 +60,7 @@ class _HomeShellState extends State<HomeShell> {
     final pages = [
       TodayScreen(key: _todayKey, services: services),
       PracticeScreen(services: services),
-      const _ComingSoon(
-        title: 'Library',
-        icon: Icons.auto_stories_outlined,
-        actions: [],
-      ),
+      LibraryScreen(key: _libraryKey, services: services),
       _ComingSoon(
         title: 'Progress',
         icon: Icons.insights_outlined,

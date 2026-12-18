@@ -1,8 +1,11 @@
+import 'dart:developer';
+
 import 'package:daily_vocab/app_services.dart';
 import 'package:daily_vocab/models/exercise.dart';
 import 'package:daily_vocab/models/word.dart';
 import 'package:daily_vocab/screen/word_detail_screen.dart';
 import 'package:daily_vocab/services/exercise_service.dart';
+import 'package:daily_vocab/services/favorites_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/tts_service.dart';
 import 'package:material_ui/material_ui.dart';
@@ -14,6 +17,7 @@ class ExerciseScreen extends StatefulWidget {
   final ExerciseService exerciseService;
   final ProgressService progress;
   final TtsService tts;
+  final FavoritesService favorites;
 
   const ExerciseScreen({
     super.key,
@@ -21,6 +25,7 @@ class ExerciseScreen extends StatefulWidget {
     required this.exerciseService,
     required this.progress,
     required this.tts,
+    required this.favorites,
     AppServices? services,
   });
 
@@ -130,7 +135,11 @@ class _ExerciseScreenState extends State<ExerciseScreen> {
   void _openDetail(Word word) {
     Navigator.of(context).push(
       MaterialPageRoute(
-        builder: (_) => WordDetailScreen(word: word, tts: widget.tts),
+        builder: (_) => WordDetailScreen(
+          word: word,
+          tts: widget.tts,
+          favorites: widget.favorites,
+        ),
       ),
     );
   }

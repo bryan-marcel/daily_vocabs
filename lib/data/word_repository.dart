@@ -6,7 +6,14 @@ import 'package:flutter/services.dart';
 class WordRepository {
   static const String wordsFolder = 'assets/words/';
 
+  Map<String, Word>? _byId;
+
   List<Word>? _cache;
+
+  Future<Word?> byId(String id) async {
+    _byId ??= {for (final w in await getAll()) w.id: w};
+    return _byId![id];
+  }
 
   Future<List<Word>> getAll() async {
     if (_cache != null) return _cache!;

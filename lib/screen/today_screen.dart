@@ -131,7 +131,11 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
   void _openDetail(Word word) {
     Navigator.of(context).push(
       MaterialPageRoute(
-        builder: (_) => WordDetailScreen(word: word, tts: _s.tts),
+        builder: (_) => WordDetailScreen(
+          word: word,
+          tts: widget.services.tts,
+          favorites: widget.services.favorites,
+        ),
       ),
     );
   }
@@ -144,6 +148,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
           exerciseService: _s.exercises,
           progress: _s.progress,
           tts: _s.tts,
+          favorites: _s.favorites,
         ),
       ),
     );
@@ -294,6 +299,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
               padding: const EdgeInsets.only(bottom: 12),
               child: WordCard(
                 word: w,
+                favorites: widget.services.favorites,
                 onSpeak: () => _s.tts.speak(w.word),
                 onTap: () => _openDetail(w),
               ),
@@ -320,6 +326,7 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
             ),
             WordCard(
               word: idiom,
+              favorites: widget.services.favorites,
               onSpeak: () => _s.tts.speak(idiom.word),
               onTap: () => _openDetail(idiom),
             ),

@@ -28,7 +28,16 @@ class ReviewLogs extends Table {
   DateTimeColumn get answeredAt => dateTime()();
 }
 
-@DriftDatabase(tables: [EntryProgress, ReviewLogs])
+@DataClassName('FavoriteEntry')
+class Favorites extends Table {
+  TextColumn get entryId => text()();
+  DateTimeColumn get addedAt => dateTime().withDefault(currentDateAndTime)();
+
+  @override
+  Set<Column> get primaryKey => {entryId};
+}
+
+@DriftDatabase(tables: [EntryProgress, ReviewLogs, Favorites])
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor])
     : super(
@@ -41,5 +50,15 @@ class AppDatabase extends _$AppDatabase {
 
   @override
   // ignore: override_on_non_overriding_member
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
+
+  @override
+  MigrationStrategy get migration => MigrationStrategy(
+    onCreate: (m) => m.createAll(),
+    onUpgrade: (m, from, to) async {
+      if (from < 2) {
+        await m.createTable(favorites);
+      }
+    },
+  );
 }

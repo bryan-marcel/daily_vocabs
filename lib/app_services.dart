@@ -2,6 +2,7 @@ import 'package:daily_vocab/data/database.dart';
 import 'package:daily_vocab/data/word_repository.dart';
 import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/exercise_service.dart';
+import 'package:daily_vocab/services/favorites_service.dart';
 import 'package:daily_vocab/services/notification_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/settings_service.dart';
@@ -20,6 +21,7 @@ class AppServices {
   final ExerciseService exercises;
   final NotificationService notifications;
   final WidgetService widgetService;
+  final FavoritesService favorites;
 
   TtsService? _tts;
   TtsService get tts =>
@@ -35,6 +37,7 @@ class AppServices {
     required this.exercises,
     required this.notifications,
     required this.widgetService,
+    required this.favorites,
   });
 
   static Future<AppServices> create() async {
@@ -52,6 +55,8 @@ class AppServices {
     );
     await notifications.init();
 
+    final favorites = FavoritesService(db);
+
     return AppServices._(
       db: db,
       repo: repo,
@@ -62,6 +67,7 @@ class AppServices {
       exercises: ExerciseService(repo, progress),
       notifications: notifications,
       widgetService: WidgetService(daily, progress, streak),
+      favorites: favorites,
     );
   }
 

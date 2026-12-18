@@ -16,6 +16,7 @@ class PracticeScreen extends StatelessWidget {
           exerciseService: services.exercises,
           progress: services.progress,
           tts: services.tts,
+          favorites: services.favorites,
           services: services,
         ),
       ),
