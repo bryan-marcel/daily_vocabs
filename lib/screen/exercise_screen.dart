@@ -1,3 +1,4 @@
+import 'package:daily_vocab/app_services.dart';
 import 'package:daily_vocab/models/exercise.dart';
 import 'package:daily_vocab/models/word.dart';
 import 'package:daily_vocab/screen/word_detail_screen.dart';
@@ -20,6 +21,7 @@ class ExerciseScreen extends StatefulWidget {
     required this.exerciseService,
     required this.progress,
     required this.tts,
+    AppServices? services,
   });
 
   @override

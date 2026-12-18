@@ -9,6 +9,7 @@ import 'package:daily_vocab/services/daily_words_service.dart';
 import 'package:daily_vocab/services/progress_service.dart';
 import 'package:daily_vocab/services/settings_service.dart';
 import 'package:daily_vocab/services/streak_service.dart';
+import 'package:daily_vocab/widgets/floating_nav_bar.dart';
 import 'package:daily_vocab/widgets/word_card.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -170,11 +171,11 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
         ],
       ),
       body: _buildBody(context),
-      floatingActionButton: FloatingActionButton.extended(
-        onPressed: () => _openSession(SessionMode.practice),
-        icon: const Icon(Icons.quiz_outlined),
-        label: const Text('Practice'),
-      ),
+      // floatingActionButton: FloatingActionButton.extended(
+      //   onPressed: () => _openSession(SessionMode.practice),
+      //   icon: const Icon(Icons.quiz_outlined),
+      //   label: const Text('Practice'),
+      // ),
     );
   }
 
@@ -200,9 +201,9 @@ class _TodayScreenState extends State<TodayScreen> with WidgetsBindingObserver {
         physics: const AlwaysScrollableScrollPhysics(),
         padding: const EdgeInsets.fromLTRB(
           16,
+          8,
           16,
-          16,
-          96,
+          kNavBarClearance,
         ), // place pour le bouton Practice
         children: [
           Row(

@@ -2,8 +2,9 @@ import 'dart:async';
 
 import 'package:daily_vocab/app_services.dart';
 import 'package:daily_vocab/background/background_tasks.dart';
-import 'package:daily_vocab/screen/today_screen.dart';
+import 'package:daily_vocab/screens/home_shell.dart';
 import 'package:daily_vocab/screens/level_screen.dart';
+import 'package:daily_vocab/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
 
 Future<void> main() async {
@@ -58,17 +59,14 @@ class VocabApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Daily Vocab',
+      title: 'Mely',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorSchemeSeed: Colors.indigo, useMaterial3: true),
-      darkTheme: ThemeData(
-        colorSchemeSeed: Colors.indigo,
-        brightness: Brightness.dark,
-        useMaterial3: true,
-      ),
+      theme: AppTheme.light(),
+      darkTheme: AppTheme.dark(),
+      themeMode: ThemeMode.system,
       home: showOnboarding
-          ? LevelScreen(services: services, isOnboarding: true)
-          : TodayScreen(services: services),
+          ? LevelScreen(services: services)
+          : HomeShell(services: services),
     );
   }
 }
