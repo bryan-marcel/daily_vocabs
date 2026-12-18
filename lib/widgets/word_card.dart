@@ -19,7 +19,6 @@ class WordCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final theme = Theme.of(context);
     final subtitle = word.ipaUs == null
         ? word.partOfSpeech

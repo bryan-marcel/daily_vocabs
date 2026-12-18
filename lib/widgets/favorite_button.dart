@@ -40,7 +40,6 @@ class _FavoriteButtonState extends State<FavoriteButton> {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final idle = widget.color ?? Theme.of(context).colorScheme.onSurfaceVariant;
 
     return StreamBuilder<Set<String>>(

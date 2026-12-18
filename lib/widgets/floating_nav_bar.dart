@@ -31,7 +31,6 @@ class FloatingNavBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final barColor = isDark ? MelyColors.darkSurfaceHigh : MelyColors.plum;
 
@@ -80,7 +79,6 @@ class _NavButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     const duration = Duration(milliseconds: 250);
     final idleColor = MelyColors.lilac.withValues(alpha: 0.7);
 

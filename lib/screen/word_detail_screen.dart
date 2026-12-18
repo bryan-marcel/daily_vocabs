@@ -19,7 +19,6 @@ class WordDetailScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final theme = Theme.of(context);
     return Scaffold(
       appBar: AppBar(
@@ -127,7 +126,6 @@ class _PronunciationRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final theme = Theme.of(context);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 4),

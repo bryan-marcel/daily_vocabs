@@ -1,5 +1,3 @@
-import 'dart:developer';
-
 import 'package:daily_vocab/app_services.dart';
 import 'package:daily_vocab/models/exercise.dart';
 import 'package:daily_vocab/models/word.dart';

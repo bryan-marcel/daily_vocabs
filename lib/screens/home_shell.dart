@@ -54,7 +54,6 @@ class _HomeShellState extends State<HomeShell> {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final services = widget.services;
 
     final pages = [
@@ -109,7 +108,6 @@ class _ComingSoon extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
     final s = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(title: Text(title), actions: actions),
